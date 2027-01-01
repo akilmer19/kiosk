@@ -1,0 +1,20 @@
+[
+  {"id":"top",        "label":"Top Stories",  "terms":""},
+  {"id":"politics",   "label":"Politics",     "terms":"politics OR election OR congress OR policy OR campaign"},
+  {"id":"business",   "label":"Business",     "terms":"business OR economy OR markets OR earnings"},
+  {"id":"technology", "label":"Technology",   "terms":"technology OR software OR gadget OR artificial intelligence OR app"},
+  {"id":"science",    "label":"Science",      "terms":"science OR research OR space OR physics OR biology"},
+  {"id":"climate",    "label":"Climate",      "terms":"climate OR environment OR emissions OR warming OR wildfire"},
+  {"id":"health",     "label":"Health",       "terms":"health OR medicine OR disease OR wellness OR hospital"},
+  {"id":"sports",     "label":"Sports",       "terms":"sports"},
+  {"id":"food",       "label":"Food",         "terms":"food OR dining OR restaurant OR recipe OR cooking"},
+  {"id":"arts",       "label":"Arts",         "terms":"art OR museum OR exhibition OR gallery OR culture"},
+  {"id":"books",      "label":"Books",        "terms":"books OR author OR novel OR literary OR memoir"},
+  {"id":"movies",     "label":"Movies & TV",  "terms":"film OR movie OR television OR streaming OR series"},
+  {"id":"style",      "label":"Style",        "terms":"style OR fashion OR design OR beauty"},
+  {"id":"living",     "label":"Living",       "terms":"lifestyle OR family OR home OR relationships OR wellbeing"},
+  {"id":"travel",     "label":"Travel",       "terms":"travel OR destination OR tourism OR vacation"},
+  {"id":"realestate", "label":"Real Estate",  "terms":"real estate OR housing OR property OR mortgage OR rent"},
+  {"id":"obituaries", "label":"Obituaries",   "terms":"obituary OR dies OR death OR remembered OR tribute"},
+  {"id":"opinion",    "label":"Opinion",      "terms":"opinion OR editorial OR commentary OR op-ed"}
+]
