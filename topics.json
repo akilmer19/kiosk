@@ -1,0 +1,10 @@
+[
+  {"id":"breaking", "label":"Breaking", "terms":""},
+  {"id":"business", "label":"Business", "terms":"business OR economy OR markets"},
+  {"id":"politics", "label":"Politics", "terms":"politics OR election OR congress OR policy"},
+  {"id":"tech",     "label":"Tech",     "terms":"technology OR AI OR startup OR gadget"},
+  {"id":"sports",   "label":"Sports",   "terms":"sports"},
+  {"id":"food",     "label":"Food",     "terms":"food OR dining OR restaurant OR recipe"},
+  {"id":"art",      "label":"Art",      "terms":"art OR museum OR exhibition OR gallery"},
+  {"id":"travel",   "label":"Travel",   "terms":"travel OR destination"}
+]
