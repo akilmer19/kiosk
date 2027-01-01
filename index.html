@@ -283,7 +283,7 @@ let state=null, savingBundle=false, searchQuery='', seenSet=new Set(), savedSet=
 function loadState(){try{const s=JSON.parse(localStorage.getItem(KEY)); if(s) return s;}catch(e){} return null;}
 function initState(){
   if(!state) state={};
-  const d={library:[],sources:[],topics:[],channels:[],bundles:[],seen:[],saved:[],view:'all',theme:'auto'};
+  const d={library:[],sources:[],topics:(topicById['top']?['top']:[]),channels:[],bundles:[],seen:[],saved:[],view:'all',theme:'auto'};
   for(const k in d) if(state[k]===undefined) state[k]=d[k];
   ['channels','bundles','seen','saved','library','sources','topics'].forEach(k=>{if(!Array.isArray(state[k]))state[k]=[];});
   const chanIds=new Set(state.channels.map(c=>c.id));
@@ -434,7 +434,7 @@ function toggleSource(id){
 }
 function applySources(ids,close){
   ids.forEach(id=>{ if(catalogById[id]){ if(!state.library.includes(id))state.library.push(id); if(!state.sources.includes(id))state.sources.push(id);}});
-  if(!state.topics.length) state.topics=allTopicIds();
+  if(!state.topics.length) state.topics=(topicById['top']?['top']:[]); // start on Top Stories, not everything
   saveState(); renderChips(); renderFeed();
   if(close) document.getElementById('srcOverlay').classList.remove('open');
 }
