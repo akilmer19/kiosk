@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T08:14:40.946899+00:00",
+ "generated": "2027-01-01T08:25:06.157726+00:00",
  "count": 300,
  "articles": [
   {
@@ -8,7 +8,7 @@
    "headline": "New Year’s 2027: Celebrations Around the World",
    "dek": "See how people across the globe ushered in the new year.",
    "url": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html",
-   "published": "2027-01-01T07:28:07+00:00"
+   "published": "2027-01-01T08:13:40+00:00"
   },
   {
    "outlet": "pm",
@@ -17,6 +17,14 @@
    "dek": "En Martinique, l’exposition « Paris noir » s’offre une seconde vie à la Fondation Clément et interroge notre histoire commune Paris Match",
    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPR0xRLXV5NzQwY2lZRjg4NnhjRS04aUdMMHRhUUhfQ2s2a29EYU5iZG1JUENwZU9ET0ZJMlhINFhmMi0xQmVJTnV5aUd4bTlkY256d2FmTUFvQ3BEZzJ6SGcxOXVwdlNsTlBHako0amdNWWRxdXZxY0lGZk9IWVBvM2lEQVY3N0xPeDM0dmtEX2cwVXNYWWpVZVRjcW5jSXUyQXBmaGVKQ3NGQ0dDTWxiclR1dVh1djlwREM1a085Z3NNQ3hSMnF3RDlCSE9BQ2JycG9yZEVTaHVUNVJjR2hwQ3Z3OU5HRDNkMC03cA?oc=5",
    "published": "2027-01-01T07:00:47+00:00"
+  },
+  {
+   "outlet": "afar",
+   "topic": "travel",
+   "headline": "11 Incredible Luxury Train Trips Around the World",
+   "dek": "11 Incredible Luxury Train Trips Around the World AFAR",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1rX0xtZnI0RG1jSndHWDNxSWJNa1ozRF93UW11UzFTQXpyTkplYzUyY2ZKMTZuM25DQnV0RDFWb1hhMjVzUTljT0hKc2gzOWc2VGVaRGdpQTJqbmJGRW9qM3RGYzNobHM?oc=5",
+   "published": "2027-01-01T07:00:03+00:00"
   },
   {
    "outlet": "guardian",
@@ -81,14 +89,6 @@
    "dek": "More than 1,000 under-fives with obesity treated in English hospitals in 2026 The Guardian",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNS3VWVFdoa0JfcDRPdFEwaU41NUdjdFkyemtwRjJfSmVzS1lJZUJ4WkdaeTFuSTJFcjE4bGFxNkF4MkNqeW9ycEtHQXdaV05naFFtRU9WeHU4T2NabjFxY0FLVEk1NTYyeVp4Uk9rSnVTQlFrVEF4WjE5cDdrMkZZXzV6dmZRaUhhMElXSWlpVEp1dnZfMXNXaXJsdTRsTDNDd3NzN2x6bklkeWJUTndzckpHWVp0OWczUHFNVFUtRlNyZw?oc=5",
    "published": "2027-01-01T06:00:00+00:00"
-  },
-  {
-   "outlet": "afar",
-   "topic": "travel",
-   "headline": "11 Incredible Luxury Train Trips Around the World",
-   "dek": "11 Incredible Luxury Train Trips Around the World AFAR",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1rX0xtZnI0RG1jSndHWDNxSWJNa1ozRF93UW11UzFTQXpyTkplYzUyY2ZKMTZuM25DQnV0RDFWb1hhMjVzUTljT0hKc2gzOWc2VGVaRGdpQTJqbmJGRW9qM3RGYzNobHM?oc=5",
-   "published": "2027-01-01T05:56:23+00:00"
   },
   {
    "outlet": "wapo",
@@ -996,6 +996,14 @@
    "published": "2026-12-31T19:21:00+00:00"
   },
   {
+   "outlet": "atlantic",
+   "topic": "opinion",
+   "headline": "Politics",
+   "dek": "Politics The Atlantic",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZGxmcE5lYzhFZXZWTXhVYkpXd1RTZDBfQVFDYkgwcDJBMjMteVlKQUN5UjNIdU1DckpOOEYzT3p3cDQ0a2RRclB2eXZ4TWtka1ZYMVE1WDNPR2Y0MzI1STRaSkhERHU0d2xtVGxBM1dvUXJEVk9NaUUxRklrNjVDMWpJbmR2UlB5X2Z5T1VrZloyQ2hLb3NzaGdBMExiQWhONkpmVlNFOE9qSW1fSDNKSThpRWs0MmpfTkhrRm1GcDJxSURJTWphamZB?oc=5",
+   "published": "2026-12-31T19:18:36+00:00"
+  },
+  {
    "outlet": "wapo",
    "topic": "opinion",
    "headline": "Opinion | Trump Accounts are more ingenious than advertised",
@@ -1124,6 +1132,14 @@
    "published": "2026-12-31T18:26:33+00:00"
   },
   {
+   "outlet": "axios",
+   "topic": "top",
+   "headline": "Trump to Axios: \"We haven't made a decision\" on new Iran strikes",
+   "dek": "Trump to Axios: \"We haven't made a decision\" on new Iran strikes Axios",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBBcTltdjRfdlR0M0FyMmpEXzMwNG0xVVlzOHVqcnJuQm1VWGRVeHUxQk54cEJzMURHenZEMW12cGRicExmZldwT3pVXzlSdHBIM2tjSE9EMlZCZTNVeEJNUE1OaV91MnJ5X0dtQ1NQOUl5YVJtbDZiXw?oc=5",
+   "published": "2026-12-31T18:22:40+00:00"
+  },
+  {
    "outlet": "lat",
    "topic": "sports",
    "headline": "Texas, Wake Forest coaches don't want Rose Bowl postponed: 'We've been waiting long enough'",
@@ -1149,14 +1165,6 @@
    "also": [
     "npr"
    ]
-  },
-  {
-   "outlet": "axios",
-   "topic": "top",
-   "headline": "Trump to Axios: \"We haven't made a decision\" on new Iran strikes",
-   "dek": "Trump to Axios: \"We haven't made a decision\" on new Iran strikes Axios",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBBcTltdjRfdlR0M0FyMmpEXzMwNG0xVVlzOHVqcnJuQm1VWGRVeHUxQk54cEJzMURHenZEMW12cGRicExmZldwT3pVXzlSdHBIM2tjSE9EMlZCZTNVeEJNUE1OaV91MnJ5X0dtQ1NQOUl5YVJtbDZiXw?oc=5",
-   "published": "2026-12-31T18:10:33+00:00"
   },
   {
    "outlet": "wsj",
@@ -1473,6 +1481,14 @@
   {
    "outlet": "globe",
    "topic": "top",
+   "headline": "John Connolly, ‘Whitey’ Bulger’s FBI handler, has died at age 86",
+   "dek": "John Connolly, ‘Whitey’ Bulger’s FBI handler, has died at age 86 The Boston Globe",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUHBlNGw1TXotOE1tQ3RUbEtTREUyQWN5SThWVTE1b0FzdmhBUjRiaDB2b0dpMFhWcEg5SHBIaUhqRDl6YjRISF8wa08xTWJ5anNlay1jU1gxVVAxZ3c0WUp6UjdEWVhiN1FDcWVjUldUanRRUGN2WmpzODZTYklQNWhndTctNklxX1BFMVEwdkc1SHljR1E?oc=5",
+   "published": "2026-12-31T13:29:00+00:00"
+  },
+  {
+   "outlet": "globe",
+   "topic": "top",
    "headline": "2-alarm blaze on roof of Harvard Medical School lab draws large firefighter response",
    "dek": "2-alarm blaze on roof of Harvard Medical School lab draws large firefighter response The Boston Globe",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcV9oWW12Qk84NEZVR2hTYk1qaVJ0V19zaTBDZm4xZi1oSVF2VkowTWZEYmk1TTdYMnBmbXdLNnBtWDN6T2I3dlNCczl0Nm4xSmlnLUdLV0ktUXJpUHBpVC1DeE5vemR0S21PbUg1bllDbEhVaFdwalowNEhuZHVrTlMwanE?oc=5",
@@ -1629,14 +1645,6 @@
    "dek": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir NPR",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRDVQSWZSQnBUSGVMdlFneHZiYVk4bTBUSTNnTjNVTFR5T2Q1Z2JrX3ktV3NMYV92TzVfZTdOejZ4eS1mU3hyZGRzQ1RudXdwaXNKMnNYRGNtdmxXU0xiOFB4anFzd0ZpanozMHRCVm54ZHpobmdmWUtHczY3aWYydkwxTzlIY1p5T2UwX2xsSjE5d3IzX3U4LXBwZw?oc=5",
    "published": "2026-12-31T11:13:35+00:00"
-  },
-  {
-   "outlet": "atlantic",
-   "topic": "opinion",
-   "headline": "Politics",
-   "dek": "Politics The Atlantic",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPd2piM3BrUG1XNUZld1pJeVIwODFPRnlScENDaW8yT1ZoNE5FZ0pkY2k2RGZmU1MybW9lWnhvU3E5ZExWdnV2UjhWVExSRVVwOHV1UmFaUmJqX0UtSGJ4cHlvTHZsNGxlLWxaTExHVG45MHBfbk1WSW95Y1BkMGFSUFNrQTM2Z3IwTDdweWh1S1c3MG5rRTV4RUlQQVNxWTNISWhJM1ZweHBGc2VpR2NESHR5NGd5UVpVRzFuMG9fWUVoMkZIRDNLSEJR?oc=5",
-   "published": "2026-12-31T11:08:51+00:00"
   },
   {
    "outlet": "hyperallergic",
@@ -1879,6 +1887,14 @@
    "published": "2026-12-31T06:10:15+00:00"
   },
   {
+   "outlet": "bbc",
+   "topic": "technology",
+   "headline": "Technology, Health, Environment, AI",
+   "dek": "Technology, Health, Environment, AI BBC",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5aWWVVdFV6MjJKU2lLdkdRMjIwVVV6MVkzZnUzNFR2VXdNcENEaHltU1lVZjJaVHhSajlnMm9maGEtbHBB?oc=5",
+   "published": "2026-12-31T06:07:12+00:00"
+  },
+  {
    "outlet": "guardian",
    "topic": "politics",
    "headline": "After 30 years, is the ANC’s domination of South African politics fading?",
@@ -1957,14 +1973,6 @@
    "dek": "Trump signs bill banning Chinese car sales in US until at least 2042 The Guardian",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMjkwX015VV9RMW93aU9RSUZEamFnNnRMdzNJVDQzQ19lWEIwZDFoXzV5SS1RYzVmMTF4UG1RYU1iT1pXQVoyNThnRVBIUk50TUhSRmJ3SXN0N0ZSRkF1VnBaNFBWWllIRUVxTWdYR1lPM1p5SVBKWWZrakRjR1lXcFFKX09GVngtNVZQb2xUV2RIVy1yU0xZUTBOYjVaVFBwUkljVEFEVnR6M1RP?oc=5",
    "published": "2026-12-31T05:15:00+00:00"
-  },
-  {
-   "outlet": "bbc",
-   "topic": "technology",
-   "headline": "Technology, Health, Environment, AI",
-   "dek": "Technology, Health, Environment, AI BBC",
-   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5aWWVVdFV6MjJKU2lLdkdRMjIwVVV6MVkzZnUzNFR2VXdNcENEaHltU1lVZjJaVHhSajlnMm9maGEtbHBB?oc=5",
-   "published": "2026-12-31T05:02:52+00:00"
   },
   {
    "outlet": "globe",
@@ -2101,14 +2109,6 @@
    "dek": "‘You’re risking your life’: experts warn against buying weight-loss drugs from unregulated sellers The Guardian",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdHp4a2NLX2tHS2QtS21reWZJMHhBNFNxTktHVnBTZTYtNnl5N2RhdllEbWhuS2o2QmUtNDREdEUzcTIxMmFoMWw4ekFQYzN2bVlNcmtKN2hnSkt2RlB3Mm9fb0NiNkN6eFcxZTRHenZGZWFNYVpCS0FOYW5ad2drS0taaGdCejRVZDZSX0QzVUhNREpjd3FXeXJJem83MXNzM3VWYVlwaGwwTkdu?oc=5",
    "published": "2026-12-31T02:30:00+00:00"
-  },
-  {
-   "outlet": "globe",
-   "topic": "top",
-   "headline": "Ring in 2027 with the ultimate guide to all the big New Year’s Eve countdowns and TV specials",
-   "dek": "Ring in 2027 with the ultimate guide to all the big New Year’s Eve countdowns and TV specials The Boston Globe",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9IZEhIN2tOcExnbHp1amptc2RQQ1JRRGJwS2stbmZZSlVic1RXX2JnN3NGQzJfQWhRTXlQdmVBSEtVSWNCQlRSYl9lcTNuME5LVlgyVTcyV2dVVUhZN1dSWDdCS1RSRXpVMldLelIwX3NsU3VZNjE0ZFVDYUt5Zw?oc=5",
-   "published": "2026-12-31T02:00:00+00:00"
   },
   {
    "outlet": "bbc",
