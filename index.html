@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kiosk</title>
+<style>
+  :root{
+    --bg:#f7f5f0; --surface:#ffffff; --ink:#1a1a1a; --ink-soft:#5a5650;
+    --line:#e3ddd2; --line-soft:#eee9e0; --accent:#8a1c1c;
+    --chip:#efebe2; --chip-on:#1a1a1a; --chip-on-ink:#f7f5f0;
+    --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{--bg:#131210;--surface:#1c1b18;--ink:#f0ece4;--ink-soft:#a39d91;
+      --line:#2e2c27;--line-soft:#24231f;--accent:#e08a8a;--chip:#26241f;--chip-on:#f0ece4;--chip-on-ink:#131210;}
+  }
+  html[data-theme="light"]{--bg:#f7f5f0;--surface:#fff;--ink:#1a1a1a;--ink-soft:#5a5650;
+    --line:#e3ddd2;--line-soft:#eee9e0;--accent:#8a1c1c;--chip:#efebe2;--chip-on:#1a1a1a;--chip-on-ink:#f7f5f0;}
+  html[data-theme="dark"]{--bg:#131210;--surface:#1c1b18;--ink:#f0ece4;--ink-soft:#a39d91;
+    --line:#2e2c27;--line-soft:#24231f;--accent:#e08a8a;--chip:#26241f;--chip-on:#f0ece4;--chip-on-ink:#131210;}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased;line-height:1.5}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+
+  header{border-bottom:2px solid var(--ink);background:var(--bg);position:sticky;top:0;z-index:20}
+  .mast{display:flex;align-items:flex-end;justify-content:space-between;padding:18px 0 12px;gap:16px}
+  .brand{font-family:var(--serif);font-weight:700;font-size:2.4rem;letter-spacing:-.02em;line-height:.9}
+  .brand small{display:block;font-family:var(--sans);font-weight:500;font-size:.66rem;letter-spacing:.22em;
+    text-transform:uppercase;color:var(--ink-soft);margin-top:6px}
+  .mast-right{display:flex;align-items:center;gap:12px;font-size:.72rem;color:var(--ink-soft);
+    text-transform:uppercase;letter-spacing:.08em}
+  .live-dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#2e9e5b;margin-right:5px;vertical-align:middle}
+  .live-dot.preview{background:#c9911f}
+  .icon-btn{background:none;border:1px solid var(--line);color:var(--ink-soft);width:34px;height:34px;border-radius:50%;
+    cursor:pointer;font-size:.95rem;display:grid;place-items:center;transition:.15s}
+  .icon-btn:hover{border-color:var(--ink);color:var(--ink)}
+
+  .controls{padding:14px 0 6px;border-bottom:1px solid var(--line)}
+  .ctl-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:8px 0}
+  .ctl-label{font-size:.66rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft);width:64px;flex:none}
+  .chips{display:flex;gap:7px;flex-wrap:wrap;align-items:center}
+  .chip{font-size:.8rem;padding:5px 12px;border-radius:999px;cursor:pointer;border:1px solid var(--line);
+    background:var(--chip);color:var(--ink-soft);user-select:none;transition:.12s;white-space:nowrap;font-weight:500}
+  .chip:hover{border-color:var(--ink-soft);color:var(--ink)}
+  .chip.on{background:var(--chip-on);color:var(--chip-on-ink);border-color:var(--chip-on)}
+  .chip .dot{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:6px;vertical-align:middle;background:currentColor;opacity:.75}
+  .chip-add{border-style:dashed;font-weight:600;color:var(--ink-soft)}
+  .chip-add:hover{color:var(--ink);border-color:var(--ink-soft)}
+
+  .bar{display:flex;align-items:center;justify-content:space-between;padding:14px 0 4px;font-size:.72rem;
+    color:var(--ink-soft);letter-spacing:.05em;text-transform:uppercase}
+  .bar a{color:var(--ink-soft);cursor:pointer}
+  .notice{background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:8px;
+    padding:11px 14px;margin:16px 0 2px;font-size:.82rem;color:var(--ink-soft);display:flex;gap:10px;align-items:flex-start}
+  .notice b{color:var(--ink)}
+  .notice button{margin-left:auto;background:none;border:none;color:var(--ink-soft);cursor:pointer;font-size:1rem;line-height:1;flex:none}
+
+  .feed{columns:3 300px;column-gap:26px;padding:18px 0 60px}
+  @media(max-width:620px){.feed{column-gap:0}}
+  .card{break-inside:avoid;margin-bottom:26px;padding-bottom:22px;border-bottom:1px solid var(--line);display:block;text-decoration:none;color:inherit}
+  .card:hover .hed{color:var(--accent)}
+  .meta{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+  .outlet{font-size:.68rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+  .topic-tag{font-size:.6rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft);border:1px solid var(--line);border-radius:3px;padding:1px 5px}
+  .time{margin-left:auto;font-size:.68rem;color:var(--ink-soft)}
+  .hed{font-family:var(--serif);font-size:1.28rem;line-height:1.22;font-weight:600;letter-spacing:-.01em;transition:color .12s;margin-bottom:6px}
+  .card.lead .hed{font-size:1.6rem}
+  .dek{font-size:.9rem;color:var(--ink-soft);line-height:1.5}
+  .empty{text-align:center;padding:80px 20px;color:var(--ink-soft)}
+  .empty .big{font-family:var(--serif);font-size:1.5rem;color:var(--ink);margin-bottom:8px}
+
+  /* Add-source modal */
+  .overlay{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:50;display:none;align-items:flex-start;justify-content:center;padding:40px 16px}
+  .overlay.open{display:flex}
+  .modal{background:var(--bg);border:1px solid var(--line);border-radius:14px;width:100%;max-width:560px;max-height:82vh;
+    display:flex;flex-direction:column;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.35)}
+  .modal-head{padding:18px 20px 12px;border-bottom:1px solid var(--line)}
+  .modal-head h2{font-family:var(--serif);font-size:1.4rem;font-weight:700;display:flex;justify-content:space-between;align-items:center}
+  .modal-head h2 button{background:none;border:none;color:var(--ink-soft);font-size:1.5rem;cursor:pointer;line-height:1}
+  .modal-head p{font-size:.8rem;color:var(--ink-soft);margin-top:3px}
+  .search-wrap{padding:12px 20px}
+  .search{width:100%;padding:10px 14px;border:1px solid var(--line);border-radius:999px;background:var(--surface);
+    color:var(--ink);font-size:.95rem;font-family:var(--sans)}
+  .search:focus{outline:none;border-color:var(--ink-soft)}
+  .packs{padding:2px 20px 10px;border-bottom:1px solid var(--line-soft)}
+  .packs-label{font-size:.62rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:8px}
+  .pack{display:inline-block;font-size:.8rem;font-weight:600;padding:6px 13px;border-radius:999px;border:1px solid var(--line);
+    background:var(--surface);color:var(--ink);cursor:pointer;margin:0 6px 7px 0;transition:.12s}
+  .pack:hover{border-color:var(--ink);background:var(--chip)}
+  .pack small{color:var(--ink-soft);font-weight:500;margin-left:3px}
+  .catalog{overflow-y:auto;padding:4px 20px 20px}
+  .grp{font-size:.62rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft);
+    margin:16px 0 6px;padding-bottom:4px;border-bottom:1px solid var(--line-soft)}
+  .src{display:flex;align-items:center;gap:11px;padding:9px 2px}
+  .src .sdot{width:9px;height:9px;border-radius:50%;flex:none}
+  .src .sinfo{flex:1;min-width:0}
+  .src .sname{font-size:.92rem;font-weight:600}
+  .src .smeta{font-size:.72rem;color:var(--ink-soft);text-transform:capitalize}
+  .src button{flex:none;font-size:.76rem;font-weight:600;padding:5px 13px;border-radius:999px;cursor:pointer;border:1px solid var(--ink);background:var(--ink);color:var(--bg);transition:.12s}
+  .src button.added{background:transparent;color:var(--ink-soft);border-color:var(--line)}
+  .src .noconn{font-size:.72rem;color:var(--ink-soft);font-style:italic}
+  .noresult{text-align:center;color:var(--ink-soft);padding:28px 10px;font-size:.88rem}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="mast">
+      <div class="brand">Kiosk<small>Your outlets &middot; one stream</small></div>
+      <div class="mast-right">
+        <span id="status"></span>
+        <button class="icon-btn" id="theme" title="Toggle theme">&#9673;</button>
+      </div>
+    </div>
+  </div>
+  <div class="controls">
+    <div class="wrap">
+      <div class="ctl-row"><span class="ctl-label">Topics</span><div class="chips" id="topicChips"></div></div>
+      <div class="ctl-row"><span class="ctl-label">Sources</span><div class="chips" id="outletChips"></div></div>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div id="noticeSlot"></div>
+  <div class="bar"><span id="count"></span><a id="reset">Reset filters</a></div>
+  <div class="feed" id="feed"></div>
+</div>
+
+<!-- Add-source modal -->
+<div class="overlay" id="overlay">
+  <div class="modal" role="dialog" aria-modal="true">
+    <div class="modal-head">
+      <h2>Add a source <button id="closeModal" title="Close">&times;</button></h2>
+      <p>Search your publications and tap Add. Saved to this browser.</p>
+    </div>
+    <div class="search-wrap"><input class="search" id="searchBox" placeholder="Search for a publication&hellip;" autocomplete="off"></div>
+    <div class="packs" id="packs"></div>
+    <div class="catalog" id="catalogList"></div>
+  </div>
+</div>
+
+<script>
+/* ========================================================================
+   KIOSK — frontend
+   - Loads connectors.json (the source catalog) so both the chips and the
+     Add-source search stay in sync with what the fetcher pulls. Falls back
+     to a built-in core list if connectors.json can't be loaded (preview).
+   - Reads feed.json for live articles; falls back to bundled sample data.
+   - Each visitor's library (chosen sources), filters, and theme are saved
+     to their own browser (localStorage).
+   ======================================================================== */
+
+const TOPICS = [
+  {id:'breaking', label:'Breaking'}, {id:'business', label:'Business'},
+  {id:'sports', label:'Sports'}, {id:'food', label:'Food'},
+  {id:'art', label:'Art'}, {id:'travel', label:'Travel'},
+];
+const GROUP_ORDER = ['National','Wire','International','Bay Area','Boston','Regional','Food','Culture','Travel','Sports'];
+
+// One-tap bundles shown in the Add-source panel. Ids must exist in connectors.json;
+// any not in the catalog are skipped. Edit freely.
+const PACKS = [
+  {id:'essentials', label:'Essentials',     sources:['nyt','wsj','ap','npr','guardian']},
+  {id:'bayarea',    label:'Bay Area',       sources:['sfc','sfgate','sfstandard','kqed']},
+  {id:'wire',       label:'Wire services',  sources:['ap','reuters','npr','axios','bbc']},
+  {id:'arts',       label:'Arts & Leisure', sources:['atlantic','hyperallergic','eatersf','afar','pm']},
+];
+
+// Core fallback catalog (the 10 defaults) — used only if connectors.json fails to load.
+const FALLBACK_CATALOG = [
+  {id:'nyt',label:'The New York Times',short:'NYT',color:'#111111',group:'National',default:true,topics:['breaking','business','sports','food','art','travel']},
+  {id:'wsj',label:'The Wall Street Journal',short:'WSJ',color:'#0b4b8f',group:'National',default:true,topics:['breaking','business']},
+  {id:'lat',label:'Los Angeles Times',short:'LA Times',color:'#9b1b1b',group:'National',default:true,topics:['breaking','business','sports','art','travel']},
+  {id:'sfc',label:'San Francisco Chronicle',short:'SF Chronicle',color:'#0a7d73',group:'Bay Area',default:true,topics:['breaking','food','sports','travel']},
+  {id:'sfgate',label:'SFGATE',short:'SFGATE',color:'#c85a13',group:'Bay Area',default:true,topics:['breaking','food','travel']},
+  {id:'globe',label:'The Boston Globe',short:'Boston Globe',color:'#3a3a8c',group:'Boston',default:true,topics:['breaking','sports','food']},
+  {id:'buff',label:'The Buffalo News',short:'Buffalo News',color:'#1f7a3d',group:'Regional',default:true,topics:['breaking','sports']},
+  {id:'pm',label:'Paris Match',short:'Paris Match',color:'#b3122d',group:'International',default:true,topics:['art','travel']},
+  {id:'ap',label:'The Associated Press',short:'AP',color:'#d21b1b',group:'Wire',default:true,topics:['breaking','business','sports']},
+  {id:'npr',label:'NPR',short:'NPR',color:'#5b2d8e',group:'Wire',default:true,topics:['breaking','business','sports']},
+];
+
+// ---- sample fallback articles (shown when feed.json is empty/preview) ----
+const NOW = Date.now(), M = 60000;
+const SAMPLE = [
+  {outlet:'nyt',topic:'breaking',headline:'Storm System Knocks Out Power to Thousands Across the Northeast',dek:'Utilities warned restoration could stretch into the weekend as more snow moves in.',ago:14},
+  {outlet:'ap',topic:'breaking',headline:'Lawmakers Return to Washington Facing a Year-End Funding Deadline',dek:'Negotiators signaled a short-term deal was within reach but warned of a narrow path.',ago:22},
+  {outlet:'sfgate',topic:'breaking',headline:'Magnitude 4.2 Quake Rattles the Bay Area; No Major Damage Reported',dek:'The shaking was felt from the Peninsula to the East Bay early this morning.',ago:38},
+  {outlet:'npr',topic:'breaking',headline:'Winter Storm Prompts Travel Warnings Across the Upper Midwest',dek:'Forecasters urged drivers to stay off roads as visibility dropped near zero.',ago:47},
+  {outlet:'wsj',topic:'business',headline:'Fed Signals Patience on Rate Cuts as Inflation Cools Unevenly',dek:'Policymakers left the door open to holding steady into the new year.',ago:26},
+  {outlet:'nyt',topic:'business',headline:'A Chipmaker\u2019s Earnings Beat Lifts a Jittery Tech Sector',dek:'Strong data-center demand outweighed softer guidance.',ago:70},
+  {outlet:'lat',topic:'business',headline:'Port of Los Angeles Posts Record Container Volume to Close the Year',dek:'Officials credited early holiday restocking and easing bottlenecks.',ago:110},
+  {outlet:'globe',topic:'sports',headline:'Celtics Rally in the Fourth to Extend Their Home Win Streak',dek:'A 14-2 run over the final three minutes put the game away.',ago:45},
+  {outlet:'ap',topic:'sports',headline:'Title Contenders Jockey for Seeding as the Regular Season Winds Down',dek:'A packed holiday slate reshuffled the standings.',ago:66},
+  {outlet:'buff',topic:'sports',headline:'Bills Clinch the Division With a Statement Win in the Cold',dek:'The defense forced four turnovers in sub-zero wind chills.',ago:130},
+  {outlet:'sfc',topic:'food',headline:'The Mission\u2019s Newest Tasting Menu Is Worth the Wait',dek:'A former pop-up settles in with ten precise courses.',ago:60},
+  {outlet:'nyt',topic:'food',headline:'A Simple Weeknight Braise for the Deep of Winter',dek:'Onions, wine, and time turn a cheap cut into dinner.',ago:140},
+  {outlet:'nyt',topic:'art',headline:'A Sprawling Retrospective Reintroduces a Forgotten Modernist',dek:'Four decades of canvases make the case for a reappraisal.',ago:95},
+  {outlet:'lat',topic:'art',headline:'Inside the Getty\u2019s Ambitious New Photography Wing',dek:'The expansion doubles the gallery space for the medium.',ago:165},
+  {outlet:'pm',topic:'art',headline:'Dans l\u2019atelier du photographe qui a saisi un si\u00e8cle d\u2019histoire',dek:'Portfolio : quarante ans de reportages, du front aux coulisses du pouvoir.',ago:80},
+  {outlet:'nyt',topic:'travel',headline:'36 Hours in a Coastal Town That Slows You Down',dek:'Tide pools, a good bakery, and nowhere to be.',ago:120},
+  {outlet:'sfc',topic:'travel',headline:'Three Weekend Escapes Within Easy Reach of the Bay',dek:'Redwoods, hot springs, and a fog-free coastline.',ago:250},
+  {outlet:'pm',topic:'travel',headline:'Carnet de voyage : trois jours sur la c\u00f4te amalfitaine',dek:'Villages perch\u00e9s, citronniers et une Italie hors saison.',ago:210},
+  {outlet:'globe',topic:'travel',headline:'A Cold-Weather Road Trip Through Coastal Maine',dek:'Lighthouses, lobster rolls out of season, empty beaches.',ago:300},
+];
+function sampleArticles(){
+  return SAMPLE.map(a=>({outlet:a.outlet,topic:a.topic,headline:a.headline,dek:a.dek,url:'#',
+    published:new Date(NOW-a.ago*M).toISOString()}));
+}
+
+// --------------------- catalog + data loading ---------------------
+let CATALOG=[], catalogById={}, DEFAULT_IDS=[];
+let LIVE=false, GENERATED=null, ARTICLES=[];
+const topicById=Object.fromEntries(TOPICS.map(t=>[t.id,t]));
+
+async function loadCatalog(){
+  try{
+    const r=await fetch('connectors.json',{cache:'no-store'});
+    if(r.ok){const c=await r.json(); if(Array.isArray(c)&&c.length){CATALOG=c;}}
+  }catch(e){}
+  if(!CATALOG.length) CATALOG=FALLBACK_CATALOG;
+  catalogById=Object.fromEntries(CATALOG.map(c=>[c.id,c]));
+  DEFAULT_IDS=CATALOG.filter(c=>c.default).map(c=>c.id);
+  if(!DEFAULT_IDS.length) DEFAULT_IDS=CATALOG.map(c=>c.id);
+}
+async function loadArticles(){
+  try{
+    const r=await fetch('feed.json',{cache:'no-store'});
+    if(r.ok){const d=await r.json(); const arts=Array.isArray(d)?d:(d.articles||[]);
+      if(arts.length){LIVE=true;GENERATED=d.generated||null;return arts;}}
+  }catch(e){}
+  LIVE=false; return sampleArticles();
+}
+
+// --------------------- state ---------------------
+const KEY='kiosk.prefs.v2';
+let state=loadState();
+function loadState(){
+  try{const s=JSON.parse(localStorage.getItem(KEY)); if(s) return s;}catch(e){}
+  return null; // set after catalog loads
+}
+function initState(){
+  // Fresh visitor starts empty and builds their own Kiosk — no pre-loaded sources or topics.
+  if(!state){ state={library:[], sources:[], topics:[], theme:'auto'}; }
+  state.library=(state.library||[]).filter(id=>catalogById[id]);
+  state.sources=(state.sources||[]).filter(id=>state.library.includes(id));
+  state.topics=(state.topics||[]).filter(id=>topicById[id]);
+  if(!state.theme) state.theme='auto';
+}
+function saveState(){try{localStorage.setItem(KEY,JSON.stringify(state));}catch(e){}}
+
+// --------------------- rendering ---------------------
+function esc(s){return (s||'').replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));}
+function relTime(d){
+  const m=Math.round((Date.now()-d.getTime())/M);
+  if(m<1)return 'just now'; if(m<60)return m+' min ago';
+  const h=Math.round(m/60); if(h<24)return h+' hr ago';
+  return Math.round(h/24)+' d ago';
+}
+function renderChips(){
+  document.getElementById('topicChips').innerHTML=TOPICS.map(t=>
+    `<span class="chip ${state.topics.includes(t.id)?'on':''}" data-type="topic" data-id="${t.id}">${t.label}</span>`).join('');
+  const src=state.library.map(id=>{
+    const o=catalogById[id]; if(!o) return '';
+    return `<span class="chip ${state.sources.includes(id)?'on':''}" data-type="outlet" data-id="${id}">
+      <span class="dot" style="color:${o.color}"></span>${esc(o.short)}</span>`;
+  }).join('');
+  document.getElementById('outletChips').innerHTML=src+
+    `<span class="chip chip-add" id="addSource">+ Add source</span>`;
+}
+function renderFeed(){
+  const arts=ARTICLES
+    .filter(a=>state.topics.includes(a.topic)&&state.sources.includes(a.outlet))
+    .map(a=>({...a,_d:new Date(a.published)})).sort((a,b)=>b._d-a._d);
+  const feed=document.getElementById('feed');
+  document.getElementById('count').textContent=
+    `${arts.length} ${arts.length===1?'story':'stories'} \u00b7 ${state.sources.length} of ${state.library.length} sources`;
+  if(!arts.length){
+    feed.style.columns='auto';
+    let msg;
+    if(!state.library.length){
+      msg=`<div class="big">Build your Kiosk</div>
+        Add the publications you want to read, then pick your topics.
+        <div style="margin-top:18px"><button class="chip chip-add" id="onboardAdd" style="font-size:.9rem;padding:9px 18px">+ Add sources</button></div>`;
+    }else if(!state.topics.length){
+      msg=`<div class="big">Pick a topic</div>Turn on a topic above to see stories from your sources.`;
+    }else if(!state.sources.length){
+      msg=`<div class="big">No sources on</div>Turn a source back on above, or add one.`;
+    }else{
+      msg=`<div class="big">Nothing matches</div>Try another topic or source.`;
+    }
+    feed.innerHTML=`<div class="empty">${msg}</div>`;
+    return;
+  }
+  feed.style.columns='';
+  feed.innerHTML=arts.map((a,i)=>{
+    const o=catalogById[a.outlet]||{short:a.outlet,color:'#888'}, t=topicById[a.topic]||{label:a.topic};
+    const href=a.url&&a.url!=='#'?a.url:'#';
+    return `<a class="card ${i===0?'lead':''}" href="${esc(href)}" target="_blank" rel="noopener noreferrer">
+      <div class="meta"><span class="outlet" style="color:${o.color}">${esc(o.short)}</span>
+      <span class="topic-tag">${esc(t.label)}</span><span class="time">${relTime(a._d)}</span></div>
+      <div class="hed">${esc(a.headline)}</div><div class="dek">${esc(a.dek)}</div></a>`;
+  }).join('');
+}
+function renderStatus(){
+  const el=document.getElementById('status');
+  el.innerHTML=LIVE
+    ? `<span class="live-dot"></span>Updated ${new Date(GENERATED||Date.now()).toLocaleTimeString([], {hour:'numeric',minute:'2-digit'})}`
+    : `<span class="live-dot preview"></span>Preview`;
+}
+function renderNotice(){
+  if(LIVE||sessionStorage.getItem('kiosk.noticeDismissed'))return;
+  document.getElementById('noticeSlot').innerHTML=
+    `<div class="notice"><div><b>Preview data.</b> Showing sample stories. Once this is on GitHub and the
+      feed updater runs, it fills with real headlines from your sources \u2014 each links out to its own site.</div>
+      <button id="dismiss" title="Dismiss">&times;</button></div>`;
+}
+function render(){renderChips();renderFeed();renderStatus();renderNotice();}
+
+// --------------------- add-source modal ---------------------
+function openModal(){
+  document.getElementById('overlay').classList.add('open');
+  const box=document.getElementById('searchBox'); box.value=''; renderPacks(); renderCatalog('');
+  setTimeout(()=>box.focus(),30);
+}
+function renderPacks(){
+  const packs=PACKS.map(p=>({...p, have:p.sources.filter(id=>catalogById[id])}))
+                   .filter(p=>p.have.length);
+  document.getElementById('packs').innerHTML = packs.length
+    ? `<div class="packs-label">Starter packs \u2014 add a bundle in one tap</div>`+
+      packs.map(p=>`<button class="pack" data-pack="${p.id}">${esc(p.label)}<small>${p.have.length}</small></button>`).join('')
+    : '';
+}
+function addPack(pid){
+  const p=PACKS.find(x=>x.id===pid); if(!p)return;
+  p.sources.forEach(id=>{ if(catalogById[id]){
+    if(!state.library.includes(id)) state.library.push(id);
+    if(!state.sources.includes(id)) state.sources.push(id);
+  }});
+  if(!state.topics.length) state.topics=TOPICS.map(t=>t.id); // first bundle lights up all topics
+  saveState(); renderChips(); renderFeed(); closeModal();
+}
+function closeModal(){document.getElementById('overlay').classList.remove('open');}
+function renderCatalog(q){
+  q=(q||'').trim().toLowerCase();
+  const list=CATALOG.filter(c=>!q || c.label.toLowerCase().includes(q) || (c.short||'').toLowerCase().includes(q));
+  const byGroup={};
+  list.forEach(c=>{(byGroup[c.group||'Other']=byGroup[c.group||'Other']||[]).push(c);});
+  const groups=[...GROUP_ORDER.filter(g=>byGroup[g]), ...Object.keys(byGroup).filter(g=>!GROUP_ORDER.includes(g))];
+  const el=document.getElementById('catalogList');
+  if(!list.length){el.innerHTML=`<div class="noresult">No connector for \u201c${esc(q)}\u201d yet.<br>Tell AK and it's a one-line add.</div>`;return;}
+  el.innerHTML=groups.map(g=>`<div class="grp">${esc(g)}</div>`+byGroup[g].map(c=>{
+    const added=state.library.includes(c.id);
+    const topics=(c.topics||[]).join(' \u00b7 ');
+    return `<div class="src">
+      <span class="sdot" style="background:${c.color}"></span>
+      <div class="sinfo"><div class="sname">${esc(c.label)}</div><div class="smeta">${esc(topics)}</div></div>
+      <button class="${added?'added':''}" data-add="${c.id}" title="${added?'Tap to remove':'Add to your Kiosk'}">${added?'\u2713 Added':'Add'}</button>
+    </div>`;
+  }).join('')).join('');
+}
+function toggleSource(id){
+  if(!catalogById[id])return;
+  if(state.library.includes(id)){
+    state.library=state.library.filter(x=>x!==id);
+    state.sources=state.sources.filter(x=>x!==id);
+  }else{
+    state.library.push(id);
+    if(!state.sources.includes(id)) state.sources.push(id);
+  }
+  saveState();
+  renderCatalog(document.getElementById('searchBox').value);
+  renderChips(); renderFeed();
+}
+
+// --------------------- interactions ---------------------
+document.addEventListener('click',e=>{
+  if(e.target.id==='addSource'||e.target.id==='onboardAdd'){openModal();return;}
+  if(e.target.id==='closeModal'||e.target.id==='overlay'){closeModal();return;}
+  const packBtn=e.target.closest('[data-pack]');
+  if(packBtn){addPack(packBtn.dataset.pack);return;}
+  const addBtn=e.target.closest('[data-add]');
+  if(addBtn){toggleSource(addBtn.dataset.add);return;}
+  const chip=e.target.closest('.chip');
+  if(chip&&chip.dataset.type){
+    const {type,id}=chip.dataset, key=type==='topic'?'topics':'sources';
+    state[key]=state[key].includes(id)?state[key].filter(x=>x!==id):[...state[key],id];
+    saveState();renderChips();renderFeed();return;
+  }
+  if(e.target.id==='reset'){
+    state.topics=TOPICS.map(t=>t.id); state.sources=[...state.library]; saveState();renderChips();renderFeed();
+  }
+  if(e.target.id==='dismiss'){
+    try{sessionStorage.setItem('kiosk.noticeDismissed','1');}catch(e){}
+    document.getElementById('noticeSlot').innerHTML='';
+  }
+});
+document.getElementById('searchBox').addEventListener('input',e=>renderCatalog(e.target.value));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal();});
+
+const root=document.documentElement;
+function applyTheme(){state.theme==='auto'?root.removeAttribute('data-theme'):root.setAttribute('data-theme',state.theme);}
+document.getElementById('theme').addEventListener('click',()=>{
+  state.theme=state.theme==='auto'?'light':state.theme==='light'?'dark':'auto';saveState();applyTheme();
+});
+
+// --------------------- boot ---------------------
+(async()=>{
+  await loadCatalog();
+  initState(); saveState(); applyTheme();
+  ARTICLES=await loadArticles();
+  render();
+})();
+</script>
+</body>
+</html>
