@@ -1,60 +1,425 @@
 {
- "generated": "2027-01-02T02:03:11.827270+00:00",
+ "generated": "2027-01-02T09:21:30.890101+00:00",
  "count": 300,
  "articles": [
+  {
+   "outlet": "ap",
+   "topic": "politics",
+   "headline": "US and Israel relaunch campaign against Iran as Israel says it targeted Iran's supreme leader",
+   "dek": "US and Israel relaunch campaign against Iran as Israel says it targeted Iran's supreme leader AP News",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNejVTRW9YMWZWN19KNVVqRDhQUHZuay0tQmhkaG9Nd2dTeEJuSlhUX0NXbzJRd1N0X2hQSm1qajUtWXg3SkktQkxOYmp0dmdVeGRTYmJKR1VFZ1JiakJjcDJwZ0t1NTh6MEZFODVZMjhOM1BXcWxNUmFqdXI1TXEzd3hJSHJySUJEam5NWXB4ay1tb2c?oc=5",
+   "published": "2027-01-02T09:15:00+00:00"
+  },
+  {
+   "outlet": "reuters",
+   "topic": "business",
+   "headline": "US, Israel strike Iran in major escalation of 10-month-old war",
+   "dek": "US, Israel strike Iran in major escalation of 10-month-old war Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
+   "published": "2027-01-02T09:13:22+00:00"
+  },
+  {
+   "outlet": "reuters",
+   "topic": "business",
+   "headline": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+   "dek": "Renewed attacks on Iran put fresh upward pressure on oil prices Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE?oc=5",
+   "published": "2027-01-02T08:31:56+00:00"
+  },
+  {
+   "outlet": "wsj",
+   "topic": "business",
+   "headline": "Russia Wants to Crush Ukraine’s Economy. Businesses Are Putting Up a Fight.",
+   "dek": "Russia Wants to Crush Ukraine’s Economy. Businesses Are Putting Up a Fight. WSJ",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNTloM2xkbF91MUVlSVNteld5dFNTVzExMWx4TzNYUTFSdm5NYVdSUHR1NTNiS1FPQnJITE5LNXk4NzZMbk1xb2NTSV9CTFF3RmN0Nk1LeDZrUWpfVzhLWVB0eVBxcXRlUDd5clM2OWVaNUZhcmNNSkZuUmJGcm1NQ2hUNUFtSzZFQ1hIcENwcS0tOGtPVnNKeUo0Q01vUTNsQlNYUEZiNzlVME0?oc=5",
+   "published": "2027-01-02T08:27:44+00:00"
+  },
+  {
+   "outlet": "wsj",
+   "topic": "business",
+   "headline": "How Betting Apps Have Hooked a New Generation of Teenage Gamblers",
+   "dek": "How Betting Apps Have Hooked a New Generation of Teenage Gamblers WSJ",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdVFTWGdCdjEyb0ZlWEktWTMzRlZkU01Ga0hFN2thTURXLUFneXJqcm5LOEpERHNYazVla2ZGMnNTVktuQm9nd195anRYR0ppQkhhaVRreU9IX3doUzdCSGY2bXd0Z2JQUTBFMmN5V2N6M3lTTWtXQ0VDMk16S0hTcF9iUFE5RVI0RGVzeTdEWXV4bi1pbkhNNUtRbnNMYnZ4Y2JQNFc1cU9QQ3owT3c?oc=5",
+   "published": "2027-01-02T08:07:07+00:00"
+  },
+  {
+   "outlet": "nyt",
+   "topic": "business",
+   "headline": "After New Strikes on Iran, Flights in the Persian Gulf Face Disruptions",
+   "dek": "The resumption of fighting in the region, home to some of the world’s busiest airports, threatened to set back aviation and tourism businesses starting to recover.",
+   "url": "https://www.nytimes.com/2027/01/02/business/iran-war-flights-grounded-qatar-uae.html",
+   "published": "2027-01-02T07:55:12+00:00"
+  },
   {
    "outlet": "nyt",
    "topic": "top",
    "headline": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up",
    "dek": "Five passengers were taken to a hospital after the pilots declared an emergency and the plane landed with its nose gear up at the Fort Lauderdale-Hollywood International Airport on Friday evening.",
    "url": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html",
-   "published": "2027-01-02T01:40:57+00:00"
-  },
-  {
-   "outlet": "reuters",
-   "topic": "top",
-   "headline": "US-Israel attacks raise question over fate of Iran’s new supreme leader",
-   "dek": "US-Israel attacks raise question over fate of Iran’s new supreme leader Reuters",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMnpzX1Y2UTV2Ym9mWFB0RVlIVEstbUFXNVZCdnh4ZjJCdE9yVWEtYXNjUmlxODFLazB4QjhKckUwQTdGVXA1TDNxMzNuWDdsTUNkbm5iSU9BanRpTTVSdUdxS29BTXJkMDVZSjk1YVZHZUVnNGMtRjU0VFZCOUU1cWU5bjN4eS1WU21XMVVPVnVseUI3LVNMMWU5TWtYQWQ3SE8xRVA1NVI5Ym54amZUdzg3c2U3RDN1WENqbTlB?oc=5",
-   "published": "2027-01-02T01:40:04+00:00"
-  },
-  {
-   "outlet": "nyt",
-   "topic": "top",
-   "headline": "Eisenkot to Israelis: Prepare for ‘Challenging Days’ of War With Iran",
-   "dek": "The new prime minister said the attack aimed at “inflicting significant, long-term damage.” He also suggested that the campaign could be a “prolonged effort.”",
-   "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-eisenkot-warning.html",
-   "published": "2027-01-02T01:39:43+00:00"
+   "published": "2027-01-02T07:31:33+00:00"
   },
   {
    "outlet": "axios",
    "topic": "top",
-   "headline": "U.S. drops \"Mother of All Bombs\" on Iran, official says",
-   "dek": "U.S. drops \"Mother of All Bombs\" on Iran, official says Axios",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE03Rkh5OGptRVgtRXA4TUZQb1czbzItbTFvSzJwTUZ5VkVOXzFfV3I3Z0p6cE1uaU40YmFVdTFvVnVlbHFCeF9OR1VMczg5b3h5UkJOTDJBUWZYY2MtMm40eWRpQnBsVUdVU1E?oc=5",
-   "published": "2027-01-02T01:38:26+00:00"
+   "headline": "The road back to war: Inside Trump's decision to strike Iran again",
+   "dek": "The road back to war: Inside Trump's decision to strike Iran again Axios",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9QblZ3d3Q0SHJCb0xGN09LZi1oNjhQTUU4azcybnZRdUpXM1RYLWVFVUJKbUcyMktYWGpaczB2YW5IczgzdUkwYmE3enMtbkpLNkQ3YUVpc3hVZTVLQTB2RWpyaUo2d2cyRnEtbHlVTXU1R1FzdXdPUDVQTm0?oc=5",
+   "published": "2027-01-02T07:11:11+00:00"
+  },
+  {
+   "outlet": "wapo",
+   "topic": "climate",
+   "headline": "Storm soaks California amid wind and flood warnings; Rose Bowl postponed",
+   "dek": "Storm soaks California amid wind and flood warnings; Rose Bowl postponed The Washington Post",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSkxNaGhVV3RDQmtjUld6RjVyN0RfYzkyUzRKbDh3MVJpaTdQZ3ZvRndZRkc2LUgwbWtaYlFyYlRSd2h1SDBpZjZVYkVPQi10VzBKT1YyNHFjenZPaURGSnQ5TjA3Vm1kclE3aWxhOGx5VkpwWW9sU0Q3TXJWemVick5MVFlMaXFacU95ZW9WcHdkUQ?oc=5",
+   "published": "2027-01-02T07:00:32+00:00"
+  },
+  {
+   "outlet": "guardian",
+   "topic": "travel",
+   "headline": "10 alternative city breaks: readers’ favourite European getaways",
+   "dek": "10 alternative city breaks: readers’ favourite European getaways The Guardian",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcVN5UGs5RnpBQUwtUlh5TXZlUlFMR0hhN3V6bldyZ2VtVWZBR21MMDdWaTB6bGtiMzhmRTU2ekFkcU1ueTMwU1NTOU91c2pBd1dac2tpUWp1SU5vNUdEek1WVFZ6YVJpZGd0cFp6cnRxd19BSmdQaHM1dDRCY3NUekE3c2VNZ2lWcGhFV25TdFJ0NlJ5YTF1bGp4MjlJdFBaWUVZZ2J6eG4?oc=5",
+   "published": "2027-01-02T07:00:00+00:00"
+  },
+  {
+   "outlet": "bbc",
+   "topic": "top",
+   "headline": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+   "dek": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky BBC",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAzTW1FUUtLVzRwS0xtTmJpWk9qd0FMc21jaVRkcC1ZVl9XXzdxRFFFMEFSR2gwT1hTRThEWnpwU3dOd2hSVmJHRUdKcjdhYjNDaHZqb3JydWY?oc=5",
+   "published": "2027-01-02T06:53:12+00:00"
+  },
+  {
+   "outlet": "nyt",
+   "topic": "business",
+   "headline": "Iran Has Upended How Oil Is Shipped With Attacks on Tankers",
+   "dek": "The war initially stopped exports through the Strait of Hormuz. While crude is flowing again, the region’s energy trade has changed drastically.",
+   "url": "https://www.nytimes.com/2027/01/02/business/iran-war-strait-of-hormuz.html",
+   "published": "2027-01-02T06:35:55+00:00"
+  },
+  {
+   "outlet": "axios",
+   "topic": "top",
+   "headline": "San Diego police issue evacuation warning as storm hits",
+   "dek": "San Diego police issue evacuation warning as storm hits Axios",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPV1d2TGJBUm5UXzNnZG5QcjM5UVgzbXVPX1RIMVhIdlpxcVFsd3dtLWtYMWtOMXcwOS1rbjNhamFJcFNrSEY4bHpLeXlQVmVSb1M3RmtUelMwNDVVdmppamNmTnIxVG1FTm5tM2dNcVNoNlVOWGxVR1oxV0Q4dlVEbkkwbXRlZEo3RFVHNW5UcnZneEhNT2NDaGo0MkRwMjRh?oc=5",
+   "published": "2027-01-02T06:33:45+00:00"
+  },
+  {
+   "outlet": "espn",
+   "topic": "sports",
+   "headline": "Rockets have fallen 'way below' standard, Durant says, as skid reaches four",
+   "dek": "Rockets have fallen 'way below' standard, Durant says, as skid reaches four ESPN",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNam9Hc0J0S0pxRnFBU2k1dllDVzRMMkxXTHF6YlI2cGw0NklQR2UtOWc1OFMxMmlqTzJxbFlidjlUR2xsRl93dF9PSm43Y2FvdXFHbkhnVnk2NVllaXlvSXhIZ21ZbVluRkI3S3ZpX0Q3ZlhFZ25uNGFaZExRemg3SkdlUFlpbEI1YjBDNjlfaHlFSFJJcVhEV1V6Y2ZOaWc?oc=5",
+   "published": "2027-01-02T06:32:00+00:00"
+  },
+  {
+   "outlet": "bbc",
+   "topic": "top",
+   "headline": "What we know about US and Israel's latest strikes on Iran",
+   "dek": "What we know about US and Israel's latest strikes on Iran BBC",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MZWp6R19CR2NQbG5JbmdIdG01YjZHT196cDRFRjFEMVdKSHV3YzRNZW1SZng5MFFDSEpXU25vMVQwbk5ya1otVFExSmxrQkhiX2hGaElTbkZQNHM?oc=5",
+   "published": "2027-01-02T06:21:36+00:00"
+  },
+  {
+   "outlet": "axios",
+   "topic": "politics",
+   "headline": "U.S. and Israel launch major strikes against Iran",
+   "dek": "U.S. and Israel launch major strikes against Iran Axios",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6SnR1TmdTejVnbFhselpxeGVaa1FlTC1EWUNoa3drd1Bac2hNcm5kdjJHVDJncGVKMTdiNndlWktteTM0TG0wOHdpbHdZQTA2N2Q0bl9XWlRUNkNnWkFZSFlQamNIMFNOSkhtbm1B?oc=5",
+   "published": "2027-01-02T06:16:24+00:00",
+   "also": [
+    "npr",
+    "wsj"
+   ]
+  },
+  {
+   "outlet": "sfc",
+   "topic": "top",
+   "headline": "Woman slain in Hayes Valley home, San Francisco police say",
+   "dek": "Woman slain in Hayes Valley home, San Francisco police say San Francisco Chronicle",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcHBuYVk3b3JpWjRfczF3VFZ0QnlEOHF4a0FkU2xBaE1iSjZSN05GWm5NNnc1YUJYWW9reUhjcnkwejBfT01uZ1gteDlpaEwzU2lzd0Uta0pYRkZEc1ZEZmFvbUhPdFNPbDk3V2t1WFVWN3hnYWlOOHd0SXRDX25Eakd4N2xaZw?oc=5",
+   "published": "2027-01-02T06:01:54+00:00"
+  },
+  {
+   "outlet": "bbc",
+   "topic": "top",
+   "headline": "David Miliband says 2027 'shaping up to be year of living dangerously'",
+   "dek": "David Miliband says 2027 'shaping up to be year of living dangerously' BBC",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpVGVPN2RnQXhrbUhNd2Zmbnh4UkxxTXk3T0xPZm9BeHVMVHNKd28xcGpjQ2JBNV9BN2oxX2xLci1aZEtuQ1ZHZHFldHdTdzZCTkRmd3VObEk4c1U?oc=5",
+   "published": "2027-01-02T06:01:22+00:00"
+  },
+  {
+   "outlet": "espn",
+   "topic": "sports",
+   "headline": "Without Jayson Tatum, Paul George keeps Celtics surging in 14th straight victory",
+   "dek": "Without Jayson Tatum, Paul George keeps Celtics surging in 14th straight victory ESPN",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPd1pfQnBqYXhOSXlUUnRHRjBJeW9Femc5aDNHZDhKX3hUWjVRSlZqVjVtd1RTRGhuY2V5QTdhaWhOYkJ2NmxmMC1NOW1ETm5ienVOYllsRDRuVElzRHE1OGtMTlFaVS1sZnBvdXppSGNKc2lTUmdUeExkN1BIcEJlM0tmYThwWnVCOC1PYUJxZHg0V29VZ1JYeTdBdXJaZE9JYW9J?oc=5",
+   "published": "2027-01-02T05:57:00+00:00"
+  },
+  {
+   "outlet": "globe",
+   "topic": "top",
+   "headline": "US drops ‘Mother of All Bombs’ in renewed joint attack against Iran",
+   "dek": "US drops ‘Mother of All Bombs’ in renewed joint attack against Iran The Boston Globe",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5FaUdvbW0xeFlmUlo3S016YXVEMDY2aWtrRWFzNzNqNmM5S29aN1owM1U0eEVERUhfU3E0TktFdHNMV1drNkt6cm9Ud0lrS2w5QV9aTEF0OWlBZnpaUjNlNnVWNFNkNkY4X01yQUZ6ZXBMYXhyUGo3Rg?oc=5",
+   "published": "2027-01-02T05:39:45+00:00",
+   "also": [
+    "axios"
+   ]
+  },
+  {
+   "outlet": "bbc",
+   "topic": "top",
+   "headline": "Traitors series 5 reviews: 'A delightfully chaotic start' but is novelty 'wearing off'?",
+   "dek": "Traitors series 5 reviews: 'A delightfully chaotic start' but is novelty 'wearing off'? BBC",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LajRQWHdpREdqTkRaWmtnMm9Kb01sSm9VUEZMX3g0eGpQMHdBLTRfR1NKVVJDbFd3amVzTXdaRElHbmVFM0FBY2E0a2FSbDNIbVUzcjQ1TENrMnc?oc=5",
+   "published": "2027-01-02T05:27:29+00:00"
   },
   {
    "outlet": "ap",
    "topic": "politics",
-   "headline": "US and Israel launch joint campaign against Iran as unpopular war intensifies anew",
-   "dek": "US and Israel launch joint campaign against Iran as unpopular war intensifies anew AP News",
+   "headline": "Congress is getting younger after Democratic victories, AP analysis shows",
+   "dek": "Congress is getting younger after Democratic victories, AP analysis shows AP News",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPckVPWU11alNCUzVyaFdZVVQxM2hwOEZmeTVwTG93SjlVVFNFZ1AwRElBTmxZbVpIbC1UYmhQNC1RUWpSVWhDUUVNcHNEblBhMjZkdjZ2LVBpZGt4SzgybUxGNkdnc0tOV3Rwc0Y0c3hmSy1XU25KVjQwMG1NM1dPTkRFN2MtbGQ3WEc1Z2FURS1iVVFEZVREb0R3?oc=5",
+   "published": "2027-01-02T05:15:00+00:00"
+  },
+  {
+   "outlet": "nyt",
+   "topic": "top",
+   "headline": "Massive Strikes in Iran and Trump’s Unclear End Game",
+   "dek": "President Trump took the nation back to war against Iran without explaining how this round will achieve what previous bombing did not.",
+   "url": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-strikes-end-game.html",
+   "published": "2027-01-02T05:03:33+00:00"
+  },
+  {
+   "outlet": "ap",
+   "topic": "politics",
+   "headline": "US and Israel launch joint campaign against Iran as unpopular war intensifies again",
+   "dek": "US and Israel launch joint campaign against Iran as unpopular war intensifies again AP News",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOc1JvUUp3bTFBdDFUY252N3Q1Rl9lMEs2TzlhY2IzbkpjNFZFNVJldklnQXhrYmdlN1FuRWRmd1FvMHdzcDN5ZUF3Wm53R0s3RXF2WmlwYWZfM0kyNzNWdXpJeHY2cW1yZnRlOG13MmtlOHdibjhEbXA2cWlnQWVENWNiOS1lS25HRUNMZV80aw?oc=5",
-   "published": "2027-01-02T01:33:00+00:00",
-   "also": [
-    "globe"
-   ]
+   "published": "2027-01-02T04:44:00+00:00"
+  },
+  {
+   "outlet": "wsj",
+   "topic": "top",
+   "headline": "AI Companies Face Backlash Over Mishandling of User Data",
+   "dek": "AI Companies Face Backlash Over Mishandling of User Data WSJ",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNREprdlZMcHV4NU5tc0dYU0o3Mk5RWUx6RWlWdDZhRVpRSHpUMXoxTTYxRnJlUklhcmladlF5c0d2Z01OZ2RMOTlBdndkVHQxUUhSRDFOSUx2OXVOeG1KbzlPWUkxQ2NnaXY4YXdJcmhIQ3JFWHh4Q1NfR0F2NkNiVWx1b3F4RV8zdTZEaFFkam5hTnJPSWg3RA?oc=5",
+   "published": "2027-01-02T04:22:00+00:00"
+  },
+  {
+   "outlet": "lat",
+   "topic": "top",
+   "headline": "U.S. and Israel revive strikes on Iran as unpopular war intensifies anew",
+   "dek": "U.S. and Israel revive strikes on Iran as unpopular war intensifies anew Los Angeles Times",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdVU0RkRQTVQ2UFA3N0FPVTJFbGVSZDN1MDJucXlidFVDXzZEUVlHLTZKQl9OanVEaHRUSGZveUR5Q191Unp4UzRiaWlBZEFwMUN4U20xenpjV0hZR3g1QnNvVVU5WTJMMUhuVFlpdElDYWQ3VHZHandiTmRfVnlDaXhDZGFDNlhLaTVvSzJfaXI5V1YzT3FfR1QyR1RqR3ZLRmd5VHJYdHlGZ05Rc2p3TnBMMEhZUnZYcEtSOHlRM2VCWVpvdEVj?oc=5",
+   "published": "2027-01-02T04:11:56+00:00"
+  },
+  {
+   "outlet": "espn",
+   "topic": "sports",
+   "headline": "76ers' LeBron James, two days after turning 42, bags second triple-double in row",
+   "dek": "76ers' LeBron James, two days after turning 42, bags second triple-double in row ESPN",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQa2xiWHJsZFJNMjFFZ1EwLUY4T1hrVGx1SDUzZmVtTHpsQ0lleXNfQ0dkZEEyNHhueGZsNHotbnR1X2RORktObE82bzBkaFY0NHlVMTVLaU5pR1BTa0Q2cWI1MElyU2hweWhaVk92TUs1eVRFMVZtTGRWMlFxdERfWUNrQXlCOUJ1LWN5QU8wanhfV01pQUlaTWd2VHNZUDhWc3c?oc=5",
+   "published": "2027-01-02T04:08:00+00:00"
   },
   {
    "outlet": "axios",
    "topic": "top",
-   "headline": "U.S. and Israel launch major strikes against Iran",
-   "dek": "U.S. and Israel launch major strikes against Iran Axios",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6SnR1TmdTejVnbFhselpxeGVaa1FlTC1EWUNoa3drd1Bac2hNcm5kdjJHVDJncGVKMTdiNndlWktteTM0TG0wOHdpbHdZQTA2N2Q0bl9XWlRUNkNnWkFZSFlQamNIMFNOSkhtbm1B?oc=5",
-   "published": "2027-01-02T01:31:28+00:00",
+   "headline": "Iran, AI and Insulin: House Democrats plot their first 25 votes back in power",
+   "dek": "Iran, AI and Insulin: House Democrats plot their first 25 votes back in power Axios",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdWVLdTU0aE9fcTYzWkhRMEJYM2JmMHdtYTVEOHZVN3RhN2hvVWNMcW5CbFJrQmxYQ0VmRlFEQWI4ZmdhMS1MMDFHT09INVNacXE5RkxtbUw1X3I5bkNaWEFWeExfQWk5YkVLNHFjY1FYbUxBS21wajNSUXlzVXQyaUdRUWVWT1pI?oc=5",
+   "published": "2027-01-02T04:04:04+00:00"
+  },
+  {
+   "outlet": "axios",
+   "topic": "top",
+   "headline": "Gulf leaders urged Trump not to strike Iran. Now their region faces retaliation.",
+   "dek": "Gulf leaders urged Trump not to strike Iran. Now their region faces retaliation. Axios",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPc3l5QzZaTHdnZTVNdTkwTkxyT0JObjNQV2hXY3ByaUpxSEpNaUFZTEdoUUcwX2xPdXF1TmkwZUdpNExxRlBtYUZkR09CZVJrZEh2dF9UU3NZT0ctTmt5RlJ0ZWJZYk1Ocy1Ndm42ZXB3S20xT1JmVzFWX1Z1cl91bQ?oc=5",
+   "published": "2027-01-02T03:46:36+00:00"
+  },
+  {
+   "outlet": "nyt",
+   "topic": "top",
+   "headline": "The Los Angeles Flood Control System Confronts a Deluge",
+   "dek": "The system can hold vast amounts, and what it cannot is channeled to the aquifer.",
+   "url": "https://www.nytimes.com/2027/01/01/weather/los-angeles-flood-control-dams.html",
+   "published": "2027-01-02T03:45:05+00:00"
+  },
+  {
+   "outlet": "npr",
+   "topic": "top",
+   "headline": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
+   "dek": "Cuba shows strike damage as U.S. intelligence offers cautious assessment NPR",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQLVVTUm03a2RsUWVDMlg3UTlKamxQclp6elY4QUdpSndSS3I0Q09laUlpNVU1S3N0bGtUd05COWU1X0FLbTd5di1BR2kybFNfOWNpY2o0aXFEakdKMzNrT29qNUhfU0xCbkNQQ3lQMlpBZVdGc2w5WTBQN1prQUpHSml0M05UbVNUZG41RXliX3FiNUVZaXNzVXBOVjRrdw?oc=5",
+   "published": "2027-01-02T03:38:24+00:00"
+  },
+  {
+   "outlet": "nyt",
+   "topic": "top",
+   "headline": "Congressional Democrats Vow to Curb Trump’s Use of Military Force",
+   "dek": "“The new Senate Democratic majority will use every constitutional tool at our disposal to rein him in,” Senator Chuck Schumer said in a statement.",
+   "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-strikes-trump-congress-democrats.html",
+   "published": "2027-01-02T03:37:19+00:00"
+  },
+  {
+   "outlet": "bbc",
+   "topic": "top",
+   "headline": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+   "dek": "Analysis: Trump reignites Iran war and readies for fight with Congress BBC",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Nc1NnVVR1VnYzaEhQck5aYzkzams4bEdZc0R6a21iYXBVR1hOcWFubkF4MUMyaFAzNHEzbDJ2eHVLZ1hEd3EzTVpPbUJkdXRyMGNBNUFTVFVoYWc?oc=5",
+   "published": "2027-01-02T03:28:53+00:00"
+  },
+  {
+   "outlet": "ap",
+   "topic": "sports",
+   "headline": "Warriors GM Mike Dunleavy says center Kristaps Porzingis left team 'high and dry' after new contract",
+   "dek": "Warriors GM Mike Dunleavy says center Kristaps Porzingis left team 'high and dry' after new contract AP News",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMFlQems2VnkwY3RQcDBkWlZIMlc5WDhtbWV2cEZ5dWFSZVhoaXYwZVFBel9ZVm9sMy1tdGlZUW5NT2liODN2aWFnVTRtNmRWcmpPQWVzWVJHUG5Ldk9SdGYxVTNRVFNLSko1ZzJUaThhaC03dVVDdmdDWlF4bEtraGdHdmRpdGRrbEZmZWlaczZxeGYtVE9aeHJPbXk?oc=5",
+   "published": "2027-01-02T03:28:00+00:00",
    "also": [
-    "npr"
+    "sfc",
+    "sfstandard"
    ]
+  },
+  {
+   "outlet": "espn",
+   "topic": "sports",
+   "headline": "Steph Curry, Steve Kerr not part of Warriors' decision to trade Draymond Green",
+   "dek": "Steph Curry, Steve Kerr not part of Warriors' decision to trade Draymond Green ESPN",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNjBGa1BvMlpKbEVmVHJieE1HNjRvMDgyWjd1U2x6MzZWTFFxQkxTajVNUENfbXo4SXZURWhjbkxmblQ0djZpM2NKbXU0UnVCWlpFU3kxak1OUnNxVTVhVldlcW9qYUFmMnRwaU1TNnM2RmFpajVuRHFiYThoZVNUZWNQMHV3NS1fdkpEdzE3QWFacXBXMjV0SHlZSVYzUQ?oc=5",
+   "published": "2027-01-02T03:27:00+00:00"
+  },
+  {
+   "outlet": "wsj",
+   "topic": "top",
+   "headline": "Opinion | This Time, Win the Iran War",
+   "dek": "Opinion | This Time, Win the Iran War WSJ",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1JZ1U4WGdQOEdYV3ZkeVBKTXVvRXJSenBrUldjR183dnFJYWEyNlN0OGNHcG9qeG9VZ29mZy1EOUd2aFFUeG5FYWhKWmhsLVVXbWd0QjUteTl4RDYzdnphWldCYS04RU55Q3BpRnFVNVk?oc=5",
+   "published": "2027-01-02T03:11:00+00:00"
+  },
+  {
+   "outlet": "wsj",
+   "topic": "politics",
+   "headline": "The Game of Chicken at the Center of France’s Election",
+   "dek": "The Game of Chicken at the Center of France’s Election WSJ",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN0Fva3Q2X0ZKUHB1d1JMTHZSQUt2eEEyQnNHRjI0WTRiaWlpUjdGRmRIRmRDUXY3Z2YtUm5qNjdPUXkxNG1GdkVYSUd1aGJnMFFrTGpPTHl2SS1MVHBxSWJzckJKc2hRWjRUUkhIVmZiUFJvTU5RTzZDLTN1MF9vMGtOR3o0QWp6VFZkaUFPOW5qZnZKYmdqY3J5WQ?oc=5",
+   "published": "2027-01-02T03:00:00+00:00"
+  },
+  {
+   "outlet": "nyt",
+   "topic": "top",
+   "headline": "Storm Brings Fresh Devastation to Altadena, Hit Hard by Wildfires",
+   "dek": "After half of the area’s homes were razed by fire, torrential rains and a tornado tore through the area and turned construction sites into mud.",
+   "url": "https://www.nytimes.com/2027/01/01/weather/california-floods-fire-altadena.html",
+   "published": "2027-01-02T02:56:43+00:00"
+  },
+  {
+   "outlet": "axios",
+   "topic": "top",
+   "headline": "What to know about the \"Mother of All Bombs\" the U.S. dropped on Iran",
+   "dek": "What to know about the \"Mother of All Bombs\" the U.S. dropped on Iran Axios",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE52b3hxNmZpWnVMRTZpb0RxN2FIZVZsbEg5QkdRN09aeXl3LXEzR1A4WGZWaW5INDhjNzk3U3hRTHJJaGExTXJGMHZWLVZkcm9OVXF6UVEzQThycVdFRl9rV2JELXZSN3l4?oc=5",
+   "published": "2027-01-02T02:48:45+00:00"
+  },
+  {
+   "outlet": "atlantic",
+   "topic": "politics",
+   "headline": "Trump Takes Another Shot at Iran",
+   "dek": "Trump Takes Another Shot at Iran The Atlantic",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeTdKcUcxbTdsSDFMX1JVM1p1U3FEUEQyVkFrbXhsMkZFa3QxWEpkV3NKUktselItTkhyRTJPY0I3dW1WbUg5VFhiTV93bmcxTmVzMGhBUFNTYWNBNDZzZndlQnJwXzFyV0djVllibS04T3YxSjE2WEZpTEk4YUdYQ2JGMW9XVzFwZ2RkWWhmdHQ?oc=5",
+   "published": "2027-01-02T02:47:00+00:00"
+  },
+  {
+   "outlet": "nyt",
+   "topic": "politics",
+   "headline": "Trump Declassifies Sensitive Intelligence on Iran",
+   "dek": "The White House plans to detail some of the material on Saturday as the president seeks to justify renewing the war.",
+   "url": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-intelligence.html",
+   "published": "2027-01-02T02:44:00+00:00"
+  },
+  {
+   "outlet": "nyt",
+   "topic": "top",
+   "headline": "Facing a New Political Order, Trump Shows That He Can Still Set the Agenda",
+   "dek": "Missiles began falling on Iran roughly 36 hours before a new Democratic Congress takes over on Capitol Hill, setting the stage for a clash over who is really in charge in Washington for the next two years.",
+   "url": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-war-power.html",
+   "published": "2027-01-02T02:39:09+00:00"
+  },
+  {
+   "outlet": "wapo",
+   "topic": "politics",
+   "headline": "Cuba expanded drone program after Venezuela raid, spy chiefs tell Congress",
+   "dek": "Cuba expanded drone program after Venezuela raid, spy chiefs tell Congress The Washington Post",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOT3dvdVZJLUNvdEhkZ3NBYllna01jenA5T3gwRlRHRXNRY3U2OFlGWTF2SlRUX2dpWTBVb1NJeWhYazVSUXM2My1ocUdDSXY1Vk1iVTNEZmtXVllVaE1CSE9uUG5Fa3dIWjBVTEZSVGcteXdhTlllNk9ERm5QcDRId3B5RWNmdkdralVEU2pPTGNEY21rWEpSb01fMlg0T3RMQ0N1V1ByamJkeVd2X25sMW5BelNwd1NrZkxycjNHVGM4bW5MT3c?oc=5",
+   "published": "2027-01-02T02:36:14+00:00"
+  },
+  {
+   "outlet": "bbc",
+   "topic": "top",
+   "headline": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+   "dek": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup BBC",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00NGNNbHZ3clJSV1UxVktTWDBiTzl3QlB6VFlKbmhlZXNJLWpXNkxHb0s1RFNVX0N4OGhkV2ZYMGxaME9MR0Z2WWV4c1EzMG5xV18tZHg4OC1ZSEE?oc=5",
+   "published": "2027-01-02T02:33:52+00:00"
+  },
+  {
+   "outlet": "ap",
+   "topic": "politics",
+   "headline": "Democrats preparing war powers resolutions to halt Trump in Iran, Cuba",
+   "dek": "Democrats preparing war powers resolutions to halt Trump in Iran, Cuba AP News",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdGlsdXd1RGN2RmR6Y1ZESzZwZDcwUmsybzduQlJqQk9hRWdobEdURmlBY21ZRU83c0l0cF8zZlVWM3c0ZFV3N0huT21NZlg4QUQtRUpjXzJtQ0p3Y3R2V05sa3RaOU8zQWtfMENjb0dwdVNKdURHaDNIV3AwNmJEdFExYVJabm5PQWlzYnNvcVUwNElKVm1rRWxZWGZ5Zw?oc=5",
+   "published": "2027-01-02T02:31:08+00:00"
+  },
+  {
+   "outlet": "guardian",
+   "topic": "climate",
+   "headline": "Could we fix the climate crisis by 2050? This is what it would take",
+   "dek": "Could we fix the climate crisis by 2050? This is what it would take The Guardian",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdmJBZVdYeko2eHlmMEdzX0dwcG9PdWdQYXZ5MjdpbHJpazhsSHdyUC01WnUyNGFlekd6cVNPdXB6UXVudDA2bDZSdzdUSk9zOFVuWXFMdVpHODdoVnkwYU9RNEZkeW5WR29reXlaMnVvSmRDbjl3ZkI3UDFtbm1pNUNfRW1qbjk1OG4xTTZGaW93WDZhWnlFM2lhWHB5QVdud01BVGhYdThkTmR3TkZB?oc=5",
+   "published": "2027-01-02T02:31:00+00:00"
+  },
+  {
+   "outlet": "guardian",
+   "topic": "climate",
+   "headline": "‘Sunshine Saturday’: Britons’ holiday plans clouded by Iran war, AI and climate crisis",
+   "dek": "‘Sunshine Saturday’: Britons’ holiday plans clouded by Iran war, AI and climate crisis The Guardian",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWVZWTHhELTQyOXE2Y0JteVpnU3hwckExYnR3OXNTOVJ5ZmlKRzBJYVk2WWFwSkVmOC1PRHZMVGo4WFlvSlA4dTRudjM4eVdMSHJaTElKM01nRVVKeFI2VDV0cGdrUnNoazdmS1B3Wm5HaHRZMXNTSXNkaVE1eGdFYkxSdkVxSlpNaHp4UFBwNDI3cGEtN1VOWTF2ZmhVTXVhRUtTdVR1R2l2WkE?oc=5",
+   "published": "2027-01-02T02:30:00+00:00"
+  },
+  {
+   "outlet": "espn",
+   "topic": "sports",
+   "headline": "Nuggets' Kris Dunn suspended 1 game for 'forcibly' hitting Rudy Gobert in face",
+   "dek": "Nuggets' Kris Dunn suspended 1 game for 'forcibly' hitting Rudy Gobert in face ESPN",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRkdTS18xcUZsUTR1dEk3MVZvVXJWYjFicGhEMHZGYld3dUswQnhmREZGOXZ0eFFHbkNFT3FXSGMxVGM3U0VkYnA2dUhnaFJzQXJvck5mRC1jX2o3V3V6MUJZYWgxOTNOcldsWFppZGR5M3BkZ3M1eFluMG5hcTJ3LXdpenl1QlJSamFB?oc=5",
+   "published": "2027-01-02T02:26:00+00:00"
+  },
+  {
+   "outlet": "wsj",
+   "topic": "top",
+   "headline": "Why Trump’s Show of Force Won’t Rebuild America’s Global Dominance",
+   "dek": "Why Trump’s Show of Force Won’t Rebuild America’s Global Dominance WSJ",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1PZDd4Sm1kSk9acmRmTWNmejcwUWFqUVZWbG5URV9RU2FDOU1iZ3N0SUZYQkFKMlgzS0E1YXlsbVEwUXNicXNocVZjMzZXX1ZlQlhpZ2NWS2pzaXhEdkhB?oc=5",
+   "published": "2027-01-02T02:00:00+00:00"
+  },
+  {
+   "outlet": "wsj",
+   "topic": "top",
+   "headline": "Cuba’s Drone Program Reflects Its Rulers’ Evolving Guerrilla Mindset",
+   "dek": "Cuba’s Drone Program Reflects Its Rulers’ Evolving Guerrilla Mindset WSJ",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZkZ1VTBVQzBUcnJ1bUE5OVZkR3IzSmpPbXozWmZFdlg1STFJaWozMFRMR1NTOXNJNXk2LTliT0hDSWdXR0hUTk5VeVpTWEliQXZROWIyLVZjdVctSEJHN1M4S0tac09kbnE4cWtsM0dJRGE2T1Q1TFJxaXRGMC1fMUJ5VE13MmRZbEV3azRFMjRBOVNDM1k5VGQ1XzQtVWtKRHZPRWNRN3BfZXFKcVBJ?oc=5",
+   "published": "2027-01-02T02:00:00+00:00"
+  },
+  {
+   "outlet": "espn",
+   "topic": "sports",
+   "headline": "Georgia's Rasean Dinkins acknowledges CFP handcuffs celebration in poor taste",
+   "dek": "Georgia's Rasean Dinkins acknowledges CFP handcuffs celebration in poor taste ESPN",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSmZEY0FKX3owMTBEUzhfNDViX0lXM1FVdUpTY0JLd1N0Wm1iSHR1VGtfdnM5U01HcUQ0cGxUdmlXOVZzTzBic21QUzVUT0RUdlhmbi1wbDc4TENqci03UFpiZW1OS3EwbmduNDlKcWNvVUgxVWI2ZzRYd1Y5QTJieUR0RjYtcVBadEkxT2RIUWhWUUpfd045eTNXLVNoRjJBVGlBTEVNSW5oS1FYNEpndA?oc=5",
+   "published": "2027-01-02T01:54:00+00:00"
   },
   {
    "outlet": "ap",
@@ -65,28 +430,12 @@
    "published": "2027-01-02T01:24:00+00:00"
   },
   {
-   "outlet": "espn",
-   "topic": "sports",
-   "headline": "Sources: Georgia lineman Elijah Griffin suffers season-ending injury",
-   "dek": "Sources: Georgia lineman Elijah Griffin suffers season-ending injury ESPN",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONngyNGJjRjhjN2dqc1Q5dm9zWU5qVHQ5Vmwxdk9lVC03SmlLTnhnZ3JfdldxcVJhN0lDb2s2aUJsdWlua2Z6cUxnRW43MlIzT1hKM3dLYjlyWUdqdXdYcHNJamFUbG5nVXQ1bkNtbmthWEViVUlOVWpxdXh6RzRzNm9YX3Y2QlZVZVVrbXVkaU9CbWhkQklYZ1NLbnY3WHlvWFItelg2QldMT3N2VFVYeTRFNjFJVkFM?oc=5",
-   "published": "2027-01-02T01:24:00+00:00"
-  },
-  {
-   "outlet": "nyt",
-   "topic": "top",
-   "headline": "A Sinkhole Opened Under a Home as Storm Battered Southern California",
-   "dek": "A Hollywood Hills resident was awakened by the sound of a sinkhole opening up under her house as a powerful storm battered Southern California. Someone fell into a hole elsewhere in the city and was rescued.",
-   "url": "https://www.nytimes.com/2027/01/01/weather/california-sinkholes-storm.html",
-   "published": "2027-01-02T01:20:19+00:00"
-  },
-  {
-   "outlet": "wsj",
-   "topic": "top",
-   "headline": "JetBlue Flight Makes Emergency Landing After Malfunction in Fort Lauderdale",
-   "dek": "JetBlue Flight Makes Emergency Landing After Malfunction in Fort Lauderdale WSJ",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYzI0QnJ0cEFMX2hiaHJobFFEclZ6NmlhcktKaW4wSXVRVzBOT3RUMW9OaTdiMEQ3eGpoV2VYMVB0dnd0V3BUTTJGMGpnN0VESHNOMG5aVzhRSmZOVjFHUU1UTDNSNDk4cEtJMmdORjBQTEhBVnp5TXJhZF9obGxMTUxpNEdZODdZTXQxSWtQVDBuUkc4TjlfRHhWNGFZZ3ZTek1ydzd0bW9HUlNfSkdCVUswQnlPS1dOLTk2QVVHVQ?oc=5",
-   "published": "2027-01-02T01:19:00+00:00"
+   "outlet": "reuters",
+   "topic": "business",
+   "headline": "North Korean economy supported by Russia and China ties, but gains are uneven",
+   "dek": "North Korean economy supported by Russia and China ties, but gains are uneven Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONGRMTGp1empxeVZVYVJTZG9oNWdZbHdvdDh4YnZjdmJBRFpvRUhDOEFhUVNQeF9LQVZiYlZFODdJc3lUaXc5NTZja1ZlS29qMnpjUkh6LUF1LU82aWdpdDlndmRmRTYtT1AzUVFMdWVDWnpmdUtVOUVpRjF2blpMSFVZdTdnaEYzYjlhZ0ZTZmNSZm9yZGpPWmV3VktBdG0wTWI5Y0czMWwwTG0zWG8tR1JYMkdMUUFoSTJJ?oc=5",
+   "published": "2027-01-02T01:14:45+00:00"
   },
   {
    "outlet": "npr",
@@ -97,44 +446,36 @@
    "published": "2027-01-02T01:13:46+00:00"
   },
   {
-   "outlet": "wapo",
-   "topic": "climate",
-   "headline": "Storm soaks California amid wind and flood warnings; Rose Bowl postponed",
-   "dek": "Storm soaks California amid wind and flood warnings; Rose Bowl postponed The Washington Post",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSkxNaGhVV3RDQmtjUld6RjVyN0RfYzkyUzRKbDh3MVJpaTdQZ3ZvRndZRkc2LUgwbWtaYlFyYlRSd2h1SDBpZjZVYkVPQi10VzBKT1YyNHFjenZPaURGSnQ5TjA3Vm1kclE3aWxhOGx5VkpwWW9sU0Q3TXJWemVick5MVFlMaXFacU95ZW9WcHdkUQ?oc=5",
-   "published": "2027-01-02T01:12:47+00:00"
-  },
-  {
-   "outlet": "wapo",
-   "topic": "top",
-   "headline": "Cuba expanded drone program after Venezuela raid, spy chiefs tell Congress",
-   "dek": "Cuba expanded drone program after Venezuela raid, spy chiefs tell Congress The Washington Post",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOT3dvdVZJLUNvdEhkZ3NBYllna01jenA5T3gwRlRHRXNRY3U2OFlGWTF2SlRUX2dpWTBVb1NJeWhYazVSUXM2My1ocUdDSXY1Vk1iVTNEZmtXVllVaE1CSE9uUG5Fa3dIWjBVTEZSVGcteXdhTlllNk9ERm5QcDRId3B5RWNmdkdralVEU2pPTGNEY21rWEpSb01fMlg0T3RMQ0N1V1ByamJkeVd2X25sMW5BelNwd1NrZkxycjNHVGM4bW5MT3c?oc=5",
-   "published": "2027-01-02T01:10:12+00:00"
-  },
-  {
-   "outlet": "espn",
-   "topic": "sports",
-   "headline": "Gunner Stockton, No. 1 Georgia rout BYU to reach CFP semifinals",
-   "dek": "Gunner Stockton, No. 1 Georgia rout BYU to reach CFP semifinals ESPN",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYnN3NlE0SUNJQkVOTm5MQ0tJY0FnVjNNcm9rMThsbFdjYy1qTnJtNThXLUpvYnBhRXpzejRUdU9TcE9oc2Ntci1ManFpbWEzcUo2OE9tajlZdHhxYVBzTDg5TXd4eVU2My1oODJfZS1GSGlkQnRiU2p2YVBuZXBRaU80b01zQ3RDTWl0c1BMSUVLTHZNcU9xYXdJWnhmZTk4eUF0MldHWlF3dmxfbzY2WQ?oc=5",
-   "published": "2027-01-02T00:46:00+00:00"
-  },
-  {
    "outlet": "lat",
    "topic": "politics",
-   "headline": "President Trump says U.S. and Israel have launched joint campaign against Iran",
-   "dek": "President Trump says U.S. and Israel have launched joint campaign against Iran Los Angeles Times",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdVU0RkRQTVQ2UFA3N0FPVTJFbGVSZDN1MDJucXlidFVDXzZEUVlHLTZKQl9OanVEaHRUSGZveUR5Q191Unp4UzRiaWlBZEFwMUN4U20xenpjV0hZR3g1QnNvVVU5WTJMMUhuVFlpdElDYWQ3VHZHandiTmRfVnlDaXhDZGFDNlhLaTVvSzJfaXI5V1YzT3FfR1QyR1RqR3ZLRmd5VHJYdHlGZ05Rc2p3TnBMMEhZUnZYcEtSOHlRM2VCWVpvdEVj?oc=5",
-   "published": "2027-01-02T00:45:00+00:00"
+   "headline": "Trump vetoes bill to return 860 acres of ancestral land to Pechanga tribe",
+   "dek": "Trump vetoes bill to return 860 acres of ancestral land to Pechanga tribe Los Angeles Times",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVFlLRDhtS2ZvVTBSNXE4akgwZjdMOHBFaW1oaHoyVXRjZnoxMFd1R0x5M3ZzcF9lWkpWNTZrcnZJdEhhemFiOUZBLTRjVlRoc0hfeXhISldXNEJBLVJkZ1RDdFNyS19FNjh6dUh4MHJURkNqTUlzaWR6WVQ0cnZlMHhxZldMOWdtaXNuVlZiZ1hENFIxLXVPUjRmeVZMZXdFMzNrendRWHRHM0pSQ1FNc0VYelROQQ?oc=5",
+   "published": "2027-01-02T01:07:00+00:00"
   },
   {
-   "outlet": "reuters",
-   "topic": "top",
-   "headline": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
-   "dek": "US, Israel launch new airstrikes against Iran after months-long lull in fighting Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
-   "published": "2027-01-02T00:30:18+00:00"
+   "outlet": "axios",
+   "topic": "politics",
+   "headline": "House Democrats make it much harder to oust Hakeem Jeffries as speaker",
+   "dek": "House Democrats make it much harder to oust Hakeem Jeffries as speaker Axios",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWV3NExBQlpvV2VUbWlOQXhSbGxkX2tWcGdqTnBfQU5jZWY1X0JwRWpIeTNQbWJ0dk1hamU0SzVITFNBV1Frd0FqaXk3eG9qVEk5UmgwMlNEOXh6QjFtR3E2XzZBMjNFQVI0cGNyY09BWF9sb3RlX285cTZVeEN1T1dCaw?oc=5",
+   "published": "2027-01-02T01:06:23+00:00"
+  },
+  {
+   "outlet": "sfc",
+   "topic": "sports",
+   "headline": "49ers’ Christian McCaffrey week to week with kidney issue, out for Eagles",
+   "dek": "49ers’ Christian McCaffrey week to week with kidney issue, out for Eagles San Francisco Chronicle",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOd3pHMkZTYkdhTlNMQzZxUVVfU3pZM3Z2TjRPYk53WDBhdXozS0Fqc3hRRVctNXFSbkxzVzAwNkNBdjliQjg2MnhhRDNtb1gxVWFrcGdieXV4d3dBWnFxcTg4U2twS01GWVVzbkV1czRGZktQZWJEaEdqY1dJU0RtZW00YnRVQlhFcTNSZjh1aFdWN1QzLVhoRkRYM3dxaGV3ckFPQmJVMA?oc=5",
+   "published": "2027-01-02T00:43:20+00:00"
+  },
+  {
+   "outlet": "ap",
+   "topic": "sports",
+   "headline": "NBA enters 2027 with Wembanyama dominating, the Lakers and Celtics rolling, and maybe some surprises",
+   "dek": "NBA enters 2027 with Wembanyama dominating, the Lakers and Celtics rolling, and maybe some surprises AP News",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORC13MXRhQ0JtQ0JReWtudWZjVVRYY2hiR1FOSF9pMWlTUEpWY0JQaEVFVVRGd3JSX2JKbVV5UFlCQTByUVFOUEVxOHJiY0F0WnpQeHo4Tm4tMl9qd0pYdjRPLWhuQTdfaS1kZVVQd2ttREZFUWVaM3dwQkJGNEFnRU1iMnhDTVBsWWQ0RTln?oc=5",
+   "published": "2027-01-02T00:43:00+00:00"
   },
   {
    "outlet": "lat",
@@ -145,14 +486,6 @@
    "published": "2027-01-02T00:29:11+00:00"
   },
   {
-   "outlet": "axios",
-   "topic": "top",
-   "headline": "Democrats, poised for new power, slam fresh Iran strikes",
-   "dek": "Democrats, poised for new power, slam fresh Iran strikes Axios",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQ0pMTy1SbEJjanFwMUswWnJCSE9TODNMY3lZSjFPMm1mX0ZLMTFva3RlRHZ1QWtDSWpjd19uZ0xrWld3Zkc5WXV3MGpTUEgweHJ2OTJuZ0E1NGFjYUg0NjQxNVRGQXdYb2FORVlld2hNSFRwZDJTQ05MamhzOHVjbmVmTWtIaDQ?oc=5",
-   "published": "2027-01-02T00:18:15+00:00"
-  },
-  {
    "outlet": "wapo",
    "topic": "obituaries",
    "headline": "California Supreme Court rejects Newsom’s plans to empty death row",
@@ -161,98 +494,20 @@
    "published": "2027-01-02T00:12:04+00:00"
   },
   {
-   "outlet": "espn",
-   "topic": "sports",
-   "headline": "Backup QB Tramell Jones among three Gators heading to portal",
-   "dek": "Backup QB Tramell Jones among three Gators heading to portal ESPN",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTjByVlg5czFURmtORkxBdVJKVWxaNmJYZl9VNWtfQTFKcTlQazRHcXdhZ3FHVzdTYnFSSVJRbDNXMnZveVVrZlA5WWhQZUNodVBqSzBzWGpNNllwVEhIT2tXRDVJbGE2ZFQyVWhsQmJ0M1lWZE0wLVN6aGUzdEhUSG9jY2VudlJYZHNyd1c3NTlaYVgwcVg5SHNDN2xGdENZU0I0?oc=5",
-   "published": "2027-01-02T00:09:00+00:00"
-  },
-  {
-   "outlet": "wsj",
-   "topic": "top",
-   "headline": "The 10 Best Places to Visit in 2027",
-   "dek": "The 10 Best Places to Visit in 2027 WSJ",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWmtLUFR3WjNnZkhQR3pKQV9pSHoxQS1DaFZVdWhyWkRjd0lVRjkwd3lIMnVyMUV5NVBMcFByMTJyUFhtaXZFUlZuaWFCRG1LUHN0eXg4azVYWjUtbW5rYmhZRTc4ZXBwcnNZNVZZbHVFMS1Pb2syRHYydzNkUVM2eW1NaGg0UVVtQTA5SA?oc=5",
-   "published": "2027-01-02T00:00:00+00:00"
-  },
-  {
-   "outlet": "nyt",
-   "topic": "top",
-   "headline": "Trump Cites Iran’s Conduct and Diplomatic Failures in Announcing the New Strikes",
-   "dek": "The president noted “increasingly brazen conduct” by Tehran in explaining the U.S. initiative.",
-   "url": "https://www.nytimes.com/2027/01/01/world/middleeast/trump-iran-strikes-diplomatic-failures.html",
-   "published": "2027-01-01T23:59:17+00:00"
-  },
-  {
-   "outlet": "sfc",
-   "topic": "sports",
-   "headline": "Warriors GM Mike Dunleavy says Kristaps Porzingis ‘left us high and dry’ … and Porzingis responds",
-   "dek": "Warriors GM Mike Dunleavy says Kristaps Porzingis ‘left us high and dry’ … and Porzingis responds San Francisco Chronicle",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORllYQmptU2VqWkNnbVNBMDlZREdybXl0ZDJpNnM0MnRSSkd0bmZaaUpick41OGpfUmpEUjIwZXEyQmY1eUMzX0tSempoeFdSeDNOMl9GWW5YcXViLVpHNG5KTEE1TFVPcGRtVnlSNmJlbWVZcFBLQXp1cFBPNDd6aFVDNUhfcFo2VzJYRkRaS0lDazBrdERLcWhiRWJZTUxDOVc5b3ZQaUdZaEk2cWc?oc=5",
-   "published": "2027-01-01T23:56:21+00:00",
-   "also": [
-    "sfstandard"
-   ]
-  },
-  {
    "outlet": "axios",
+   "topic": "politics",
+   "headline": "Democrats, poised for new power, slam fresh Iran strikes",
+   "dek": "Democrats, poised for new power, slam fresh Iran strikes Axios",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQ0pMTy1SbEJjanFwMUswWnJCSE9TODNMY3lZSjFPMm1mX0ZLMTFva3RlRHZ1QWtDSWpjd19uZ0xrWld3Zkc5WXV3MGpTUEgweHJ2OTJuZ0E1NGFjYUg0NjQxNVRGQXdYb2FORVlld2hNSFRwZDJTQ05MamhzOHVjbmVmTWtIaDQ?oc=5",
+   "published": "2027-01-02T00:03:31+00:00"
+  },
+  {
+   "outlet": "ap",
    "topic": "top",
-   "headline": "House Dems make it much harder to oust Jeffries as speaker",
-   "dek": "House Dems make it much harder to oust Jeffries as speaker Axios",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWV3NExBQlpvV2VUbWlOQXhSbGxkX2tWcGdqTnBfQU5jZWY1X0JwRWpIeTNQbWJ0dk1hamU0SzVITFNBV1Frd0FqaXk3eG9qVEk5UmgwMlNEOXh6QjFtR3E2XzZBMjNFQVI0cGNyY09BWF9sb3RlX285cTZVeEN1T1dCaw?oc=5",
-   "published": "2027-01-01T23:54:11+00:00"
-  },
-  {
-   "outlet": "axios",
-   "topic": "top",
-   "headline": "Trump threatens Iran obliteration as war reignites",
-   "dek": "Trump threatens Iran obliteration as war reignites Axios",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBkcVhES05HN3lHeFBfZWJoQ2UtbHlrS3pOaTI2Qmd3TXpCMVVBRGo0SkNJR3k0ejViY1Y3U2ZTbWxvWXAxbFFKZ21jb2xWd1VkbmlpdTB2cEo1cmNXUE9faHpLdno5SDN1ajdJ?oc=5",
-   "published": "2027-01-01T23:48:45+00:00"
-  },
-  {
-   "outlet": "bbc",
-   "topic": "top",
-   "headline": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
-   "dek": "Burnham urged alternative to Iran strikes in Trump call, No 10 says BBC",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9tdjgyWVBKbktuYXQxaUlWOWdHbm8tMm8yVnpiVy02ZEVhTTliaXRZVHF0RmVQVTFyY183ZXBMV1hLWlpTZ1p3WXAyaEJHbWNWTmJlblFfc0ljbmc?oc=5",
-   "published": "2027-01-01T23:42:46+00:00"
-  },
-  {
-   "outlet": "reuters",
-   "topic": "top",
-   "headline": "Trump says US struck Iran in missile, aerial and drone attack",
-   "dek": "Trump says US struck Iran in missile, aerial and drone attack Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeGhzNktlaTl1TWk2MS1ITzhhQjBIcGJraTR0SF94aVhuNmwzOHU3VGk4cm4tME1UVW0ya1dnYUhNU0tDSUp1eWhNc0dsY2ZvVmpIYl9JREpmWi1NNHBXNXhhV1hGYjkwY29FX0pyY2xrMWZxdjZxLUZBMFNfZ3FwU0RvU2xoZlR4UjY3SVhPZ25CS0JvaHp1OFUxUnBGdVVoOUUwbGw0M1daU0E?oc=5",
-   "published": "2027-01-01T23:31:43+00:00"
-  },
-  {
-   "outlet": "espn",
-   "topic": "sports",
-   "headline": "49ers to take on Eagles without Christian McCaffrey, Mike Evans, Deebo Samuel",
-   "dek": "49ers to take on Eagles without Christian McCaffrey, Mike Evans, Deebo Samuel ESPN",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWTVjSlNqcGZtU2prTjBnX210NlhUQlppUEsxNTdmOEVGdE9DVUw5cmViUW1EdTkyUXkwdWZvYUNaUWVnUFcwaWlBTG1KTmlzWUstb28yM1FjQ1lXX2JlZjJMQXFVZlBLRjdJTEo4am5LeGJTbnY1aVdsLTRxbU9QVWZoMVRYY0VyVVNLZm5B?oc=5",
-   "published": "2027-01-01T23:26:00+00:00"
-  },
-  {
-   "outlet": "reuters",
-   "topic": "top",
-   "headline": "Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports",
-   "dek": "Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZE5uOS1JR3pEdTFNUlpHUEZsWTY3ejBteW1YYzJCUkdwMTZySFlORU1iSEw4U2VXS2c3WHFWTmZETGVtQzI2WkpON2Y4NVdtRy1mNnoxT1lJbjNuSU41WXVKbUhhRGkwdEdLRTZnbGhHX0tidkc4dTBQSm92YWpabEhKUEVwbVMxSXdXUHpxLUx1eEJhZDdiZHFLaHNndTYzZk43QVZJWldfUGswRGZKbW9kNjdWXzZseXRFYzMwRGRoMkJZbWM3YQ?oc=5",
-   "published": "2027-01-01T23:19:46+00:00",
-   "also": [
-    "axios"
-   ]
-  },
-  {
-   "outlet": "espn",
-   "topic": "sports",
-   "headline": "Kirk Ferentz says failed fake by Iowa in CFP loss to Notre Dame was 'mishap'",
-   "dek": "Kirk Ferentz says failed fake by Iowa in CFP loss to Notre Dame was 'mishap' ESPN",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTVFqLVdET3ltVXhiWVk0WVNjbHRMU014VXpsNnlVQmFzX20zZ3JKYlJMQ0VXMnJYYTdtS1RReWhGLVNocFI0MnVnbm9RVHkwX3pFZ3hiQmRXeW1QS3VVVTRuX19YUGx1N3JTTW95UzhxM0JvMlNidktaZmpzbEdWVFB3Y1kzME02OTFjTXA5cVhPTjUyMGxQUVBIMlVYRFBZRFEyWVVNb3ZxQWc?oc=5",
-   "published": "2027-01-01T23:14:00+00:00"
+   "headline": "New Year’s gunfire leads to deaths and injuries across the US",
+   "dek": "New Year’s gunfire leads to deaths and injuries across the US AP News",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQY0xwcE9Bc2hLMFc1ZTBFNF84NENKQXRUSXA1Z2FXa25rZWNLbm1IUEI5cU9XclNLS1FvbjZodlFOVDBMNmwzRHV4QVNQdC1zRzc2aUdoVUFhdDBlOFUyc0lYZE43RGFaS29XT2I2cm5kSWZMSGZ1N19SNDJ2TlhrN1lFWC1aQVVxWnhV?oc=5",
+   "published": "2027-01-02T00:02:00+00:00"
   },
   {
    "outlet": "nyt",
@@ -279,22 +534,6 @@
    "published": "2027-01-01T22:58:00+00:00"
   },
   {
-   "outlet": "espn",
-   "topic": "sports",
-   "headline": "Lions' Jack Campbell gives positive update on health in wake of neck injury",
-   "dek": "Lions' Jack Campbell gives positive update on health in wake of neck injury ESPN",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRzF5UU04V2F0MEd4a2FhSzJfY25IRlBfOW1DTzBnTFJDOHA2NVBDSTQtRVBwTzhNVXoyS0Eyc1ZKN1hnMmJWSUd3TkdZVFRDTkVxZ0lockdFZlN3dHNLSHJGMTNqelU4cXJwTFVOUzNzSDcxeG5Jb3hXWWFySmRVSWg4eFpKSXNqSlVwQ3JKVUJwS1VSOEMzaQ?oc=5",
-   "published": "2027-01-01T22:52:00+00:00"
-  },
-  {
-   "outlet": "reuters",
-   "topic": "top",
-   "headline": "US, Israel launch fresh strikes on Iran, Axios reporter says",
-   "dek": "US, Israel launch fresh strikes on Iran, Axios reporter says Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSUZ1d09FUDZCTFVfNzUyaTFoTkZNeWVoQ0Rhd1pjVE1Gc2dLbXBlOWlmb0VwcU9ic254TXkzaWpvTUJHYURNYzF5ZUtSbUlzVnZ0Y0N2bk1kRG5oajJtMlNnUk1xSnFYLTdhc0Y2RVdKMnlVcEhzdXVLdC1yS21DLWRQWEpISkdEZkNrU2w5cGs0eEt3Ym85TTRGa0k3djNVeHlmcnpiUy1rbS1HSXc?oc=5",
-   "published": "2027-01-01T22:48:41+00:00"
-  },
-  {
    "outlet": "ap",
    "topic": "sports",
    "headline": "Carr throws 3 TDs after long layoff as Notre Dame beats Iowa in Cotton to move into CFP semifinals",
@@ -303,44 +542,20 @@
    "published": "2027-01-01T22:41:00+00:00"
   },
   {
-   "outlet": "reuters",
-   "topic": "top",
-   "headline": "Burnham holds Iran meeting as UK government evacuates diplomats, Bloomberg News reports",
-   "dek": "Burnham holds Iran meeting as UK government evacuates diplomats, Bloomberg News reports Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORnJTeldGZkdqSXJsdzI3dWRERXJzZlIxclBuOTQ2eklNTnV3N2dDS2poblBFNTFsQ3lmckNxdEtGVENrZjZrWFludmJNQmVURWV2LUZ0aUdlSzFtSTMyaVhFUTltZ1FSUjJrWmRrcVEyME1HZHJ6d3paUXM3MjNZZFktZ1h4QXRreDRoUWRNUkhnUVdVTFVPWHMySUFoSklNVk8xSmpyZllvR2RKRk11aFE5LXFlcDVncmhuYWdVcmJMQQ?oc=5",
-   "published": "2027-01-01T22:15:02+00:00"
-  },
-  {
    "outlet": "globe",
    "topic": "living",
    "headline": "Mother and two young daughters dead in apparent homicide in Swansea",
    "dek": "Mother and two young daughters dead in apparent homicide in Swansea The Boston Globe",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOY2k5NDF5UklhREtGWWhsUVE1anZIMThyaUw0RUJaUWRMRWlKTmRyeE8wa2N1a09ncTdOb0xnSUhwWk5TVHZjMWxxNkY4Y01hU2VOY1BvcGxnOUliVXVHQUdXUEJuNndGX1Iya0pEU3c4ckpzdEsyX0tCaktHOWdjREpnZlJmY1J5?oc=5",
-   "published": "2027-01-01T22:09:18+00:00"
+   "published": "2027-01-01T22:40:10+00:00"
   },
   {
-   "outlet": "lat",
-   "topic": "top",
-   "headline": "Photos: Atmospheric river storm creates havoc in Southland on New Year’s Day",
-   "dek": "Photos: Atmospheric river storm creates havoc in Southland on New Year’s Day Los Angeles Times",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQ29tRllqVjJNbG5MZ3VLQ2VvZmhBc2JQTlhhZEdpdVRSRENOdlZULUg5cUFDV3FfZlZzLVNQc0NVRlhJTkNRX1VzQklINzdNLUVpQlJDblphOFBjem5RNXhVVFdTLUxHYmJVSFhZOC1Xa2g0Y1FWMlNmRnF4WWJxNnRHRm9mMXFXU0tDSHVrUDBneWtKTU1KeEpkTG1SbDJHMmprZmZ5NF9VempxYmdhN2ZUX3c5NmoyM29BalZVTmVTQ29L?oc=5",
-   "published": "2027-01-01T22:08:52+00:00"
-  },
-  {
-   "outlet": "ap",
-   "topic": "top",
-   "headline": "A stark new year for Palestinians in Gaza as Israeli strikes kill at least 18",
-   "dek": "A stark new year for Palestinians in Gaza as Israeli strikes kill at least 18 AP News",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaFdfMHk3bGdxRDdoOV9pQ1JwUjZ1TVZnS0dQSkhGbU02Nl9Yd2Y0ejRGTFExbER0QVd3NDJMWVBnYXpxVTdRUzloRlNLRHBIXzBuQWZFd25KRm55RWphX2s4VVU3eU9Vb1pfWDNKSFB1Z0VOY3g0VXlQM0NKVzJhVk5EaVlFcmxwbFpETzJ5bHJCTGx2cDgwMU4tdWNaY2M?oc=5",
-   "published": "2027-01-01T22:08:00+00:00"
-  },
-  {
-   "outlet": "nyt",
-   "topic": "top",
-   "headline": "Tornadoes Are Unusual in Southern California. It’s Had Two This Week.",
-   "dek": "“This isn’t Tornado Alley, you know,” said one meteorologist in Los Angeles.",
-   "url": "https://www.nytimes.com/2027/01/01/weather/tornadoes-southern-california-rare.html",
-   "published": "2027-01-01T22:04:40+00:00"
+   "outlet": "sfc",
+   "topic": "sports",
+   "headline": "49ers-Eagles roundtable: With NFC’s top seed at stake, what are the Niners’ biggest issues?",
+   "dek": "49ers-Eagles roundtable: With NFC’s top seed at stake, what are the Niners’ biggest issues? San Francisco Chronicle",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdk9HVDFuQmY4M1JOQlNUMWcwdkFpeXl6cmlJOEZBZy1VMUFVNGEwVkN1VnhfM1ZVSHN2TjM0dWZzUE44OVVxVGhWSUxYVWM4dVJZWlpybUM2OGZlTU84ZndTSUdHQlR5V1JxVk1EYlVXODJ2ZFoxNTQ1Z19tWHZFbFRhWEFkQjJudUF6dlFWRWVncHRfVmZIRnExY0FaUVZyQThxcHR3SVo?oc=5",
+   "published": "2027-01-01T22:37:18+00:00"
   },
   {
    "outlet": "npr",
@@ -351,6 +566,14 @@
    "published": "2027-01-01T22:00:00+00:00"
   },
   {
+   "outlet": "npr",
+   "topic": "business",
+   "headline": "Homebuilder sentiment about the housing market has reached a 15-year low",
+   "dek": "Homebuilder sentiment about the housing market has reached a 15-year low NPR",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQXpMNHBadnRZT1hDSk15di1GWl9hbTdxRWtUQm0xUEd3THJjS090bS1xZ25VMDFwVFJZRGZpZkRqSU1SX0pMUGJ3WHdPMjU2OTRIbEEtYl84T280a2s2RkxXUVlvdVhKSThtM2lGRDd6enA3VG11ZktLRVoxa2JFMkVkVlh5dWNlU2czM0dycU1vZEF0YUJBMnBNaXVLc1R3NTJrY1NNTk9lT1JwWHVlV1hMd1dJSlI3?oc=5",
+   "published": "2027-01-01T21:52:35+00:00"
+  },
+  {
    "outlet": "nyt",
    "topic": "travel",
    "headline": "As the Alps Get Warmer, Resorts Build New Lifts to Keep Skiing Alive",
@@ -359,12 +582,12 @@
    "published": "2027-01-01T21:51:22+00:00"
   },
   {
-   "outlet": "bbc",
-   "topic": "top",
-   "headline": "My best friend tried to be my surrogate three times after cancer left me infertile",
-   "dek": "My best friend tried to be my surrogate three times after cancer left me infertile BBC",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBETlhwM2ZhOUJMdkdGeDZLOG9fWDdaOHBDN0lHYzJOQ1pkRThrSHlxRWh3ZlU2UjhnWGxnZ3gxUUZvREl5eG55Y0VPUDhwS1ZPWExPQnRTXy1LUmM?oc=5",
-   "published": "2027-01-01T21:49:30+00:00"
+   "outlet": "lat",
+   "topic": "sports",
+   "headline": "Rose Bowl postponed to Saturday amid massive rain in Pasadena",
+   "dek": "Rose Bowl postponed to Saturday amid massive rain in Pasadena Los Angeles Times",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcUNBWW5uWlR3dVlCWTc3ekVOQ1ppSlpZdUJGS29UU0JVeFBmdWxBR3VYSmpXVlVwemIzRDVkcWFxUGdwU3RfZFVoamFHUmV3ajYxUTNRMGwtRDFXUWNJSW9SZUlPZHgyR29IM1JZcFF1Y3d4RGhjbmhCQ2J4a28yTWlMY1hhNkE2MFBTN0xuazB4akhWLUhRVGRtbTV1WlVrdnZjZFE0dFBtQ0swbGc?oc=5",
+   "published": "2027-01-01T21:46:21+00:00"
   },
   {
    "outlet": "nyt",
@@ -382,8 +605,7 @@
    "url": "https://www.nytimes.com/2026/12/31/arts/music/louie-perez-dead.html",
    "published": "2027-01-01T21:43:46+00:00",
    "also": [
-    "ap",
-    "bbc"
+    "ap"
    ]
   },
   {
@@ -395,20 +617,20 @@
    "published": "2027-01-01T21:24:00+00:00"
   },
   {
+   "outlet": "buff",
+   "topic": "sports",
+   "headline": "Sabres notebook: It looks like Jack Quinn and Alex Lyon return to the lineup vs. Tampa Bay",
+   "dek": "Sabres notebook: It looks like Jack Quinn and Alex Lyon return to the lineup vs. Tampa Bay Buffalo News",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObmNsVWZiWkdxVk1lTXJtUGg5V3BITHdYc2VackZwaWNUakRCQUxDUTJRaWpuYmRUcDBVdFdraVN0bGc4QVhuSzlCbDNWUGhOX3Z0aTFPaDhrQnFnbHpVS3B2VFpTdUhoSzB3bGRNbzdxMjNtbTdHM2FfUnZTVW9ybk1WcjNVREZJVXE0RTlFRUpQZkxIWWJDc3l1YUh4bGNxVi1SOVZnRQ?oc=5",
+   "published": "2027-01-01T21:15:00+00:00"
+  },
+  {
    "outlet": "nyt",
    "topic": "obituaries",
    "headline": "The Writer Who Created a Baby Beatnik and a Lesbian Detective Has Died",
    "dek": "Sandra Scoppettone wrote a parody of the Eloise stories and a crime-fiction series starring an unconventional private eye, among other works. She was 90.",
    "url": "https://www.nytimes.com/2027/01/01/books/sandra-scoppettone-dead.html",
    "published": "2027-01-01T21:04:23+00:00"
-  },
-  {
-   "outlet": "lat",
-   "topic": "top",
-   "headline": "Rose Bowl postponed to Saturday amid massive rain in Pasadena",
-   "dek": "Rose Bowl postponed to Saturday amid massive rain in Pasadena Los Angeles Times",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcUNBWW5uWlR3dVlCWTc3ekVOQ1ppSlpZdUJGS29UU0JVeFBmdWxBR3VYSmpXVlVwemIzRDVkcWFxUGdwU3RfZFVoamFHUmV3ajYxUTNRMGwtRDFXUWNJSW9SZUlPZHgyR29IM1JZcFF1Y3d4RGhjbmhCQ2J4a28yTWlMY1hhNkE2MFBTN0xuazB4akhWLUhRVGRtbTV1WlVrdnZjZFE0dFBtQ0swbGc?oc=5",
-   "published": "2027-01-01T21:02:00+00:00"
   },
   {
    "outlet": "wsj",
@@ -427,20 +649,20 @@
    "published": "2027-01-01T20:49:56+00:00"
   },
   {
+   "outlet": "buff",
+   "topic": "sports",
+   "headline": "Bills OLB Greg Rousseau ‘feeling good’ ahead of Miami homecoming",
+   "dek": "Bills OLB Greg Rousseau ‘feeling good’ ahead of Miami homecoming Buffalo News",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOXzlEMGJ5Qk9nVVZsV2VBQ2ZSMkRJZjdZQ1NuSFJBTHJnMlNqZzRJZFFfcXVZRUlxNE1oSFRYZ0JmRk1wc2JVamFueC1QYURKcTNFRWlnWFdoc3hKSWJ1bG52ejF6emNJZDhyTUdjY2R2TGN4U01icl92ZHlMTE9NYy1laUJZMnN4TFpjNnRfNFVmSXp5dGsxTWI1MmZKVEZxTE1DUW9B?oc=5",
+   "published": "2027-01-01T20:45:00+00:00"
+  },
+  {
    "outlet": "pm",
    "topic": "arts",
    "headline": "Sport, culture, procès, politique... les vingt évènements qui nous attendent en 2027",
    "dek": "Sport, culture, procès, politique... les vingt évènements qui nous attendent en 2027 Paris Match",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZUNObnVyNVZTTi14LUlPVzJWSF9obzJJeFVrUFY2a2xOYmQwRkZma3dycmJ3eWZ5WG1feDZCbTFuY2ktMEpXNTZYXy10Nm1paDAxck42SUtESzIydm1uanJhbW5GaHdQRmpzNW1mTzM0ZEl6Rk83NEZ3NzdiYlRYakJrVzIyb1FFV1RySktJQVV1MzNxNDlXdmZFUm5vd0ROc2I3TnZGZ3RMR2tYSG1aalI4YXFsQ3FCUFZtcmhTNGhNZw?oc=5",
    "published": "2027-01-01T20:42:40+00:00"
-  },
-  {
-   "outlet": "bbc",
-   "topic": "top",
-   "headline": "Truck explosion in New York City injures eight people",
-   "dek": "Truck explosion in New York City injures eight people BBC",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxY294dmdYZlRjaEhLb0ppdXFOSFdCVEYzVmEydWR4TWV5SmdkaUFiZ2h2Sm8zRmRmVEF5SVpRcGVpQVNYUExUNDlESmk1dWRYZjR4ZExidEZidzg?oc=5",
-   "published": "2027-01-01T20:38:39+00:00"
   },
   {
    "outlet": "nyt",
@@ -451,8 +673,32 @@
    "published": "2027-01-01T20:25:15+00:00"
   },
   {
-   "outlet": "wsj",
+   "outlet": "wapo",
+   "topic": "opinion",
+   "headline": "Opinion | AI is not your friend. Remember these 4 tips.",
+   "dek": "Opinion | AI is not your friend. Remember these 4 tips. The Washington Post",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORXl0YlBxbzZfaE5CUEFSa0Z2OTQzamQ3cXVndXV4NVh2ZHVGT250Z01wTVpPMExVVEhZOXAteUxSNW5MSXN2M0dCdzNwVmlhQXJzX3BaTjI5d3dvV3ozYng5Q3RscGp1QklsdFV6djZncDYxcDdoU1NyRmdMNERLUUZJdXZrZWxhUmdXaU9zQ0E4QWp0RXNiWFF2VXdYRzdvYTJ1QzU5UWpzQ19YM1E?oc=5",
+   "published": "2027-01-01T20:15:00+00:00"
+  },
+  {
+   "outlet": "sfc",
    "topic": "top",
+   "headline": "The first babies born in the Bay Area this year were all girls",
+   "dek": "The first babies born in the Bay Area this year were all girls San Francisco Chronicle",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZ21mNENoSzdpSW9PVi1kT05uOEtYcFVBLTJaUTNwS1AzNnpDc2hzY3BJaWpja2ptWWFRRGRFSERQSWFXNHo2U0Rna1RwNnBHSUlUMWtydHEyd3RJRVRRS2pDbW5YQ2xYbklaMklscW9Sd25rQWdmSk9SbjFiVE9MYkdSR19SN1hV?oc=5",
+   "published": "2027-01-01T20:11:53+00:00"
+  },
+  {
+   "outlet": "lat",
+   "topic": "sports",
+   "headline": "Rams’ hopes of staying in playoff race just got a bit more complicated",
+   "dek": "Rams’ hopes of staying in playoff race just got a bit more complicated Los Angeles Times",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTjVlR2dILVpNQ29RMXFsLXJDek90WWxaSWtNQ1pLeWJ0NEVoQkxZLTVYdS1tblBCVEF0M0Y2VWlsa1k1MmpZTlNEUXp5bWhROGFnWmZZVjFORGpmcVgzWjJQVGFTNmhwSDJHVFc5cmxoTXJOSmhSdy1jZ2RDcEE4Ykx0TFNYQXl5UV84ZHI5T0NWTU9heXlDMEdvSnkwS2s?oc=5",
+   "published": "2027-01-01T20:11:20+00:00"
+  },
+  {
+   "outlet": "wsj",
+   "topic": "technology",
    "headline": "Law Firms Feared an AI Bust. Instead They Got a Boom.",
    "dek": "Law Firms Feared an AI Bust. Instead They Got a Boom. WSJ",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVkpCby1RS29iXzR1NGluMDdidUl1MjRjNVVSeEt3TUQtZ3pLSjhKSWk3UUo4Rm1yd0pTLTJHLUNCY0Z6MHV0ZldWak84SEtlRXg3eFhzdXRRNDhmRUxnVnF3UVVZbGZUQmxhRXYtRFVPeFdydW5CYVBILUVoVkdNc2poMy1mVUhHVlBZTHZaQXR6dw?oc=5",
@@ -460,7 +706,7 @@
   },
   {
    "outlet": "wapo",
-   "topic": "politics",
+   "topic": "opinion",
    "headline": "Opinion | Expanding the House is overdue. So is Congress doing its job.",
    "dek": "Opinion | Expanding the House is overdue. So is Congress doing its job. The Washington Post",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWldmeExWYWtlTHBfWjBhbG9yVjFWUnhaeVBOU2pfeW8xSUhIWDEtNDlEWUIwdV9EWDRKV0U1NGx0bm05WHRwNDltMWR3a0dYZ3ZzT3lBZnNCb19KdTluWUx2NE1kbXdvRjhLb1VzR3dNRGFpS01DMmlBWGZWWGliTmJkSHRqYXF4WngtUTYwLWZ2UmktYWVlaFVR?oc=5",
@@ -468,7 +714,7 @@
   },
   {
    "outlet": "kqed",
-   "topic": "top",
+   "topic": "arts",
    "headline": "Bay Area Ridge Trail Poised to Become National Scenic Trail Following Trump Signature",
    "dek": "Bay Area Ridge Trail Poised to Become National Scenic Trail Following Trump Signature KQED",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUEVXUUFxQ3doWmh1MkJmOF9JUUppTzdfc1kxQXRqbXhaMWZOcFN3ZDlabE8xUnJtY0NTR2M3YlJTSEU0TG03ZG40aWtrUDJmbGFyT1poUFhoRWZ1NHFnY3FVa1dOMXc4VWRhTklSWENSaWVPanVNT21FUUEtUkpYa2tFbFB6MjVZeUZtczVYaElNWGZjYW9xTl83eDhmcXFSWkxiaWhwVjV2ZnBuSVRUZzdOcHllYnQ2UGQ2LQ?oc=5",
@@ -483,12 +729,12 @@
    "published": "2027-01-01T19:56:52+00:00"
   },
   {
-   "outlet": "bbc",
+   "outlet": "sfc",
    "topic": "top",
-   "headline": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
-   "dek": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt BBC",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Eb0M2RWVBZGEtYzRfcTRWUGUySTV0dEsyeEtiaDVQVUlBZnlYUjlOUVFTNFMwR2o2YzB5M3RNN2Jrdlppdmt1WV9sVVQ3YW1BX2NnakFrb2FHZmc?oc=5",
-   "published": "2027-01-01T19:52:32+00:00"
+   "headline": "Avalanche damages chairlift at Tahoe ski resort during powerful storm",
+   "dek": "Avalanche damages chairlift at Tahoe ski resort during powerful storm San Francisco Chronicle",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZmdwcjdydFpfaDlNR0d2QkhwVm95bU4takNWVnp2SmRkZTJhRmF1bnEtOWVMcTZqbjhYUnJXMkVjNEx2TGFSZ05HX0pRNXVBMlh5em82TzI2Tk1ZOHNPOGFReDZKamhVRXZ5dE5MMG1VVjMwZmUzSkVBalhqM1pBelQzMHJZMXpFMFVBRW45LVNGUFct?oc=5",
+   "published": "2027-01-01T19:36:39+00:00"
   },
   {
    "outlet": "wapo",
@@ -524,19 +770,19 @@
   },
   {
    "outlet": "wapo",
+   "topic": "health",
+   "headline": "Guest Column | Why you should wait until February to set up your fitness tracker",
+   "dek": "Guest Column | Why you should wait until February to set up your fitness tracker The Washington Post",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZnJBZ0w5eTF1bEx6R0NFS3hHYUdUR3RCcG1oeklqUTZmbUpQaUswS0VIZHY0a0ZQZWtScGVfTFNpT1J2TjRJZ1NOclRmcFh1cWFxMTlOUWFwcThlTVc0MDB1LUlpM2xFWVIyUmpXbWJVZjJTdEJ3aGdUUEdab3JkR1ppSWdleVBocm1EZ1lPMWZKSVdMODBhMV9qRFNvM0pXQkNxNzV2R2t2WXZNRVhDN3pn?oc=5",
+   "published": "2027-01-01T19:00:00+00:00"
+  },
+  {
+   "outlet": "wapo",
    "topic": "arts",
    "headline": "He pieced together his two passions: Lego and the National Gallery of Art",
    "dek": "He pieced together his two passions: Lego and the National Gallery of Art The Washington Post",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTE1MRWVJTXpZdk5FS0o5VEZCOThWaEZCTGluQXFtRHBlcFA1NElNZEpGUTlEYlZnR0tiMWhPUGJZQUpTdFlTR2NjSlVYUndoTjB6eUMyc2hWQmE5OEVZT0h6WFNnWXBTSUY0eHlLRkhkenR5Nmo1NDJ3ZTQwZVQ0VlZjWUk1Ql81SExTaHZIX0JheU5tbDRjbHM5ZnRkTkNReS1CWThuUjNBMTlnaHlQOERzdw?oc=5",
    "published": "2027-01-01T19:00:00+00:00"
-  },
-  {
-   "outlet": "axios",
-   "topic": "politics",
-   "headline": "Exclusive: DOJ plans anti-communist Cuba 'hunt' centered in South Florida",
-   "dek": "Exclusive: DOJ plans anti-communist Cuba 'hunt' centered in South Florida Axios",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5vV2RlNTB6UHJyTEpPOFRQOXNQalE0aXBfWU8yTi16dUJsc0NRdHNmZXJCVERpcmFjM0FjTWEwb045QlpGUjc5LUhBM1hXWEM1Uk1KcjZnNWxuNThhNFdwU2pTWTVoaW5CTWhQbzNycXctTXh6?oc=5",
-   "published": "2027-01-01T18:58:27+00:00"
   },
   {
    "outlet": "nyt",
@@ -548,39 +794,15 @@
   },
   {
    "outlet": "wsj",
-   "topic": "top",
+   "topic": "politics",
    "headline": "A New Congress Starts on Sunday. See How It’s Different.",
    "dek": "A New Congress Starts on Sunday. See How It’s Different. WSJ",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMnBaN21kOG9jR2toeXUtelpJaHNXM0RBWFpHeFQxclBTMUZEakFxZ2xvOHhRTVljTDJCVi1jVF9pdWhqWktFOHV0aXE3cS1xZE9fNE5TZXRsNWxEdXJuSjFtODdUTHlEQ1lZTVltU0xSQ2dCc0JyVTVsWTlCc3VDRVFrcG9fS0ROWUNkaVlaYkhRUU9FaWFQenAxUUdyZlRxLThJ?oc=5",
    "published": "2027-01-01T18:47:00+00:00"
   },
   {
-   "outlet": "guardian",
-   "topic": "health",
-   "headline": "Manhattan explosion linked to makeshift stove on truck injures eight",
-   "dek": "Manhattan explosion linked to makeshift stove on truck injures eight The Guardian",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVUE0eUlCQUl1SlJ6T0VwOHpiXzU2Skdva1ZGbjZQOUdwN3BWZVhqdUt0b2JkdklYdjlRczM2bTJFbjBnVUFac0R4a1ljTG5XcGhsSjlMNzJaMDV4UnYyd0RweFIyY3dxcWtyMUJsVFJRWlNaTkJSekxLaG5ucklVYUMwa1pVZw?oc=5",
-   "published": "2027-01-01T18:40:00+00:00"
-  },
-  {
-   "outlet": "wsj",
-   "topic": "top",
-   "headline": "Opinion | A Libertarian Economist’s Century of Lessons",
-   "dek": "Opinion | A Libertarian Economist’s Century of Lessons WSJ",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcG9vZXplMTRGU1lhWXpwVVhoaU5DNTc4QXFmaG1yVGdQeDBrRUJqUi1iNDZfYm8teS1KZkg2ZlFlUnhZUml6Sk9ZQkc0MXpGRFc5WS1SeWJ6ZXp6UC1oYURWWmRScjllRS1wbk5JempsTTV4c04zYUs4Wm10ZDJLN29mOGFEN2M?oc=5",
-   "published": "2027-01-01T18:39:00+00:00"
-  },
-  {
-   "outlet": "guardian",
-   "topic": "climate",
-   "headline": "‘Sunshine Saturday’: Britons’ holiday plans clouded by Iran war, AI and climate crisis",
-   "dek": "‘Sunshine Saturday’: Britons’ holiday plans clouded by Iran war, AI and climate crisis The Guardian",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWVZWTHhELTQyOXE2Y0JteVpnU3hwckExYnR3OXNTOVJ5ZmlKRzBJYVk2WWFwSkVmOC1PRHZMVGo4WFlvSlA4dTRudjM4eVdMSHJaTElKM01nRVVKeFI2VDV0cGdrUnNoazdmS1B3Wm5HaHRZMXNTSXNkaVE1eGdFYkxSdkVxSlpNaHp4UFBwNDI3cGEtN1VOWTF2ZmhVTXVhRUtTdVR1R2l2WkE?oc=5",
-   "published": "2027-01-01T18:21:00+00:00"
-  },
-  {
    "outlet": "nyt",
-   "topic": "top",
+   "topic": "politics",
    "headline": "The Role of Trump’s Trustees in the Kennedy Center Chaos",
    "dek": "By law, the Kennedy Center’s board of trustees maintains and protects the institution. Instead the performing arts center and its board are in shambles.",
    "url": "https://www.nytimes.com/2027/01/01/us/politics/kennedy-center-trump.html",
@@ -588,11 +810,19 @@
   },
   {
    "outlet": "bbc",
-   "topic": "top",
+   "topic": "technology",
    "headline": "Cuba says drones targeted in US strikes were for 'defensive' use",
    "dek": "Cuba says drones targeted in US strikes were for 'defensive' use BBC",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FSTU2dERlYWh2RTNTaEYxWkdvdkozZmZ6S3hOUlBtUHo5VEFldzlVaWRER2lYX3pvQkJLYkJONHRHVHhuWmwxem13RkxkSkRuRThYeHpnMHItejA?oc=5",
    "published": "2027-01-01T18:18:02+00:00"
+  },
+  {
+   "outlet": "axios",
+   "topic": "technology",
+   "headline": "AI's astonishing leaps in 2026: smarter, cheaper and way too fast",
+   "dek": "AI's astonishing leaps in 2026: smarter, cheaper and way too fast Axios",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9WWGl0bzRZeUpfUHBaaWVpdjB2dmNxczU4NlU1cW5vRWJkWVE0alpmR3liZXFwZnMtNTRLNTdPTUNaUFJrUDlmMnJoTnBqOW1CVzhDamdGWS1xZHdtRlhBNnQ5LXZ6a2ZvcmdnckRJT2NJZw?oc=5",
+   "published": "2027-01-01T18:04:04+00:00"
   },
   {
    "outlet": "wapo",
@@ -627,36 +857,12 @@
    "published": "2027-01-01T18:00:00+00:00"
   },
   {
-   "outlet": "guardian",
-   "topic": "climate",
-   "headline": "Could we fix the climate crisis by 2050? This is what it would take",
-   "dek": "Could we fix the climate crisis by 2050? This is what it would take The Guardian",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdmJBZVdYeko2eHlmMEdzX0dwcG9PdWdQYXZ5MjdpbHJpazhsSHdyUC01WnUyNGFlekd6cVNPdXB6UXVudDA2bDZSdzdUSk9zOFVuWXFMdVpHODdoVnkwYU9RNEZkeW5WR29reXlaMnVvSmRDbjl3ZkI3UDFtbm1pNUNfRW1qbjk1OG4xTTZGaW93WDZhWnlFM2lhWHB5QVdud01BVGhYdThkTmR3TkZB?oc=5",
-   "published": "2027-01-01T17:49:00+00:00"
-  },
-  {
-   "outlet": "guardian",
-   "topic": "science",
-   "headline": "The Guardian view on early-onset cancer: a medical mystery and a societal wake-up call | Editorial",
-   "dek": "The Guardian view on early-onset cancer: a medical mystery and a societal wake-up call | Editorial The Guardian",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNM2RITnI1TnJfbTNhNXRzc25Ya3RDN3hUS1V5TzA1Z2p2NlQyTW05NklGYVhlSFYzdE9MdE9HNUpuSFJyU2ZjaHRiMWM3MUVQSFhwdzBYeW9VWHFaUGRUTzQzR2l4M24zZUFnVWR4WTJ0OEVBUGVUel9vUkNBRmxtcVBncFZtS2RtLWJ4TkxISHZyS2NVZEdIRFNKUjhsWEdtREhURUtsSnNuRWV0MTRVaDRyckszM3NXYWNZVlZad0NVbmtZaVo5cDVqcmtRRzVfRTZzbkJn?oc=5",
-   "published": "2027-01-01T17:38:00+00:00"
-  },
-  {
-   "outlet": "guardian",
-   "topic": "health",
-   "headline": "Man-made viruses, weight-loss jabs and AI diagnostics – my health predictions for 2027 | Devi Sridhar",
-   "dek": "Man-made viruses, weight-loss jabs and AI diagnostics – my health predictions for 2027 | Devi Sridhar The Guardian",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVC14WV9keWJGam02bjk0bWZiZGxvTDJXNndxaGRUTF85cnNuazEzWjZrLW9UZXlGNFQxRkptQzFLbjZHZFVRYVB5a3lHWktGSGRqQ0xMdTJIQ0tIM3hmMzFETkVyVmMwSG5QQkY1dERCZmhnZmpUVW9FODN4eER6UVJmRk9QbXVlQmIyQzQ1ZVZaSkFUbWN4UEVDbkQ0REhXVE91OFA4ZHZMT0F4dzJYT0FKekx1LUVRQmlyRjdKbmNlRm8?oc=5",
-   "published": "2027-01-01T17:35:00+00:00"
-  },
-  {
-   "outlet": "guardian",
-   "topic": "health",
-   "headline": "CT scans on asymptomatic patients are not the best use of resources | Letter",
-   "dek": "CT scans on asymptomatic patients are not the best use of resources | Letter The Guardian",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUWNoa2QzZTFXQ1pUT00tQWRHWUVVNlpXR2hMa2NOQmRVdDUwd0lyelh0MkpnNE9BSmI1YkZkUjR3UkNIQXBROE51MXBlVGhnbTBoX0ZiYnRQWjhnbDNJbV8zM2xEdVg0azdSVlZtbTNwcExpWWtjSUFWMGVFWVdEU2NnVW5oZnNWTVpoSWQ5ZlpFUnY0d2txLU4wWlJCRnZoVEs1eWVydi1FdjU3cW9IZUZDaEpVUQ?oc=5",
-   "published": "2027-01-01T17:35:00+00:00"
+   "outlet": "sfc",
+   "topic": "top",
+   "headline": "San Francisco’s famous Yoda Fountain gets a major upgrade",
+   "dek": "San Francisco’s famous Yoda Fountain gets a major upgrade San Francisco Chronicle",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOWpNYkZlUHQ4cDladmFjUVVDR3lTVmJva3hnamozSjFBNGRYZWRYVVRKVms2S2l1THhQNkdMQXhlQ3BxdDNmdF9udHdrdmdWMXBDNDFTdndBZnVOaFZGQnA0QnJ1U3ZGc1BXbW50Y1E2Q3hZSjBzSlUwVDNMYUxac2dMcXhwdjhqTVlYclo4TzN1NEhlY2FN?oc=5",
+   "published": "2027-01-01T17:57:36+00:00"
   },
   {
    "outlet": "nyt",
@@ -715,11 +921,11 @@
    "published": "2027-01-01T17:03:51+00:00"
   },
   {
-   "outlet": "buff",
-   "topic": "top",
-   "headline": "Cheektowaga restaurant modernizes dining room and expands ramen menu",
-   "dek": "Cheektowaga restaurant modernizes dining room and expands ramen menu Buffalo News",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVUZIMmFISlhKS0VrUXJGcG9QdTVXWGVUVzRvYUppUEtGY3gzc2ExZHU2bS1aLXpWem1MVHQ0bGJhMV9aMEdMdXpaa3BBTWZVemdMdlZNR3RpbUtzWDRqbFhxODhJYTFZRnRGT0Z4cEd2YTdXeU5YWDc1X2p6d2RaeDhKN0hORUpWQWY4RUFxdU84NFp4QmljemJtQV9jeXBvWm5jUGtmN3hPSC1iYVE?oc=5",
+   "outlet": "guardian",
+   "topic": "politics",
+   "headline": "Reform UK rapidly increases online ads and goes on hiring spree after £72m donation",
+   "dek": "Reform UK rapidly increases online ads and goes on hiring spree after £72m donation The Guardian",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZzBTRWdvZmYwalE1dG45ZlpHQnEwYTI4cFZnZHRrcW9FVjlqUnBGQmFWa0VJVVZmaFI0Z0N5WDBTNTNFbmxLVUpIVVZIOUJVTEZFSVpFMHY0Z29rekhDU2pYOFNSS2dWU01KOXl5RnZmbi1hbTVRcld2VEhwVURxVXZMZlktbTlrMEE5bDk3QWJkWU1NdWQyMEJEWkZ6M1dUUDVqQjRPZzFhYXEzcEVYVEN0MV85eXk5dVd4NXRWbW9QTlJ4VE84ek0zRQ?oc=5",
    "published": "2027-01-01T17:00:00+00:00"
   },
   {
@@ -736,7 +942,7 @@
    "headline": "U.S. intelligence chiefs warn of Cuba's growing drone capabilities",
    "dek": "U.S. intelligence chiefs warn of Cuba's growing drone capabilities Axios",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTVNXU3ZZWVpyWVRoNnd3SkI5d1RYNEJadW5BOTJTOGdUektzVUNGRWlNU09laS1oYXh4OTB3ZDE0YzI2SE5jWUwtd2x0aUxvNDhqSkJkbVc0TG9meEhTNXVzNnJLYjUtdVdTWF9kaC1jeWR0YVZEd1A4eHQ2ZHRhWV83WEU5Vl9qNnRvSkln?oc=5",
-   "published": "2027-01-01T16:44:22+00:00"
+   "published": "2027-01-01T16:46:04+00:00"
   },
   {
    "outlet": "nyt",
@@ -745,14 +951,6 @@
    "dek": "New York State operates three ski areas with a wide range of terrain, comfortable lodges and prices well below marquee rates. One skier put them to the schuss test.",
    "url": "https://www.nytimes.com/2027/01/01/travel/ski-mountains-new-york-belleayre-whiteface-gore-adirondacks.html",
    "published": "2027-01-01T16:44:12+00:00"
-  },
-  {
-   "outlet": "guardian",
-   "topic": "health",
-   "headline": "Death of doctor jailed by China for criticising traditional medicine sparks grief and anger",
-   "dek": "Death of doctor jailed by China for criticising traditional medicine sparks grief and anger The Guardian",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNemI1Z3Y4dFV5TDRBcWN4aWJTWHlFQ0RCWDE4dEFIVlNKMGFnQ2V3di1ELVF6eVRyYkQySWhfVENhY01lMlZMVjhUS3l0MHdOblZIclg4VFRNZDRla2JnUi1mUTNoS1l0QkM1ZWtrekluVE5DQzFJamlKc1pkSlJPMWJ5R08yLVJNSE9aNnRjRzdlNkJBUzl2MHhEd3NsU0tYcDdwQjZ3?oc=5",
-   "published": "2027-01-01T16:44:00+00:00"
   },
   {
    "outlet": "nyt",
@@ -776,7 +974,7 @@
    "headline": "J.K. Rowling, Her Books and Her Beliefs",
    "dek": "Readers respond to a guest essay about how the reputation of the author of the Harry Potter series has been affected by her views on trans people. Also: Guatemala’s past and present.",
    "url": "https://www.nytimes.com/2027/01/01/opinion/rowling-trans-rights.html",
-   "published": "2027-01-01T16:10:11+00:00"
+   "published": "2027-01-01T16:10:12+00:00"
   },
   {
    "outlet": "reuters",
@@ -804,7 +1002,7 @@
   },
   {
    "outlet": "kqed",
-   "topic": "top",
+   "topic": "arts",
    "headline": "1 Million Gallons of Raw Sewage Gushed Into San Mateo Creek Following Storms",
    "dek": "1 Million Gallons of Raw Sewage Gushed Into San Mateo Creek Following Storms KQED",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSlpLTGpvYXlRcHg5NDBYMTVxMXNqWnBlSHBtMlhjN2Y2OW5xVkRocFlZTG9sSUlaNmNxbkcwSldBVEpwYWRXcWotck5qN3d4QWZFNjZ3ZDk4UnhBM0pLbmtyYjEwSHZEOW53NHF1VldLY1duQVFGdGtxN2VGa1JnemtIUGVOX0NhYldTMi1HS3IyNUg4TE1RNEZuNDdZQkxwQ0VQV1RSaUZsa3ZROFdoVw?oc=5",
@@ -812,7 +1010,7 @@
   },
   {
    "outlet": "kqed",
-   "topic": "top",
+   "topic": "arts",
    "headline": "The Notary System Gets Hacked by AI",
    "dek": "The Notary System Gets Hacked by AI KQED",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4tQlRqVTFQemdMdlVxYkFkZW9rQmwxeUJXRVNZTjMweV9HWWR0c1RWYU1RbFpFdHZmWkROZWZta1BYUnZ5dW5lMVVxSkpZbWpaeWthMXdJQ1FuVXNyZDctei03VzhzMGlWd21WYjlGN25LWVVaUUJJbWVB?oc=5",
@@ -836,43 +1034,11 @@
   },
   {
    "outlet": "nyt",
-   "topic": "business",
-   "headline": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers",
-   "dek": "At a private retreat this summer, Alexandr Wang had used unsparing terms and a slur in predicting that artificial intelligence would supplant human labor.",
-   "url": "https://www.nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html",
-   "published": "2027-01-01T15:16:44+00:00"
-  },
-  {
-   "outlet": "nyt",
    "topic": "obituaries",
    "headline": "Boston F.B.I. Agent Convicted in Whitey Bulger Saga Is Dead at 86",
    "dek": "John J. Connolly Jr. was a friend of Mr. Bulger, the notorious Boston gangster, and their close relationship continued during his F.B.I. career.",
    "url": "https://www.nytimes.com/2026/12/31/us/john-j-connolly-dead.html",
    "published": "2027-01-01T15:05:17+00:00"
-  },
-  {
-   "outlet": "reuters",
-   "topic": "business",
-   "headline": "Britain becomes first in Europe to enforce generational tobacco sales ban",
-   "dek": "Britain becomes first in Europe to enforce generational tobacco sales ban Reuters",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSmt3ODRoUnVUUzJDVDY3SDNMa1daZWUwcEJHb292RS0tcnctU3JpNGZNLThsbWhLcGNYaW92dmM5a2RmLTJBNWtRMTFBUW51Z0piMlg5eUxRSEszZGRFclZZN05GRHlabkpDX3ZQWi05X25BYjhMMFVpQzFmUkhVVlhaTTRnLWNJVS1KdUJNWWlqUVQ2czFJMUdQamdDanZ6MkktUHZMTDA5dWpaWmp2VVM4MEdnSGw4Z3hKdU1UekZQSldKeXJ0WVFVU2c5eVZSZkJ6bDdn?oc=5",
-   "published": "2027-01-01T15:05:15+00:00"
-  },
-  {
-   "outlet": "guardian",
-   "topic": "technology",
-   "headline": "How to speak AI: ‘meat proxy’, ‘agentic’ and 38 more terms for surviving our new reality",
-   "dek": "How to speak AI: ‘meat proxy’, ‘agentic’ and 38 more terms for surviving our new reality The Guardian",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPS3FRS3dqaklUVGxuQl93LW9UcVFzc3I1RGs2SU1IenpJcTQ0d3lWdWFuZE9QbVZOR3lWTzF0b0hmS0J4TG0xMXZfU19yS3RuYTdtMWZoZnd3NmlqYW9fMHNzZ1dqVVk4ZURNN1lpbTFqYXBzUG9aU0VQdUExSHRDTGxQRkN4S2RFLTFqdzVR?oc=5",
-   "published": "2027-01-01T15:02:00+00:00"
-  },
-  {
-   "outlet": "guardian",
-   "topic": "health",
-   "headline": "What’s behind the rise of the ROM (ripped older man)?",
-   "dek": "What’s behind the rise of the ROM (ripped older man)? The Guardian",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcHVUbUJvbGMwRkRnQmp2bzg0bWE2R0ZjVnMwQW5sdUI2X2tONlJVUF9VYlFPZDZwOEVMeU9YbXpZNjNDY2RiVFl1OUlCNWZEVHdVamxHUzJ6eUpULUFoSGw1WTMwUWVqT09PMkFISnVfeF9aNTRPOENDMUtOS2o0b18zejFBZzVoYnVSajUzaGF6bS0za3MzdzRmV2E?oc=5",
-   "published": "2027-01-01T15:00:00+00:00"
   },
   {
    "outlet": "kqed",
@@ -881,14 +1047,6 @@
    "dek": "Where to Find Free Museum Tickets in January KQED",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQc3Foc0hnSUZTN1h0MWlweUduUTZuTWN5WFh6UDZsMDBFaWItT3cwOEdTZ0RsUXZIUkVBUnV1Z1NfNjBFWHpmUDFPZ1lfajQ2QjhwTGpZLVFKcm56UHZlTWg5dHN6cTRlNVJ3LUVTWXlWcTZUWDMySkY0eFNOZXpOVU5EWHBNaFNCcEVneE9GQkk?oc=5",
    "published": "2027-01-01T15:00:00+00:00"
-  },
-  {
-   "outlet": "reuters",
-   "topic": "technology",
-   "headline": "Italian utility A2A says customer data stolen in AI-assisted cyberattack",
-   "dek": "Italian utility A2A says customer data stolen in AI-assisted cyberattack Reuters",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUzFhUFNkZlE3clRWVDBFNEs1NFRLaXJlTWhLY0xNYmZybGZFZGFNdzFwVDJOVHp0bVh6Q19lWFAyZmRkdlJ0blFrNzFaRUozX2p3SnRWMkZZMkFLV2hOb0RqNml1VFc3NXVsd2RoWV96cGM3VGpKMS01dHU0d0NuUVd0UWZuUWg5QlNGUzREbWNZdGp6ZDRmTTNkOVdxdGoxejZUc29JcmsxdjlOaXVFUTRmTnc0M0xVaVk2R0VZbw?oc=5",
-   "published": "2027-01-01T14:56:15+00:00"
   },
   {
    "outlet": "bbc",
@@ -979,36 +1137,36 @@
    "published": "2027-01-01T13:00:00+00:00"
   },
   {
-   "outlet": "axios",
-   "topic": "business",
-   "headline": "Where the tariff refund billions are going",
-   "dek": "Where the tariff refund billions are going Axios",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5tQzdPVTl4NC1NOElVN1JQUEM0UWZOajdvelRaN3FNWHluMENTWFY3WnhyckQ4bXE5WktRNS1nbDluQ1dpM0JCV1RSQVBfQ0VBN3ZublNsbGVDZElWcXNvVl9ySHNadzhET1FwN2l1NGw?oc=5",
-   "published": "2027-01-01T12:54:28+00:00"
-  },
-  {
-   "outlet": "npr",
-   "topic": "top",
-   "headline": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
-   "dek": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead NPR",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdkRpT1ZDM3I1YmlKSk5EYy1NRlBzZG5EcklEcV91T0gzdlVwbFBLX3lYVUZNTlo3Yzc4MDZUSV83NmZFWVJkRkVkN2FzbmoySHVMYmZZTVE3LUg4aXM4T04yLWtTWnFoejBXRGZvT2NqNERSMjBGd21td1U1NEtRQl9vaGsydVNMdHJZM1JWaHk1RVBrb1RIQjkzYU1HQ1M4ZHEzTzZMcEdWOHBpdTV6bDFJSnF6eXY0WExzOVFQX3JLcTA?oc=5",
-   "published": "2027-01-01T12:23:19+00:00"
-  },
-  {
    "outlet": "ap",
-   "topic": "politics",
-   "headline": "Newly elected Democrats face pressure to deliver in Congress — once they find apartments",
-   "dek": "Newly elected Democrats face pressure to deliver in Congress — once they find apartments AP News",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNDJZdko3QXZ5YnNLWjczRloxZWJ2YlAtYTdUc3ZpdDJ5c1pjZVV0Z0xtT2dkelFuQm1pMEMxN2tUTHAzNGYxVXZRMnMwYnEtVGV3TlpWdnRfaS1CMlQ0UVladnJTdl9HdHRhME15VmprV2stN2tWZ2xLSThEYkp3T09MVDgxYlpIOFNsUGwyTmRvcjdK?oc=5",
-   "published": "2027-01-01T12:17:11+00:00"
+   "topic": "top",
+   "headline": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
+   "dek": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move AP News",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVlFmN2xyaktNeFBxVmk0TURmSnYxOWE3bm9lRDN0SkxIaVZkZXpfVjJCX0N0OU5LQzZ2OTVsWFpqVGt2S2w1SkM2ME9DbGNmdFJtdW9rWUNzd2gwei16YjlPbGpxS3lDMk0yeklvMXR2bjByNnB4bi05S1p5RVY0Ml90NU5WbGFUbWlZNWdyZw?oc=5",
+   "published": "2027-01-01T12:18:00+00:00"
   },
   {
    "outlet": "sfgate",
-   "topic": "food",
+   "topic": "top",
    "headline": "'It broke my heart': Bay Area diners say goodbye to a Berkeley's Homemade Cafe",
    "dek": "'It broke my heart': Bay Area diners say goodbye to a Berkeley's Homemade Cafe SFGATE",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9KcjhfTEQ1NXFxZWJIM0ZaMC1VRFk2bkNBQWVjYWh3LV9Id3hWd1ZZekhvUEdmSnZBUzVGbmRWQzE0aE56U0FqdUllVUJoMHFralpFUkdyM2VyQkhpaDFibFVVb0t0VGtsdFc3UHlaVGRJbS1YTURFMm1n?oc=5",
    "published": "2027-01-01T12:05:42+00:00"
+  },
+  {
+   "outlet": "sfc",
+   "topic": "realestate",
+   "headline": "They got their dream home together and then nearly lost it. Season of Sharing Fund bridged the gap",
+   "dek": "They got their dream home together and then nearly lost it. Season of Sharing Fund bridged the gap San Francisco Chronicle",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRDVza3hZZmlWYzVjNGV6Ty1wZDcwQjJDUEhtcUdyUUdTMUNWY1FkRGFSc0tnbU95TGdEOHJVdWc4Ykx1dVhrWTUwYk0yOWRBZ3UyaDlINVNRMGRaTmJWS0d6dTgwbS0tVGdBc0kwSjFaTVA0YzJBQlMwamFWR0JDb0R3aWZEc2t6OW1KMkhFa0RmY2s?oc=5",
+   "published": "2027-01-01T12:03:52+00:00"
+  },
+  {
+   "outlet": "sfc",
+   "topic": "food",
+   "headline": "An easy frozen pizza alternative for the busy new year",
+   "dek": "An easy frozen pizza alternative for the busy new year San Francisco Chronicle",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNlNUcWZnR3dRY3ZhbGxHcUwwcGk2T0lzNzZkR0ZwVG5PYUV6b3dwX2JpQ29Fdjk2eE9nbk1zTERlVnVKc3Zaek00dmR1WlEwbHkyakdKSXAwODR2bUlhNGctTjNCV0VSbjR0ZG5SbUQtR29FZ2hsYkNjYzFOQ3V2a0Fic2x6ZGt5ZWUzLVRHNE42T1psOVE?oc=5",
+   "published": "2027-01-01T12:03:49+00:00"
   },
   {
    "outlet": "sfgate",
@@ -1051,6 +1209,38 @@
    "published": "2027-01-01T12:00:00+00:00"
   },
   {
+   "outlet": "axios",
+   "topic": "business",
+   "headline": "Where the tariff refund billions are going",
+   "dek": "Where the tariff refund billions are going Axios",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5tQzdPVTl4NC1NOElVN1JQUEM0UWZOajdvelRaN3FNWHluMENTWFY3WnhyckQ4bXE5WktRNS1nbDluQ1dpM0JCV1RSQVBfQ0VBN3ZublNsbGVDZElWcXNvVl9ySHNadzhET1FwN2l1NGw?oc=5",
+   "published": "2027-01-01T11:58:03+00:00"
+  },
+  {
+   "outlet": "reuters",
+   "topic": "business",
+   "headline": "Binance Wallet suspends crypto relay services after security incident",
+   "dek": "Binance Wallet suspends crypto relay services after security incident Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOY1A3Z243Z19fU0Q3N0sxd0FCZ1NsZHVLcEkzOE54c2RDWFRGNEhDbDZ1bHFZZkl6bUtjM19MRmZZNFpDVm1ycm1YbFQxVU5SXzRZVFo4WV9kaFczclh6VEU4R1E4UFFBRFN5OFltN3ZPLUkwODcyQ3YtZkRkaU5xekJycnRFRTAxbWpyR0RiQ2dhMFY4N0Q1SGRkNy1xNlNtcU9WTjJtWmdDbEF6ZWdQNHBEUzVlQ2V3T2lDXzN4OA?oc=5",
+   "published": "2027-01-01T11:54:25+00:00"
+  },
+  {
+   "outlet": "npr",
+   "topic": "technology",
+   "headline": "Pope urges peace and salvation for world dominated by 'worship of power'",
+   "dek": "Pope urges peace and salvation for world dominated by 'worship of power' NPR",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBYbFpHYUFRRko2NXNGSElKaE5OSUR3VGh2VGFjQ0Z5TS1mcFhWN0JKN0JvRVR5RDdrcG9rR2I2SVpteF81ZWFVbVhBaTJEQ3dxNDlYUzNHMG4zRExYc1BnQ2pjdGx3aGRKWDR3bU5tdlEtQQ?oc=5",
+   "published": "2027-01-01T11:50:49+00:00"
+  },
+  {
+   "outlet": "ap",
+   "topic": "politics",
+   "headline": "Newly elected Democrats face pressure to deliver in Congress — once they find apartments",
+   "dek": "Newly elected Democrats face pressure to deliver in Congress — once they find apartments AP News",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNDJZdko3QXZ5YnNLWjczRloxZWJ2YlAtYTdUc3ZpdDJ5c1pjZVV0Z0xtT2dkelFuQm1pMEMxN2tUTHAzNGYxVXZRMnMwYnEtVGV3TlpWdnRfaS1CMlQ0UVladnJTdl9HdHRhME15VmprV2stN2tWZ2xLSThEYkp3T09MVDgxYlpIOFNsUGwyTmRvcjdK?oc=5",
+   "published": "2027-01-01T11:48:00+00:00"
+  },
+  {
    "outlet": "afar",
    "topic": "travel",
    "headline": "11 Incredible Luxury Train Trips Around the World",
@@ -1080,7 +1270,7 @@
    "headline": "Anthropic's data scandal grows as more tracking tools surface",
    "dek": "Anthropic's data scandal grows as more tracking tools surface Axios",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9aX0ZsV1JCTXBDb3pjT3E0Z3JXLVJIRUg0RGpmZGl4N1VKZEhyOGtrS3BHektpS19BSzA1czhGNllWRll6ZWQ2X24tTjdCZDRRektUOEJXSHBobVNIQ2JvSVdORFlTcHppTnhCbk5qOGJCQUF6OW1KelRfejk?oc=5",
-   "published": "2027-01-01T11:36:20+00:00"
+   "published": "2027-01-01T11:36:06+00:00"
   },
   {
    "outlet": "buff",
@@ -1089,14 +1279,6 @@
    "dek": "Nursing home fined $23,000 after resident suffered burn from microwave Buffalo News",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQVhjR05OYWk4QWpYMVNyYmREcHVOelIzQ3JkRGN1TjktS3RXTV8tWFJpdVg3MXlFdGx1YlpNYkR6RDdjVTNZSldnYmlJQ29XbEc0ZHB4d1JlUG1kMkt4aXZKUTctRGRMSXNLVHRWWHEwMUJmZmVGZExGbUVta2xFcnM5bVJfWDBmYUtDLUs1NVR0cl9EcmFTcGZBOUpJcGRTR1l1YktSbnk?oc=5",
    "published": "2027-01-01T11:30:00+00:00"
-  },
-  {
-   "outlet": "axios",
-   "topic": "technology",
-   "headline": "AI's astonishing leaps in 2026: smarter, cheaper and way too fast",
-   "dek": "AI's astonishing leaps in 2026: smarter, cheaper and way too fast Axios",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9WWGl0bzRZeUpfUHBaaWVpdjB2dmNxczU4NlU1cW5vRWJkWVE0alpmR3liZXFwZnMtNTRLNTdPTUNaUFJrUDlmMnJoTnBqOW1CVzhDamdGWS1xZHdtRlhBNnQ5LXZ6a2ZvcmdnckRJT2NJZw?oc=5",
-   "published": "2027-01-01T11:02:22+00:00"
   },
   {
    "outlet": "nyt",
@@ -1112,14 +1294,6 @@
    "headline": "AI crackdowns and controversial car seat restrictions: Here are California’s new laws",
    "dek": "AI crackdowns and controversial car seat restrictions: Here are California’s new laws Los Angeles Times",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbm1LTU84ZjdObTRXMXJtVjdfcDNpT1JQYWJfcnQ1OVBsMnVrU0RJWFFDblZteVRxMVhwRFcxc1BLR3NfTWIzOU1RNDBqWFFwZEwxME1rMlhyY1ZOTHRZVnlPQWl6cnZXT0Q5Nk4tbGNiR0xZUG9pMEh6ZGRZdnc1b25DQ0oxOUhmUGU1YUNndU5heXFHb3VLc2psYlJPSWZGZktzTV9GbjBJSWN6MHE3OFFXNWVtZw?oc=5",
-   "published": "2027-01-01T11:00:00+00:00"
-  },
-  {
-   "outlet": "lat",
-   "topic": "movies",
-   "headline": "Despite efforts to address disparity, women still struggle to secure top Hollywood film jobs",
-   "dek": "Despite efforts to address disparity, women still struggle to secure top Hollywood film jobs Los Angeles Times",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOWpjNndNUEN5YmNmY0dmbW5ncWloWHIxanp1bkJEOFFZMGhqMmV2S3JqYWg3TVJKWUVRLXA1RVZ3US1TdHpBWFhIbVRGVjVvcWktS0o2UHN2U3B3RklrdWdOc1FGa0gxTG1hVFdfTVN4TzZ5YmowbXB3LUVXOWdpTmZnRXJDZ0lYMl9lN0dxQ3JRVFByNDkzbEJweDJlcGRRQ092VmJ6NllLeE1SQkJYM1VJRXFvQkZLTHk1azJ5VVljVjd2azVicTVUMA?oc=5",
    "published": "2027-01-01T11:00:00+00:00"
   },
   {
@@ -1143,6 +1317,14 @@
   },
   {
    "outlet": "lat",
+   "topic": "movies",
+   "headline": "Despite efforts to address disparity, women still struggle to secure top Hollywood film jobs",
+   "dek": "Despite efforts to address disparity, women still struggle to secure top Hollywood film jobs Los Angeles Times",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOWpjNndNUEN5YmNmY0dmbW5ncWloWHIxanp1bkJEOFFZMGhqMmV2S3JqYWg3TVJKWUVRLXA1RVZ3US1TdHpBWFhIbVRGVjVvcWktS0o2UHN2U3B3RklrdWdOc1FGa0gxTG1hVFdfTVN4TzZ5YmowbXB3LUVXOWdpTmZnRXJDZ0lYMl9lN0dxQ3JRVFByNDkzbEJweDJlcGRRQ092VmJ6NllLeE1SQkJYM1VJRXFvQkZLTHk1azJ5VVljVjd2azVicTVUMA?oc=5",
+   "published": "2027-01-01T11:00:00+00:00"
+  },
+  {
+   "outlet": "lat",
    "topic": "travel",
    "headline": "How to have the best Sunday in L.A., according to Don ‘Nuge’ Nguyen",
    "dek": "How to have the best Sunday in L.A., according to Don ‘Nuge’ Nguyen Los Angeles Times",
@@ -1156,6 +1338,14 @@
    "dek": "The musicians you need to know in 2027: ‘Leeds-tronica’ duo Kiosk dance with the ghosts of Cabaret Voltaire The Guardian",
    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUEE2bzRScUNqRkVhN3ptX29hbXdEQ3ZmODQzU0J6UTBOZ3FxeGdoTzBRTE9HM3M2S09FV2hUOXlmVlh2TjVucG5OeEZtQk5oQU8xU1FnRnJCdEg4TXEyUUxzekU4UzYwSW1FT19jbm12QXJoMXdPUFJhUHFQSHVsVXNLZks4MjB3VFRCVU11dUhNcURhSW05Z2VURWlxMU1JWjh2SkZpaV9lNmpCa1pzNDltQ0pqWWZTZ19CQlhkWmpic0lPMUM2LUpENGtJcXRJR2ZfTkN4aG5YX2FhTXgyeTkyTGRCTUk?oc=5",
    "published": "2027-01-01T10:51:00+00:00"
+  },
+  {
+   "outlet": "guardian",
+   "topic": "climate",
+   "headline": "Challenging states, datacentres and fossil fuel offenders: a year of climate court wins",
+   "dek": "Challenging states, datacentres and fossil fuel offenders: a year of climate court wins The Guardian",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTFV5X1JMVnIxWUxudjlBM0dhY25KVXdRT3JmTUhIcEUydEgzM2Vsd3FOZm9INDdWd3RaczliWHV2aWZNcGp3RmNpSFF5Q2YzV3VkUnpCV2hXTDVzY2RaNDNfdXdGWmF0MWlpVUgzcTF5TnFsNzE4aWRBNEY5TUh5dGpJMjFUV0U3el83cThBR0kxdWl3a3B2SHFMcVlrdFc1bW02MHZldjUyaFVSVkxBWEwwWlp3RFVBakVoWXRmNnRBOGNzRUpJ?oc=5",
+   "published": "2027-01-01T10:19:00+00:00"
   },
   {
    "outlet": "nyt",
@@ -1222,12 +1412,28 @@
    "published": "2027-01-01T10:00:00+00:00"
   },
   {
-   "outlet": "guardian",
-   "topic": "health",
-   "headline": "Young men: are you under pressure over your fitness and appearance?",
-   "dek": "Young men: are you under pressure over your fitness and appearance? The Guardian",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMmtCMVdHTm1iN05GZjk2VktWMVUycDUxdDlrbWVWRTRCWUNNZ2t5eHJ2SXc2bldJS2tVY0tlalBJOFhRT0xSbXVvb1NoNzVEOWtBQ09yYVk1RmNLMGZfZDFIYWRhRGFOckxsaTJWZEkxVFlrZ3ZkajY2bWJWZkpLUk9KTjYxX1h5bUVNMUdGSGoyT2lEMGZubXR0cUlZMWlQTjg0UklB?oc=5",
-   "published": "2027-01-01T09:02:00+00:00"
+   "outlet": "globe",
+   "topic": "sports",
+   "headline": "Celtics at Jazz preview: After red-hot end to 2026, can Boston start New Year in similar form?",
+   "dek": "Celtics at Jazz preview: After red-hot end to 2026, can Boston start New Year in similar form? The Boston Globe",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcVo5VzJzQUZWZzV6blNWQURDQmFodzJYaGQydTRJMW1Kc2Z5UXdXckxMdFY0YWtjMkx1c2lMZnp5M2lZSDJZWTdTWkJlUGN0c3RQMWs1aFc5ZUNJSFhTaXR6bk1Jc2EtOUlYbjF3N0E2bUtRUjY0S0Z6VzNsa1BSczhHOA?oc=5",
+   "published": "2027-01-01T09:50:00+00:00"
+  },
+  {
+   "outlet": "globe",
+   "topic": "sports",
+   "headline": "Bruins at Blackhawks preview: Boston opens 2027 with Original Six matinee matchup",
+   "dek": "Bruins at Blackhawks preview: Boston opens 2027 with Original Six matinee matchup The Boston Globe",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQV1hZcThtdW52VTc5Sm94TGg2dWFzSURHM1pBNzZUUFo0VU1MQVVINzJJVDgzTlJ5cG95TklucFU0YVZQMjdTdVJfallPSVZGcnl3V3J3VzFiZ01HUDNfWFpuXzVEdmUxdnRXd1BvRTRHR1lVd2lLN3JGNHo5dWVPMjl3NEZveTFLWkE?oc=5",
+   "published": "2027-01-01T09:35:00+00:00"
+  },
+  {
+   "outlet": "npr",
+   "topic": "business",
+   "headline": "How is AI adoption impacting jobs?",
+   "dek": "How is AI adoption impacting jobs? NPR",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWG1Cem03aEswOUJiSTg3U2N1bnhEaUVuSVd3Tl9tQ1pIa2ptVjR6eThfRzcyYWxteEF5RFhDQWt3c0RzS3RUdkh2REdobDBpcktvR0U1Q3pBcERpMjFpdTZqZHF6TENoMGNTSXRIMFRkaDZ2akh0SWthWkloS1NMdE1iQ1M?oc=5",
+   "published": "2027-01-01T09:12:44+00:00"
   },
   {
    "outlet": "bbc",
@@ -1247,6 +1453,14 @@
   },
   {
    "outlet": "guardian",
+   "topic": "books",
+   "headline": "Fleeting: Encounters on London Buses by Michèle Roberts review – a brilliant portrait of connection",
+   "dek": "Fleeting: Encounters on London Buses by Michèle Roberts review – a brilliant portrait of connection The Guardian",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVGRhME1yT0JIRzM3Vmp0dTdkWFFmX2hnX0FwdUxUZHphclhWaFdKTkt0Y05GZWRmY3FkODlWNUtwUlZIR3lMNDQ4TE41c1FBMUhUQTE5VnFrdTJIWEZYM1BPbTJtdnRGc1ZQMEJxakpmc2lSdWxrTlBSRFNhaXlCLWNXV2VCdmpGNDBVQmxtLWNjQVg2VWxYYjg4NmxLQkIydGd1cDZvNEJrSnc2cWljZ1BLYjdOTXR5OE5ETEdiZC1EcW1IYTZ0OTBiMzVobGNHT1JGcFp0UmN1dw?oc=5",
+   "published": "2027-01-01T08:09:00+00:00"
+  },
+  {
+   "outlet": "guardian",
    "topic": "travel",
    "headline": "10 blissful beach holidays: readers’ favourite European coastal escapes",
    "dek": "10 blissful beach holidays: readers’ favourite European coastal escapes The Guardian",
@@ -1260,6 +1474,14 @@
    "dek": "UK launches tariffs on high-carbon imports to level playing field for domestic firms The Guardian",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSkxGQzNvWnZGYlBSbWpJZ2tQVlB1eFZpQUtVMnJhdWhybE95NlhSTWVJY19lZEdxalhiaUlCTnFoTTVOTGh6NXpGRGtxcGdVRW05N2VQYW9PdF9scjlkYndEbUZTY2dzdm9KOUwtc0VEc1kyNXBhZmR2Z0Y4U0xoam0tQzRydGpETUswbVVEYlBFWjM3SVNWQ2hn?oc=5",
    "published": "2027-01-01T08:00:00+00:00"
+  },
+  {
+   "outlet": "atlantic",
+   "topic": "opinion",
+   "headline": "Economy",
+   "dek": "Economy The Atlantic",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcXRPUFZDWGcxdVJZY0FlV3lGVENobXJIdzZ2ZjFVZDExMUZsWVBxM1JRaWl5VC15bXlDN1RSNXRfczBwVE9raFU5NjlOQXRFUDBCajAzbDliVVJHcV9oZXpUc3B6OXNqcmRMVVlnb2VvSWN2eFNGN3hEdXFlQ0lBUnBCRHJnNXRPOG9zVFMyUWJSS09ydzZSVTdMaEhHTWJHc2V1X1pFd1ZHdlMtR0pEQjBROG1XUQ?oc=5",
+   "published": "2027-01-01T07:37:02+00:00"
   },
   {
    "outlet": "bbc",
@@ -1278,20 +1500,20 @@
    "published": "2027-01-01T07:15:27+00:00"
   },
   {
-   "outlet": "ap",
-   "topic": "top",
-   "headline": "China calls for strict controls on AI to curb ‘extreme risks’ in new draft law",
-   "dek": "China calls for strict controls on AI to curb ‘extreme risks’ in new draft law AP News",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX3NLbXJndnN0amRPa1poSF9CVDNNUHpJZmd1ZHdKRklza1NXTEJzZk1BWmhmS0s2VDRyRU02MjBRcmc3UUFTeXhaVDJPYms0MFJDTWgzRTEtZ0wzbDFVb2ZKb2tZb05hSm5wYWVmODZUSlRzWXhRQkhHVXJOaENOaGdWazdBdk9Ec28xdEt3N0NOVnRUaFQ0QUs2VUhpbWJkMTVnSQ?oc=5",
-   "published": "2027-01-01T07:12:45+00:00"
-  },
-  {
    "outlet": "lat",
    "topic": "top",
    "headline": "El Niño-fueled superstorm tears up SoCal with mudslides, tornado",
    "dek": "El Niño-fueled superstorm tears up SoCal with mudslides, tornado Los Angeles Times",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5pRXlHM2dJNm51YVZwcFNYRVpKajRpc3lyNHlWbE9PLWMzaE84TG9ZaUtXN1NWdmhjdmRVRGc2aHY4anVhUTFSalJYd0VDMzVMUERGR2ZPbFROdHgyUDVnZ3d1UkZPdnNNZEpuM2swQmJSNE1QNV9ITVBxZXZhdw?oc=5",
    "published": "2027-01-01T07:10:04+00:00"
+  },
+  {
+   "outlet": "ap",
+   "topic": "top",
+   "headline": "China calls for strict controls on AI to curb ‘extreme risks’ in new draft law",
+   "dek": "China calls for strict controls on AI to curb ‘extreme risks’ in new draft law AP News",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX3NLbXJndnN0amRPa1poSF9CVDNNUHpJZmd1ZHdKRklza1NXTEJzZk1BWmhmS0s2VDRyRU02MjBRcmc3UUFTeXhaVDJPYms0MFJDTWgzRTEtZ0wzbDFVb2ZKb2tZb05hSm5wYWVmODZUSlRzWXhRQkhHVXJOaENOaGdWazdBdk9Ec28xdEt3N0NOVnRUaFQ0QUs2VUhpbWJkMTVnSQ?oc=5",
+   "published": "2027-01-01T07:03:00+00:00"
   },
   {
    "outlet": "pm",
@@ -1342,20 +1564,20 @@
    "published": "2027-01-01T06:00:00+00:00"
   },
   {
+   "outlet": "buff",
+   "topic": "top",
+   "headline": "'Sell by?' 'Best by?' New state law aims to make food labels easier to understand",
+   "dek": "'Sell by?' 'Best by?' New state law aims to make food labels easier to understand Buffalo News",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMEZudVVGNWRydHpHUlVZSkZmcVByT3lqUE1xUWF3Tm9QcGd5ZXczTDhHLVExaV9JenpRTGZOTUIxbF9pajNkMy0ybHhwdHlEbFVVS0p6Xy10LW55MVMtWVkzY1VQUDZYNGo3UnFxcExDQi1XOFRnZDV0TERlQ0lPWkpWZDZDVFdfLTFLOUc4YTlIRU8zeWdNNw?oc=5",
+   "published": "2027-01-01T05:51:16+00:00"
+  },
+  {
    "outlet": "lat",
    "topic": "arts",
    "headline": "Alicia Keys will host February’s Grammy Awards",
    "dek": "Alicia Keys will host February’s Grammy Awards Los Angeles Times",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaXc3M0dqeW9haEd2MlFwWmNaNjlnYVN1dmdwUndFcUNFcVJraXpUSW5yVXA4ZjRiSzBiLUUzV2lqQXJMbVNuaXBLRTdHVGl6eGk3SWRaeEkycEQzeVRDdEZsWnVRS1g5ZlU0alRDQzlxT0NzTEFVLXlYM3RiOXdZRXYyeGc0UkluMldWUXVQdFA1UDQwTXo2OFIzODI?oc=5",
    "published": "2027-01-01T05:20:00+00:00"
-  },
-  {
-   "outlet": "nyt",
-   "topic": "business",
-   "headline": "Australia’s Economy Is Faltering and Fears of Recession Are Growing",
-   "dek": "Persistent inflation, high interest rates and falling property prices are straining Australian businesses and households, with more pain expected.",
-   "url": "https://www.nytimes.com/2027/01/01/business/australia-economy-recession-real-estate.html",
-   "published": "2027-01-01T05:00:26+00:00"
   },
   {
    "outlet": "nyt",
@@ -1430,6 +1652,14 @@
    "published": "2027-01-01T04:05:00+00:00"
   },
   {
+   "outlet": "buff",
+   "topic": "top",
+   "headline": "Cheektowaga restaurant modernizes dining room and expands ramen menu",
+   "dek": "Cheektowaga restaurant modernizes dining room and expands ramen menu Buffalo News",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVUZIMmFISlhKS0VrUXJGcG9QdTVXWGVUVzRvYUppUEtGY3gzc2ExZHU2bS1aLXpWem1MVHQ0bGJhMV9aMEdMdXpaa3BBTWZVemdMdlZNR3RpbUtzWDRqbFhxODhJYTFZRnRGT0Z4cEd2YTdXeU5YWDc1X2p6d2RaeDhKN0hORUpWQWY4RUFxdU84NFp4QmljemJtQV9jeXBvWm5jUGtmN3hPSC1iYVE?oc=5",
+   "published": "2027-01-01T04:00:00+00:00"
+  },
+  {
    "outlet": "wapo",
    "topic": "politics",
    "headline": "Trump’s allies hold New Year’s Eve session to rush president’s projects",
@@ -1438,27 +1668,27 @@
    "published": "2027-01-01T03:48:00+00:00"
   },
   {
-   "outlet": "sfc",
-   "topic": "top",
-   "headline": "Telegraph Hill stairway in S.F. partially collapses during stormy week",
-   "dek": "Telegraph Hill stairway in S.F. partially collapses during stormy week San Francisco Chronicle",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVE1reXBsU211ZkdOSE5CZU94dnJPOENzakpVRlBDQjlOMlppc2ROc3lBQ0xMTVc1XzlzbVJfQnc2X2tLS2p4T0tRODA4enhQaU5WZVR1SXl2VXdzTGVzN09KOTBZTFZIdW5PLTdlZGlIWmEzUkhsbVNKOWl6eFRxSEJpZTFxRVBfUWY2LTA0NnNmb2VkUHc?oc=5",
-   "published": "2027-01-01T03:23:34+00:00"
-  },
-  {
-   "outlet": "sfc",
-   "topic": "top",
-   "headline": "Bay Area fireworks: Here is the rain and cloud forecast for tonight",
-   "dek": "Bay Area fireworks: Here is the rain and cloud forecast for tonight San Francisco Chronicle",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOa1V3cmR6a1BOMkpFRjlYcmU4V0oyUnQyd09fS0hTR1NBZ0p1UjRoWnpLU0hUQ3JJV2pCZTNEdFNxXzBEWEVqVUJHM1Uzc2RCNGdDcEdsbEN1eVVnVEF4VlJnMFc3Y0R6MDRwTUVYTFJZcEZ5dGxhWF9ZcU9hRXNZdlpiZXN0dHJLQzVINDFNUUlKWkhiMW04?oc=5",
-   "published": "2027-01-01T03:19:36+00:00"
-  },
-  {
    "outlet": "wsj",
    "topic": "realestate",
    "headline": "The Toll of China’s Real-Estate Crisis, Told by Homeowners on the Ground",
    "dek": "The Toll of China’s Real-Estate Crisis, Told by Homeowners on the Ground WSJ",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNkUtMnd4aFdHWlFmbFJaemxFcjBNSzJOQ29xcVB1eWxMVUdaaDh6a1pOMGlrY05QNWxvcmRKNlZ2QXJhbmJtLXRhLXlWa29SQ1RhY2Izb1FUTFA4NmQyWENFYWtFLUJpbWg4NWJZQ3hzM2k3bEFIcnlCTERCMjFTa2FLY0s4NF9mald1dkoxQWFPeGJ6aVdfaklMRUZWZlBVaFp5T2h1OUFCOHktZjNJQQ?oc=5",
+   "published": "2027-01-01T03:00:00+00:00"
+  },
+  {
+   "outlet": "guardian",
+   "topic": "technology",
+   "headline": "Black Box: The Chatbots | The Line | Ep 5 – podcast",
+   "dek": "Black Box: The Chatbots | The Line | Ep 5 – podcast The Guardian",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZFU0ZDh2S0NlNDAyTGl4ckZpWkZEeUJVTDRNMlVjSDMxZGFtcmt4SWJLTHlBU1RyMFBXRml2SWthZWF0YndKVlFueWduc2JVak90cWNEbjYzWFBMT3FhZnFYMXNvSWgzSmdaTUFwbVdnNER3RWR3RGNNc0NFaGlmNWVGUWJjSU1HNVNUZmZ3Vk82TVBfY056aTdYdw?oc=5",
+   "published": "2027-01-01T03:00:00+00:00"
+  },
+  {
+   "outlet": "wapo",
+   "topic": "obituaries",
+   "headline": "Twice as many U.S. troops killed in action in 2026 as previous four years combined",
+   "dek": "Twice as many U.S. troops killed in action in 2026 as previous four years combined The Washington Post",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVkhUOGFSRUhiR1RkZ1ZHRmJTOXhMdTU2TVJsQWkwWWdrNUpQS1pPQURrOVE0b3ZuTzdhOFUxQ2hNbHUyODdpZDNSVVVCSnVxY1ZZWEJ1Y2dpbmd1MG1iak5wT2xEdDg1d25uOHI0UXZEQi01ZDVyMUpsamtnN3ZqMV9yeEt3ZFZjeEFQZkZDemFubGRZUHpaUXJuYzdQUlM5UzdZTThlaWw5WUlRaXk2MklROEQwQ0VWVjUyZ19HM0dfQQ?oc=5",
    "published": "2027-01-01T03:00:00+00:00"
   },
   {
@@ -1470,28 +1700,12 @@
    "published": "2027-01-01T02:38:13+00:00"
   },
   {
-   "outlet": "nyt",
-   "topic": "politics",
-   "headline": "Ethics Review Faults Nancy Mace Over Charges for Housing Expenses",
-   "dek": "A House Ethics Committee report said she had charged a special housing fund an extra $11,000 for expenses on a Washington townhouse she owned with her fiancé at the time.",
-   "url": "https://www.nytimes.com/2026/12/31/us/politics/nancy-mace-ethics-report-housing-reimbursement.html",
-   "published": "2027-01-01T02:28:27+00:00"
-  },
-  {
    "outlet": "ap",
    "topic": "sports",
    "headline": "Anthony Davis trade from Wizards to Warriors goes through after league approval, Draymond Green gone",
    "dek": "Anthony Davis trade from Wizards to Warriors goes through after league approval, Draymond Green gone AP News",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbWd3TFRZYzBQN2h2c0lrSXF1QUp5X0pzNkRlRE9FQ0s5QUl3bXFsQ0ZJVnFVWmhVTDFsdWkwWFNoX3U2QTFpR0l5T3FBcmhCMkpHeU1EQTgtVG9oYVBBYmtzLW5zR1lOYzdQXzNWMlVHdVp1ZEdlMzZEM2dPQWMyODlNazdMUmFsMGFSTlZBNXRzSkhkbUxhQnhCem9GQ1I4VWxoaTRsRGNYTV8tZUppNg?oc=5",
    "published": "2027-01-01T02:22:00+00:00"
-  },
-  {
-   "outlet": "lat",
-   "topic": "sports",
-   "headline": "Vindicated Madden Iamaleava leads UCLA to Sun Bowl rout of SMU for school-record 11th win",
-   "dek": "Vindicated Madden Iamaleava leads UCLA to Sun Bowl rout of SMU for school-record 11th win Los Angeles Times",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNVdYdHktQzAtMlF1TllDcFRlSDVWaVlEMmFWR3lRVnAwS3l3d0ZZNXVmMFBmVVF5VzRGZFowQnhpeEpYbUFhdFgybGFCNlJlT2Q0V1V3YmY3a3Z0akd6TmpBZ1RrMDlmU3Y3cjJrZUV4MVRXVHRyYkgyV0JGZm1ob0ZUT2JaMUdGSnpQMm8tY09mQUt2bkN4SnZLdi13MlRa?oc=5",
-   "published": "2027-01-01T02:06:22+00:00"
   },
   {
    "outlet": "lat",
@@ -1510,20 +1724,20 @@
    "published": "2027-01-01T02:00:00+00:00"
   },
   {
+   "outlet": "bbc",
+   "topic": "science",
+   "headline": "Why your hangover might feel especially bad - and food swaps to try today",
+   "dek": "Why your hangover might feel especially bad - and food swaps to try today BBC",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4wR0NMMDhuejFNbDJSRnA4LUhyTGk3eXdXaVhLdldSZGx3d3dSczlISU9FVFh6aTJraXZ1VUZxZmRyeXRsNU5KQ3pyN01TY2pDRl8yOWE1cXUweTg?oc=5",
+   "published": "2027-01-01T01:43:13+00:00"
+  },
+  {
    "outlet": "ap",
    "topic": "sports",
    "headline": "Cowboys receiver George Pickens breaks silence with cryptic remark about Brian Schottenheimer",
    "dek": "Cowboys receiver George Pickens breaks silence with cryptic remark about Brian Schottenheimer AP News",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYXQwNlpMNFN3V3lJX1EwLWdBZVNlLXFNZ29yenRKYU1CSHphOURianE2blFtbmk1TTVvNjZrUDdVZ1dzUUZjWVQtcUVYcTdZaGlUNk1EY1VlT0RTMVh5VDhheDNaSXl0VWZsSDJpTktLdWQ1MjNnZlgwN0tpdDhiZDMtZDFmRVpHVFE?oc=5",
    "published": "2027-01-01T01:38:00+00:00"
-  },
-  {
-   "outlet": "wsj",
-   "topic": "business",
-   "headline": "Inside the ‘Truth Machine’— What Kalshi Doesn’t Tell You",
-   "dek": "Inside the ‘Truth Machine’— What Kalshi Doesn’t Tell You WSJ",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOLV9jX0d6ejB2QnNkeTFlR21nMVBrS2NBXzRMX09pZEtSOVc4eGFRME9ZbUN5QlVwVkQ0c3FXSHdXa3RGU2d4VmFjYkhNTUlYQWFVUDVmVjM0NHhtUERveFFRTXZEZXVmWXk1YlBYS2RJdkxNUlg4NDFqLXE4eEdUdk1mdFpOUlRpanBBREUxdXZyWnM?oc=5",
-   "published": "2027-01-01T01:31:25+00:00"
   },
   {
    "outlet": "wapo",
@@ -1543,7 +1757,7 @@
   },
   {
    "outlet": "sfgate",
-   "topic": "food",
+   "topic": "top",
    "headline": "Fort Bragg spills 200K gallons of wastewater near famous Glass Beach",
    "dek": "Fort Bragg spills 200K gallons of wastewater near famous Glass Beach SFGATE",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUnkwV04xVVoweWV3eEV5S1lWaTFsMHFfZjItQk5SQVh2M0dCcVYyOWYxV05oaUJWWll6d1h2ZTdWSlduQ1g2NFBlc0dRVXM0bGJDZUtVLW81alBWYXRIYVpyanZ6Mm9ZSkFPSURhN1k0MUQwUVAzejlJN0swSUo5MQ?oc=5",
@@ -1551,7 +1765,7 @@
   },
   {
    "outlet": "sfc",
-   "topic": "top",
+   "topic": "sports",
    "headline": "Will 49ers win Super Bowl? Answer could hinge on Mike Evans’ Achilles",
    "dek": "Will 49ers win Super Bowl? Answer could hinge on Mike Evans’ Achilles San Francisco Chronicle",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNb1JPOFpLS0JfSUt3WWFJak80V21fTlVVTFB3SmwzSi1GRlE4Q0JfYUZHbjN2ck5KSGRneE9Wd2pibl82M2xrcFdzME5TNlAxX0JBemNUMTU1MjlGNzJJQVdHVkxZMU9QR1AwRUdrbG4tMDBFdm9NMS1tdko0ZHZmNjRyLWFVRlMyTHMzTE1nUzk3dDh6dUtUb0tSQjRoSzk4dWVOQ2FEUnNEZw?oc=5",
@@ -1566,14 +1780,6 @@
    "published": "2027-01-01T00:37:46+00:00"
   },
   {
-   "outlet": "lat",
-   "topic": "politics",
-   "headline": "Trump vetoes bill to return 860 acres of ancestral land to Pechanga tribe",
-   "dek": "Trump vetoes bill to return 860 acres of ancestral land to Pechanga tribe Los Angeles Times",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVFlLRDhtS2ZvVTBSNXE4akgwZjdMOHBFaW1oaHoyVXRjZnoxMFd1R0x5M3ZzcF9lWkpWNTZrcnZJdEhhemFiOUZBLTRjVlRoc0hfeXhISldXNEJBLVJkZ1RDdFNyS19FNjh6dUh4MHJURkNqTUlzaWR6WVQ0cnZlMHhxZldMOWdtaXNuVlZiZ1hENFIxLXVPUjRmeVZMZXdFMzNrendRWHRHM0pSQ1FNc0VYelROQQ?oc=5",
-   "published": "2027-01-01T00:37:00+00:00"
-  },
-  {
    "outlet": "sfc",
    "topic": "travel",
    "headline": "Huge L.A. storm to bring heavy rain, tornado threat. Here’s when the worst will hit",
@@ -1582,12 +1788,12 @@
    "published": "2027-01-01T00:08:36+00:00"
   },
   {
-   "outlet": "kqed",
-   "topic": "arts",
-   "headline": "The Bay Area’s Been Battered By Storms: Here’s What’s Ahead",
-   "dek": "The Bay Area’s Been Battered By Storms: Here’s What’s Ahead KQED",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYjkyT0VxejUta3NzYVF3ZGdhUTBDSWNaNXJZWG5Td2xSeDdqZ2ZSSHlKVFBYekxIUFdWME1NZm5FREtMMU5QNTIyTzBBcVNiVEk1ZVVYNGszSFJNc3gwLXgyc3MycTRqcVB6Z3ZIOTNSX0ZrR3BUQ2MwanptUWtDVDlMM0ExYW1NeC1pTjFheXotRlRq?oc=5",
-   "published": "2027-01-01T00:00:00+00:00"
+   "outlet": "reuters",
+   "topic": "technology",
+   "headline": "Sovereign funds cut US investments as Asia and AI attract more capital",
+   "dek": "Sovereign funds cut US investments as Asia and AI attract more capital Reuters",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUnRtOUMwSzJHNVBoLUU0ZVVzdUt6c0psNmpGVGNBTjdJbDRqajNWWlVrc2NJMTFYT3VxTTBCSndFT1NXZkU4a0ZhbDNySjVfcTlNRWZvNm5nOTFsV004M3N3MzlzNnFiVUpScXU2VG9YN3oyX29JTDdKdGh5TU1abzZ1ZXVYd1BkTUlwV3Y2Z1BJTzlacGVwalFBVnNDVE81bEsxdzExeGlGcXZSMmpFeQ?oc=5",
+   "published": "2027-01-01T00:02:00+00:00"
   },
   {
    "outlet": "sfc",
@@ -1614,12 +1820,12 @@
    "published": "2026-12-31T23:23:31+00:00"
   },
   {
-   "outlet": "sfc",
-   "topic": "sports",
-   "headline": "Draymond Green’s triumphant Warriors legacy complicated by controversy",
-   "dek": "Draymond Green’s triumphant Warriors legacy complicated by controversy San Francisco Chronicle",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONUU4Vm5Mdi1sLUxVS2xjNUh0V0tJR2xCNEZYTlhMRm45ODllMGxnaXEtdnFWUFNKdmp1NGN1c2VKaF9LVXJjQndickwyQ0tmLWx1TDRicTdrSjVNTzAtcFVqTlZJZUJoUHZHWWgwbnZrRnA0alYzNGZXOXBaWjk0am04VEowV0NoT21BQjBQd09lYmY0NUZCWmtIZVptMlNjS01JWjUwSmRpMzQ5?oc=5",
-   "published": "2026-12-31T23:20:39+00:00"
+   "outlet": "lat",
+   "topic": "realestate",
+   "headline": "Part of Avila Pier collapses, popular Madonna Inn is flooded amid storm in Central California",
+   "dek": "Part of Avila Pier collapses, popular Madonna Inn is flooded amid storm in Central California Los Angeles Times",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVzVBcllhSU9pRzlwNmkxcm9qMVUxMk40N1dIM0Q5Y2tzalJDYWdkaFd2eVUwaTRhRTBSVGNUZERZejB6QUlJZUJ0QlFZSEdOQW1WWHJ0TklKdHhzbHpJaXk5SFc3SkNzQ3RndHpHZmFpT3BGNzA3NU9QNktHWGtPMjBIQ2hKbS1MSUt1Um1tcGEweFdEVUdjZE5jOVN5OGVUVkRsT1VvaVZFOE5QbWxtZlg0ZlFnZw?oc=5",
+   "published": "2026-12-31T23:20:08+00:00"
   },
   {
    "outlet": "guardian",
@@ -1644,22 +1850,6 @@
    "dek": "Woody Allen calls allegations he ‘married his daughter’ a ‘brainless smear’ Los Angeles Times",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObzVSeUE0OXVOcW9QTWNTMGctYkdhTE80UUgyYW9NXzFZZ29vUWdrWWd6V2kxaTlOaGtYN1BmZkNBaGkzbEp0RWJFcXN0OHFPSGs0emZjTHdzT2lJNXREcWItMVlXd2hlMGVrX0U4RnJycmF6alMzdks4aG1EbFEwamFrZDRVT01LZWNOSWJQYkU3dkp2VGVYVlUzSkN4U216UE1xY3BYd2tUNms?oc=5",
    "published": "2026-12-31T23:11:23+00:00"
-  },
-  {
-   "outlet": "nyt",
-   "topic": "politics",
-   "headline": "Chief Justice Warns of ‘Inappropriate Political Influence’ Over Supreme Court",
-   "dek": "In his annual year-end report, Chief Justice Roberts drew on history to insist that the judiciary deserves respect from the other branches.",
-   "url": "https://www.nytimes.com/2026/12/31/us/politics/chief-justice-roberts-supreme-court.html",
-   "published": "2026-12-31T23:09:09+00:00"
-  },
-  {
-   "outlet": "sfc",
-   "topic": "sports",
-   "headline": "Warriors’ Brandin Podziemski to miss at least six games with strained oblique",
-   "dek": "Warriors’ Brandin Podziemski to miss at least six games with strained oblique San Francisco Chronicle",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNU2ZFYUl1WVloYU1KS3FqUjg3d1g2RWdLMkpubVRkN2lrMUhOMGtLazc3X20zcjR0eVlBaWtXLWRwVDM1UEZraFFsS1A4YWcxUElVZGQyaTJDcE1qZXgtcUVjTjFKemU5R1ExbExiRjFFSDY2elFtZE42QUl2WjVfNnhQVGt3cHVvVWZnZUEya2xMM3lXcEh3ZmZ2X0U2VEJPOHA0TlZZMmtzY2wyX3A4?oc=5",
-   "published": "2026-12-31T22:55:53+00:00"
   },
   {
    "outlet": "npr",
@@ -1694,14 +1884,6 @@
    "published": "2026-12-31T22:31:26+00:00"
   },
   {
-   "outlet": "kqed",
-   "topic": "top",
-   "headline": "Lawsuit Seeks $100 Million in Damages for Mass Graves at ‘No-Kill’ Animal Rescue",
-   "dek": "Lawsuit Seeks $100 Million in Damages for Mass Graves at ‘No-Kill’ Animal Rescue KQED",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPczdkNTNxZ2ZVTFBNTzFSdndnUWJWXzBSN2pGcVBCOFN1c01QcnJKdmhzazdEUFpyYXAzVmZFZ09rUGRuZXNPZjY1WXhBSzhFSzY3bXZNRV9GSFFBdmJucDFJX0dnY0d3dnJWVVFGZzYwNTJnaXVlSl9mOXYzM2pqYjc4blh3b0hxeV9RSWZQQm5rbkZlNlJNMmtNRGp4eFRhUEV1T01kdXVqMU43Z2E5WTln?oc=5",
-   "published": "2026-12-31T22:28:48+00:00"
-  },
-  {
    "outlet": "wsj",
    "topic": "realestate",
    "headline": "Exclusive | Former Reformation CEO’s West Village Townhouse Fetches $60 Million",
@@ -1710,12 +1892,12 @@
    "published": "2026-12-31T22:26:00+00:00"
   },
   {
-   "outlet": "npr",
-   "topic": "technology",
-   "headline": "AI was one of the biggest news topics of 2026. What can we expect in 2027?",
-   "dek": "AI was one of the biggest news topics of 2026. What can we expect in 2027? NPR",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQnpOeHZWd29iR0VTQ0VDMDh0RkJERFZtZHFaNW5QVEFVY3o4SWVxX2hvRDEySEYwdVpjSGNpU1VTWTlhay1GRnRxbUc2N2IwM3hWRmgwUFFNNEpJaWJ6ZzEtWTVDVzdqcTZQVGpNNk1CM3BTRmxIdWxCeF9UeUktcjJrLWI3RFRfZDlqbDQ5M0pxeUtDeW9NQnluczZsTHVYSi1JX19tNUJmcXNCSDNFWi1sNF9KM2hk?oc=5",
-   "published": "2026-12-31T22:21:42+00:00"
+   "outlet": "lat",
+   "topic": "realestate",
+   "headline": "State Farm fined for wildfire claims handling, agrees to consider higher payments",
+   "dek": "State Farm fined for wildfire claims handling, agrees to consider higher payments Los Angeles Times",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUUhrSThLUndYT2cyZXphWmRrSlRIS3hLWjJvc3gzM0FYUXBOQWlBbmJPTXVSMHhRamR0R1ZQUFpHb2xfODdQbUV3blNsN2JJRUFfZ3c5NU1IWHRVVTFXenIteE9JeVNvSGVXQXhhMDRQRGlicjBpTnVmSjBac0ltWjd1OG1lTkFleVRCTWllTzdwVTlGcEJ1TXQtaEhjTzhSa09uV3pYSW1iQkkxU0RGX1BUWkNMVUlaZE9MMzRhZEU4dVQ2WElrRmJ3?oc=5",
+   "published": "2026-12-31T22:21:06+00:00"
   },
   {
    "outlet": "ap",
@@ -1726,20 +1908,28 @@
    "published": "2026-12-31T22:06:00+00:00"
   },
   {
-   "outlet": "sfgate",
-   "topic": "top",
-   "headline": "Map shows exactly how much rain fell in your Bay Area town",
-   "dek": "Map shows exactly how much rain fell in your Bay Area town SFGATE",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1JS2lFc1E3b2kyWUpGbUlFSk11eEtSZGtiMUNVUVh6dXB2TzlaOUpHSlBObmpZZjd2WHd4WWpJYTNydlZvTC1ES2VFN2ZybWFkdGw5NTBGa0FzSUZnTExiZjhpMGVDSHI2bjlFb1JIWU8yN29Qa2R3Rg?oc=5",
-   "published": "2026-12-31T22:04:06+00:00"
-  },
-  {
    "outlet": "wsj",
    "topic": "business",
    "headline": "Markets Cap a Tumultuous Year With a New Bout of Uncertainty",
    "dek": "Markets Cap a Tumultuous Year With a New Bout of Uncertainty WSJ",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcW82aHBCUnhGT250X3FaeUpmeWNlTVkxeXphQ213SXVtNkp6ZUdueVlmWXI2UEVIYXptWDVsODg3aGdnRDJvcVdDMkNhSlhyX1JreWhYRWs0UFFBU295QWprdkI1bTlhNXJuVDlSRXNQS0ZTbXZ4ZEN0SjdCOC0zUm1Vajl0VFRhcWxZNE0zVnR3dF9nbnExMTVHY1EyMExVTGkxeWdxU1JmWG5MV2s4cWVXN2hQbGYx?oc=5",
    "published": "2026-12-31T22:04:00+00:00"
+  },
+  {
+   "outlet": "npr",
+   "topic": "science",
+   "headline": "Building strength without weights",
+   "dek": "Building strength without weights NPR",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQ2phX3gzUll4akZsYkRlMGY3LXVWUlFNc291MWlRRXp1UUVCYVg3LXZRYnNpRGZVTEtsR1VnSUllckVnVGJmRHhVb1UzRTVxd2V0a282cEFRTEZ1T0FyeXFoQ3RmdWpiWEk1aWVfLU5WWFM5Z0EwaHBsdUZOZUdxX0JvTkc?oc=5",
+   "published": "2026-12-31T21:45:58+00:00"
+  },
+  {
+   "outlet": "npr",
+   "topic": "business",
+   "headline": "A Pennsylvania butcher shop gets creative to deal with high costs",
+   "dek": "A Pennsylvania butcher shop gets creative to deal with high costs NPR",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORmF2MUJvNmxvVUFzTGQxVUpYdDVSbXRPQ09yNGs1b3pDeFhPRzh3T21MTnNrdF9zVWdyWE52eGw0R2VlcjcwNlVoOTREeDB4MmpRZzAxcFU5RWpVb3ZyY0RlVExqWXFWcWtadURrQVBOY0FrUndVZWV2X0JwTmEyN3BLM1kwMDhrZlhyaGI1ekFaWkJGOV9IeWV3RjlDa2Vpa3BEOXFPNlZ5NlhqVjNB?oc=5",
+   "published": "2026-12-31T21:22:56+00:00"
   },
   {
    "outlet": "lat",
@@ -1750,16 +1940,16 @@
    "published": "2026-12-31T21:15:47+00:00"
   },
   {
-   "outlet": "lat",
-   "topic": "sports",
-   "headline": "Texas, Arch Manning hope to parlay history of tight games into soggy Rose Bowl win",
-   "dek": "Texas, Arch Manning hope to parlay history of tight games into soggy Rose Bowl win Los Angeles Times",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWGdtczRsbjlscmx3TDVRNjVGbUV2UVJUQVNydmZsR3pCTXVma25lWE1mR0cyTzJ3YjFaQVdJMHpYbFB4bEVHSWhhWF9ibnE2eUR4UV9yVHA3emc4TW51ZlZBOHpXNEhkdlBHa0tiTXUwX191U0ZKdEZDUW8wTG1UWDBmekYzRjRDeklHc0pWeXRJc0EtU2VmQWlOOVhLRmlpZmpj?oc=5",
-   "published": "2026-12-31T21:11:46+00:00"
+   "outlet": "sfgate",
+   "topic": "travel",
+   "headline": "Yosemite National Park to reopen ahead of schedule",
+   "dek": "Yosemite National Park to reopen ahead of schedule SFGATE",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTWp1aFN4YS1zTEd5Zk9QbWJ3dnpPSFFBNFpFblJFQmxLeHc3TFQwejNEbEhQdTNWRDgybnpQYk9iaWdPTnFTMWZWYTlBdlp0QXNGTm8wWUZiUUhjYm83UUpJWXZ3R2V5bWx2RXZYR2FQVGFMWUJmck9Xd1VnUVJuZ1BhMnN4QQ?oc=5",
+   "published": "2026-12-31T21:08:53+00:00"
   },
   {
    "outlet": "sfgate",
-   "topic": "living",
+   "topic": "top",
    "headline": "Teen son in custody after parents found dead in Oakley home",
    "dek": "Teen son in custody after parents found dead in Oakley home SFGATE",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1rMmN1OW9iWENuNkltUUN3VjUzdkZ0TTB4SEhFaEdta2JCMVZIakV2bTlaNGtQMFFscUdNekVOVzhGNTB6a2JScnVZRzU4SzNkbGVfSEVaZGRqbWRUd3JOWGFnQkM4Q1JDYVNpR05aTnd6enB6Qno3SEFVazh3dw?oc=5",
@@ -1775,7 +1965,7 @@
   },
   {
    "outlet": "lat",
-   "topic": "travel",
+   "topic": "top",
    "headline": "Tornadoes, flooding, mudslides, wind: Why forecasters are so alarmed by this L.A. storm",
    "dek": "Tornadoes, flooding, mudslides, wind: Why forecasters are so alarmed by this L.A. storm Los Angeles Times",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOd0tuTFBRTjVnVG5XLV9xSFNKZzRWLTlDNmh4MXNFOC1lTkNHTWFZRDZ4ZTFieldvMTFuXzJlTVY1ZTduWkFwQ0pfdktOV3ZyMVctaHBwQURqSTdoY2NfeUh2S1RoOUkwMmFXc28zbHBxRTRSemRLZ3hlTENfMUN4NGtoSG1pSXpsc3JzZWN2WWtHUWZ5OW1CWjF1Wi1TMkxPVWlsTFBnaUh1Q1VpLWN5WDBpMmo2WkFE?oc=5",
@@ -1838,14 +2028,6 @@
    "published": "2026-12-31T20:13:56+00:00"
   },
   {
-   "outlet": "ap",
-   "topic": "top",
-   "headline": "Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers",
-   "dek": "Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers AP News",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZkpPdnl5NHUwTXJlQWpLNHdRSmV3bmxQR0h5M0JQVjhJcE5sdEtrRmFQbnN6MXFEYWZya3l3aHk2eElhOFF6Yzc0QnYzam5GRDhZTlBVNDhmNElWdGdPNDJOZ2hhTWVjZzZScTJIV0QwWXNwb0M0ZU5sOV95THhMZThveElGOU9yVXpteXMxMA?oc=5",
-   "published": "2026-12-31T20:06:00+00:00"
-  },
-  {
    "outlet": "sfstandard",
    "topic": "food",
    "headline": "ICE releases USF nursing professor after 3 months in custody",
@@ -1863,11 +2045,19 @@
   },
   {
    "outlet": "sfgate",
-   "topic": "travel",
+   "topic": "food",
    "headline": "There's a new way to get through TSA security at the airport",
    "dek": "There's a new way to get through TSA security at the airport SFGATE",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1uaGhlRnhRSzFsS2pYbDhjcndsMl9lSFdHc2U3MThSSGl3RXFtcUhHa0Fxd1UwMEllTVp5RHlhR2oyY1dVc0ZKdHo4TU5DbzQ2LXVDbnU3TUdiRlNKRGVOMlh0V2pXQVlRN1Y2S0Uybw?oc=5",
    "published": "2026-12-31T20:01:32+00:00"
+  },
+  {
+   "outlet": "sfc",
+   "topic": "realestate",
+   "headline": "Historic Madonna Inn floods during California storms",
+   "dek": "Historic Madonna Inn floods during California storms San Francisco Chronicle",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcVZlSkhWcmdwMVNrdlZ3LVlzdXNlWHJHaTNvV190bkFIczBOOGc4ampkTTV5TENibmtmVEtFYW5mVmdVdDM3OFNSNjVBQ0R6aEdFQm5aNDFEREdzU1ZhRmpfa3pFcHg5UE8zQVlXMlNwdDdfQ3VsZDNBVGFTQ0JBN3ZMREU2cklVX3BR?oc=5",
+   "published": "2026-12-31T20:00:27+00:00"
   },
   {
    "outlet": "npr",
@@ -1887,7 +2077,7 @@
   },
   {
    "outlet": "kqed",
-   "topic": "top",
+   "topic": "arts",
    "headline": "Catch Up Quick on These New California Laws Taking Effect in 2027",
    "dek": "Catch Up Quick on These New California Laws Taking Effect in 2027 KQED",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcTNZU0x0N0d4TDZsQUktcDRlS3MwTjQ4NXBkRzFncWIzX1VqVGdlc1NZZDMyd001aHo0MnRpVHI2aDNOamJfVGNyQmRHV0NNTEFwdjNUTkpsV3FkM1BDTi1HWVZIU1lfSGlfcHdkZ0RlZkl6bWRtTGJyby13ZUpNU2FRYXNWcDNwTkotdEhpUmVDR0ptQU5FdTRmTmlVMWlMc1E?oc=5",
@@ -1910,14 +2100,6 @@
    "published": "2026-12-31T19:46:14+00:00"
   },
   {
-   "outlet": "wapo",
-   "topic": "opinion",
-   "headline": "Opinion | The 10 worst things Trump did in 2026",
-   "dek": "Opinion | The 10 worst things Trump did in 2026 The Washington Post",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOUY0SlYwM19rcVNxVVhYV3hzMXNVZ29PdWJKOV9EcTJrZGZFekhUYUVtX3lad0UwMVhxS1lkaVFxeUUxQk44blB2bjdXMlRNTTVUYmxINmNQZ2FIZnd4SG9RR3hza1ZSRzJnYUJzazZKcFZDZDB5TFp5QTN2Y3YxY3lDTFc3MHlQdHp1SDFqVHRyV0FXLUlN?oc=5",
-   "published": "2026-12-31T19:30:00+00:00"
-  },
-  {
    "outlet": "wsj",
    "topic": "business",
    "headline": "Afghanistan’s Opium Business Is Back and Spreading Beyond Its Borders",
@@ -1935,11 +2117,19 @@
   },
   {
    "outlet": "wapo",
-   "topic": "opinion",
+   "topic": "top",
    "headline": "Opinion | Trump Accounts are more ingenious than advertised",
    "dek": "Opinion | Trump Accounts are more ingenious than advertised The Washington Post",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSk9wX0lybXI2a0ZraHNna0RSVWdGZ0VSVjFSel9HM2FmMGZIU180cmJnSnBpX21kV0tCRDFKRkV2NmlXOHY2b0s3WWF1M1lDNE5IVTl2M0N5TVpKb0Yyd0I5LWZTcWJOSHBfVVpNUkFEVi05VWhQX0Q1ZG16NWotaHd0QzgyVWlEeFZHUzlPVjEtLWZLQktCNlZHODVXY2lSTVNwaE1PM1dKWGtLSl94VHhiaUVMNlU?oc=5",
    "published": "2026-12-31T19:15:00+00:00"
+  },
+  {
+   "outlet": "atlantic",
+   "topic": "opinion",
+   "headline": "Zelensky Has News for Trump’s Negotiators",
+   "dek": "Zelensky Has News for Trump’s Negotiators The Atlantic",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNG5BTFF6VG5IQnB1OVgxTEJuaGdfR0tIcTI1bmZPZGZyZldBOVU3LVhNVFZaLTVtOEtVb20tNFBYaGphTkViMnFUQzNDMFJpcE0yX0c1SmxjNko1c0ljMzgwbkhPRENKTzBSb2RQX1pVc1NCVzFSWEg5clNUaVFtQTRLRjd6VHRvTlNoZURINmpJWmQzaG42YS1HWlgxUQ?oc=5",
+   "published": "2026-12-31T19:00:37+00:00"
   },
   {
    "outlet": "wapo",
@@ -2030,12 +2220,12 @@
    "published": "2026-12-31T18:44:00+00:00"
   },
   {
-   "outlet": "wsj",
-   "topic": "business",
-   "headline": "How Betting Apps Have Hooked a New Generation of Teenage Gamblers",
-   "dek": "How Betting Apps Have Hooked a New Generation of Teenage Gamblers WSJ",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdVFTWGdCdjEyb0ZlWEktWTMzRlZkU01Ga0hFN2thTURXLUFneXJqcm5LOEpERHNYazVla2ZGMnNTVktuQm9nd195anRYR0ppQkhhaVRreU9IX3doUzdCSGY2bXd0Z2JQUTBFMmN5V2N6M3lTTWtXQ0VDMk16S0hTcF9iUFE5RVI0RGVzeTdEWXV4bi1pbkhNNUtRbnNMYnZ4Y2JQNFc1cU9QQ3owT3c?oc=5",
-   "published": "2026-12-31T18:36:00+00:00"
+   "outlet": "hyperallergic",
+   "topic": "arts",
+   "headline": "The Best New York Art in 2026 Happened Outside Museums and Galleries",
+   "dek": "The Best New York Art in 2026 Happened Outside Museums and Galleries Hyperallergic",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYkJmcDFYR28zLWR2SUV4SEs5dXNyUHg4SXJfY1pVbWp4VFpBRkRjWnZWLTRLbi1TWEZrMk5YWDhNUy00VnhSYnVxN3hvSUxydzFDMlBuejBFNGtKNlJsSFk2djJLM0g2WENybHVJNWtlY0s0RTRGMEVvN1V6cUp1b3hCZUhLbVZwbzNQeDRaeFg0Z3lPdE1fTFhvSQ?oc=5",
+   "published": "2026-12-31T18:43:05+00:00"
   },
   {
    "outlet": "buff",
@@ -2062,12 +2252,12 @@
    "published": "2026-12-31T18:18:26+00:00"
   },
   {
-   "outlet": "axios",
-   "topic": "politics",
-   "headline": "Trump's money ban on Somalia, a U.S. partner, goes further than limits on North Korea",
-   "dek": "Trump's money ban on Somalia, a U.S. partner, goes further than limits on North Korea Axios",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9TNEtpVThfbUo1YmFUb0pHTHpQaUxTQmREb1pyLVhTSjZnRGxkTjhzalNnSk40TXVaM0p1N2VpZDFOVEJIT2VsMzhfaDVwVU5iclNucHJiODh5LVlGR19vblVpODFtWjk0V2EtNjlzdmUwd21jY3ROcEZDU1VqQQ?oc=5",
-   "published": "2026-12-31T18:12:17+00:00"
+   "outlet": "lat",
+   "topic": "realestate",
+   "headline": "Commanding Modern Living at the Top of Sunset Plaza Drive | Rental",
+   "dek": "Commanding Modern Living at the Top of Sunset Plaza Drive | Rental Los Angeles Times",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNV9ob21YbkNkblRYR3IwQlptcEFxMW54MnVFSTZZVDJjTExxckFjTFQxczFzWDA0ZHpTUnFhVVl5WWtzX182dTI1aEVXUW52Mk13YW53VjM2MWpROFVrTkVqd2lOX1QtZ3Z4QXhDeXZoMERDVkZsSVRKem1QVzlGM01ONDN2SjRsTVNXTkg3NXREeFVPbzRoMW9B?oc=5",
+   "published": "2026-12-31T18:00:00+00:00"
   },
   {
    "outlet": "wapo",
@@ -2110,6 +2300,14 @@
    "published": "2026-12-31T17:51:52+00:00"
   },
   {
+   "outlet": "lat",
+   "topic": "travel",
+   "headline": "8 calming L.A. walks and hikes to ease your worried mind",
+   "dek": "8 calming L.A. walks and hikes to ease your worried mind Los Angeles Times",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeHVDOEdpNldBLWVJR2x3SnlFd200Q2RMMWlJbHVUOW84SU1kUmoyWDVjNS1XU1RSV1dEWk83V1ZqN3Rjck1BZDFjY1NtaDVzSmxId1ZUemY3SHJfU2UwdjROWWR6SzRpM29SVU9jNlRXVkR6MHZjR1dIaWxmamVmU3pJQnBxbmlkSEZXdlNrQTB2QQ?oc=5",
+   "published": "2026-12-31T17:49:08+00:00"
+  },
+  {
    "outlet": "npr",
    "topic": "technology",
    "headline": "2026 was the year that AI became impossible to ignore",
@@ -2126,14 +2324,6 @@
    "published": "2026-12-31T17:27:00+00:00"
   },
   {
-   "outlet": "ap",
-   "topic": "top",
-   "headline": "Trump hits copper with a 15% tariff, potentially adding to inflationary pressure in housing and tech",
-   "dek": "Trump hits copper with a 15% tariff, potentially adding to inflationary pressure in housing and tech AP News",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNc3VMS1RpaVBfQ1NWYmJKSmRTZHRlOXhQVVhKQzdHNzRwQURqb0hEazZleldxWmJTTjBQMTBJVUNDQTBoc2NPNUtWUjZwb3JPSklHRUxFdWs0WWktSk12UFlPeFlKYWZKWk5CME1NZUpPSDZUc2RlTmN4ZTZaTlJ4VXZaanFPQzA?oc=5",
-   "published": "2026-12-31T17:17:47+00:00"
-  },
-  {
    "outlet": "nyt",
    "topic": "travel",
    "headline": "Trump Signs Legislation Making Ocmulgee Mounds Georgia’s First National Park",
@@ -2142,20 +2332,20 @@
    "published": "2026-12-31T17:03:03+00:00"
   },
   {
-   "outlet": "globe",
-   "topic": "living",
-   "headline": "Former Northeastern star Devon Levi has emerged for the Oilers as one of the NHL’s best goaltenders this season",
-   "dek": "Former Northeastern star Devon Levi has emerged for the Oilers as one of the NHL’s best goaltenders this season The Boston Globe",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOHU0ejhzU09icjFJbE1Kei1lSkFSTVhfQmpMYUhzUGlZS0tGazVDQmFSeHlXekNPTWNkSlZNMnJSUXQzTmx6QkpzSUJtRHRqME1oWjU2V092NGRKbl8yZ0ExQWE4X3hnR2wxVVBJZW9DMDNxVm41ckhFWnJuZmUxNXRZMA?oc=5",
-   "published": "2026-12-31T16:53:00+00:00"
+   "outlet": "lat",
+   "topic": "movies",
+   "headline": "A24 is moving in. The indie studio is purchasing the Los Feliz Theatre",
+   "dek": "A24 is moving in. The indie studio is purchasing the Los Feliz Theatre Los Angeles Times",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWWh1YVRQLUdzVVk2ekJTVnVCSDVrdGx6UDVqYlZDY3VfSjFZb3RBTXFPelJPcDkyc0FEb1JlT05uQnpaQ0dlejJqTHVyeFF3WHhzVF9rUFhBNGJ2SHQ1aFdFZ05wNk5vWWoyMFVrSFFtaG9MMDhPOTZGMGlpbTJjY0o1cTdCUGN1SnUwMW01MURmdlVEOFJXU0d5RQ?oc=5",
+   "published": "2026-12-31T17:00:00+00:00"
   },
   {
-   "outlet": "guardian",
-   "topic": "politics",
-   "headline": "Don’t fight the politics of division with further division | Letter",
-   "dek": "Don’t fight the politics of division with further division | Letter The Guardian",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObFVIR1NNUnctS3M1UndVT25pQ0lDTndSQlN4MDFObmhnbjNnZWFVb3FXVGVqREw1VFFKcGZkUmlsWmVUV2gtaWVMUHRXcldONzJCdXBndWk1X29jMHhOS2VScC1NZ2ZFa042YV9IY2UzN1gySkVWMWtnYmh2NWR0SUdtZjBKeDhZMGlaampnSTVBMEREdDJ3ZWRYQVY5dHZReFNRSWs5ZlhpUQ?oc=5",
-   "published": "2026-12-31T16:49:00+00:00"
+   "outlet": "globe",
+   "topic": "food",
+   "headline": "One of Boston’s most upscale seafood restaurants has closed",
+   "dek": "One of Boston’s most upscale seafood restaurants has closed The Boston Globe",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcFY3QVh1ZGV6bVdyVkUzczAtSl9DZHpzc2VNcjVSMHAySEViVU9IR1RxYzY0eUxTTk9PUENrWmQ4cHhSYjQtRmo0blU4VU0zTkdrb1RJaEZIM3NEajJsXzdTX2sySDlsNi1kRHpHWXpyaFM0ZHNxRUxCMXE1MU14Q1FybVdpYlBuZERVYUN6MnZHZnN2?oc=5",
+   "published": "2026-12-31T17:00:00+00:00"
   },
   {
    "outlet": "nyt",
@@ -2172,14 +2362,6 @@
    "dek": "‘Big corporations suck the joy out of reading’: why book lovers are leaving Goodreads The Guardian",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaVI2Q0d6LUsydnFfbTJJUXpCWGgtVHFiY0F3dktQc1dNX3VHc1haVWxNWnNFd0NKa3hPdVNMNmVkY0l0c2s2b1R1NmNGZ29IZ0UyVkJpMnhCaWlkTE9SSWVXYkZUTThxNDJVYjZDNU5ta21ZUHdCbWsxQVNHNnEzLW1rc0lEc3ZPRy1ON2lfVHFVZzhTRVU4T25rd1I?oc=5",
    "published": "2026-12-31T16:20:00+00:00"
-  },
-  {
-   "outlet": "ap",
-   "topic": "politics",
-   "headline": "A defiant Netanyahu draws accusations of incitement with campaign against his rival",
-   "dek": "A defiant Netanyahu draws accusations of incitement with campaign against his rival AP News",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNVBTRDZscmhiVHhGbVp4dS10TktpY1E0VXppbEthQ0kwdlFNVjlSdTlDUnloak1XVzJpODQtRWZGSHVDTm5tOGdOMzUwVDEzWGJQQnNoaFdTMTgzNm5lbVBKa3I4RW04bjFqMmNOSHo1M2ptYmp2MDg1YlpGMGprWmN3elhBSmlTLU1BNWxfcV9zaWJzVTU4WWhzdGc5bjZINmRoVWJKb3VobzlHYjNVRQ?oc=5",
-   "published": "2026-12-31T16:07:00+00:00"
   },
   {
    "outlet": "nyt",
@@ -2236,190 +2418,6 @@
    "dek": "Archie Mountbatten-Windsor : biographie du jeune prince — Page 6 Paris Match",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5tdm14Q3FMam85WUtiNVFJeXZobHBxRmswcXNjZENJOUZVTU9uUXFONVIweXBrd0NpTzVkSHBjTzBYSFRlOTdRLTdkSWVRRzE0N3Q1SjFpbGNodFV0Tm5DMFotMjBTdWo2WmZ6OU5yUUpqUQ?oc=5",
    "published": "2026-12-31T15:36:50+00:00"
-  },
-  {
-   "outlet": "pm",
-   "topic": "arts",
-   "headline": "Emmanuel de Belgique — Page 5",
-   "dek": "Emmanuel de Belgique — Page 5 Paris Match",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Lb19LSFpzLWpPQ1FOelAwT2VyVGFZSDA1TlFLUUVPZWRxODZUOE9LRnZGSkJwTkxWeFQyZWFMaTNfWjJHYmdUbmh0WTlvYUxiaGpLQklvUzd5UjhyNTJzMk5oR25JcWxEWWc?oc=5",
-   "published": "2026-12-31T15:36:50+00:00"
-  },
-  {
-   "outlet": "guardian",
-   "topic": "science",
-   "headline": "Scientists taking ingenious steps in search for aliens",
-   "dek": "Scientists taking ingenious steps in search for aliens The Guardian",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOUx0THMtMy1EY0lzb2FIZzNET21DT3ljQ3BnVDdidWQ5RTAxVGRUTEVnazFZV1h5bVBubkVNclRmeDhlSlJCZVdMTllSX2JXNlR3anVUSWtlcXpOQXBzTkJpQUp4T0llYlBCbk56TzZIMXZscTFhVFZ5UW85Z0o2TElxVm5KUjBtZ3BkVFFMTDJrYzJmUmIydFV4cTJXU3hVSUtDTw?oc=5",
-   "published": "2026-12-31T14:57:00+00:00"
-  },
-  {
-   "outlet": "axios",
-   "topic": "business",
-   "headline": "Copper prices jump after Trump tariff announcement",
-   "dek": "Copper prices jump after Trump tariff announcement Axios",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qeTB0N1ByUVZ2eDdPZTE0MktRZkxCSU1kNVhaZ256UF8zQ0tMTTJhXzEwUDk1SV9KeWdYOG5uZ1FoNEVOb2E1ZlBHVEJCN2I0QjI0QUdWTEJfdTFta090a3daYWFNdw?oc=5",
-   "published": "2026-12-31T14:50:39+00:00"
-  },
-  {
-   "outlet": "bbc",
-   "topic": "travel",
-   "headline": "Yellow warning for South East as New Year's Day snow forecast",
-   "dek": "Yellow warning for South East as New Year's Day snow forecast BBC",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91bC1IS3VwekV3UmtOUEVzWDZoTUpVQzNuXzZSQTlkSHBkX3I2aXhtOVNucExzeFV1ZkhEakdEVm45V2NlOE5hM2VzbmZHR1liVmxaUVRUbGNVM1k?oc=5",
-   "published": "2026-12-31T14:39:03+00:00"
-  },
-  {
-   "outlet": "ap",
-   "topic": "business",
-   "headline": "Unemployment benefit applications rise slightly, yet remain near historic lows",
-   "dek": "Unemployment benefit applications rise slightly, yet remain near historic lows AP News",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRWhzUG5wemtuaHpQRlpvSGZQVm9pQkhaY2VMZFVmb0xhVGxGdHhMb2RtM2N2b1VRX193Y2hFMTRlcTNSa3FuUHVMdzlTYURmZWNoMWlsWG1sR3MwTGtNd1lUdzVYWlBHVkF5WkJjR1FyUG5mUElNcVVQY0lYc3BiVmtzR3JsYVc0UnIydUkxdWFBNkRkNEhITw?oc=5",
-   "published": "2026-12-31T14:20:00+00:00"
-  },
-  {
-   "outlet": "axios",
-   "topic": "technology",
-   "headline": "Andrew Garfield compares AI's cancer cure pitch to Elizabeth Holmes",
-   "dek": "Andrew Garfield compares AI's cancer cure pitch to Elizabeth Holmes Axios",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVUxzc3B5WllLV0tzcVBCVUFqVmQxTFNHRjQ1VDlnTEFWT25USGNGbENibjVobTYySXhtNktfMDZIZ3VTRlM2dUhBQWVNYlJLdDVDTlVXN096RmhxUTJQdUt5dDVDS3J5Z0tjVm5WVjlFZkhybXJtQXlnMkxaU1dBS2hjTkxpLVU?oc=5",
-   "published": "2026-12-31T14:02:16+00:00"
-  },
-  {
-   "outlet": "nyt",
-   "topic": "arts",
-   "headline": "Photography: An Obituary",
-   "dek": "Pictures produced by artificial intelligence may be stupid, trite, dubious. Do not treat them lightly, says Jason Farago: They are fueling the greatest rupture of our visual culture in 200 years.",
-   "url": "https://www.nytimes.com/2026/12/28/arts/design/death-of-photograph-ai-images.html",
-   "published": "2026-12-31T14:00:23+00:00"
-  },
-  {
-   "outlet": "guardian",
-   "topic": "technology",
-   "headline": "Black Box: The Chatbots | Life Raft | Episode 4",
-   "dek": "Black Box: The Chatbots | Life Raft | Episode 4 The Guardian",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOc2NlUFdSc01LbWpUSkh0bzRKYjdRX1lyVllyZTFOa3FtclRwU0NPTENvNE5EZnBjZ015TElIamtZa0NCdk5xN0VRS3RhbVBxTHViaGJJSVhfQVZNTmhHYU1CNUtoTVZ2Ry1ybWhhM3B1eHBHcmxyR0ljVGFvV216LS1MdVY4bG1pWEpvcUxXQjVST3ZDbk1xR3IyYTlXSEl6?oc=5",
-   "published": "2026-12-31T14:00:00+00:00"
-  },
-  {
-   "outlet": "guardian",
-   "topic": "books",
-   "headline": "‘A sensational Melbourne novel’: the story behind the highest-selling crime book of the 19th century",
-   "dek": "‘A sensational Melbourne novel’: the story behind the highest-selling crime book of the 19th century The Guardian",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQWThKOUVqdVVNaW9IS2JwTmNjcnhkQktwaFBFX1RrbG9GRnVoWEFlNEJDc21EWVloQVdMRFp3S2Rsc1hJRF9ReGdfR0pRd05uZlFldWtDM0MtOElQTGdFY0RnMEZ0OFBKZ3FleWZvak1DNlRKVXdqX05tREt0UTQ5Vk9PY2Z2bDB0azhKSEJ6Y1ljZ0o4MVpKSFhkUmpZdUJEemEwNjhvVFhhcFBXR1o3M0IwN2JaZXBFTG9EQkJvU19XUEM4VFV2NlNGUUdRYXM1Umt0VzFSNXVRXzBxSkJUX0wtZDRqVjA?oc=5",
-   "published": "2026-12-31T14:00:00+00:00"
-  },
-  {
-   "outlet": "sfstandard",
-   "topic": "top",
-   "headline": "How Anthony Davis will change the Warriors, and what they‘ll lose without Draymond Green",
-   "dek": "How Anthony Davis will change the Warriors, and what they‘ll lose without Draymond Green The San Francisco Standard",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUGt6WVVUQ09MclNod1ZzMDdaeVV3RVFNNHk0NnNHeU45SGNHMWYtcTdrZEg5a3FEU1NDOHg3ME93Y2V3UXFmUWxiRXFZaVB1anU0bVhQa1ZWU1I5RkZySW1XMHRMYTZzbnhVRnhuOGVkeUZxZWswcUVTMktoa2RSLWg0MUg0cFBDd0RFcA?oc=5",
-   "published": "2026-12-31T14:00:00+00:00"
-  },
-  {
-   "outlet": "sfstandard",
-   "topic": "top",
-   "headline": "The 3 things the 49ers must do now to make a Super Bowl run",
-   "dek": "The 3 things the 49ers must do now to make a Super Bowl run The San Francisco Standard",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1OS1huWnFQTFdjNEdXaExwWFpLUi1vZEs2QVNMSmU5OWU1dDlMMUFfNnhVV1o5NHVENWZRdmR6ZFA1M0pDN1pqNUdoZjJwVFM1MFRiRDJIcVhpQXpFUEk4TnltRUhWMHFDcHExNzJMY2JQenhoUFRtQm5R?oc=5",
-   "published": "2026-12-31T14:00:00+00:00"
-  },
-  {
-   "outlet": "sfstandard",
-   "topic": "top",
-   "headline": "How AI remade San Francisco commercial real estate in 2026",
-   "dek": "How AI remade San Francisco commercial real estate in 2026 The San Francisco Standard",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZkpMV3lmS2VPR2VadWFqNXFwSG9ER2pwd2RMVWVFcHlCeXJrOWpXbVUzT2RqaVB5cDlqSjZqeFVicVg0cE1hTzNHWjlvN1RBRHk5aGR5US11NFlmcllwNFRkQ0k0dXNiQ0ZhNWV2ZXlYMlZNcGhxaGIydEF1bFlVRkFrRTg3WHhkS1NoUGh3c2pKQUpnNnkzbTl3?oc=5",
-   "published": "2026-12-31T14:00:00+00:00"
-  },
-  {
-   "outlet": "guardian",
-   "topic": "climate",
-   "headline": "Challenging states, datacentres and fossil fuel offenders: a year of climate court wins",
-   "dek": "Challenging states, datacentres and fossil fuel offenders: a year of climate court wins The Guardian",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTFV5X1JMVnIxWUxudjlBM0dhY25KVXdRT3JmTUhIcEUydEgzM2Vsd3FOZm9INDdWd3RaczliWHV2aWZNcGp3RmNpSFF5Q2YzV3VkUnpCV2hXTDVzY2RaNDNfdXdGWmF0MWlpVUgzcTF5TnFsNzE4aWRBNEY5TUh5dGpJMjFUV0U3el83cThBR0kxdWl3a3B2SHFMcVlrdFc1bW02MHZldjUyaFVSVkxBWEwwWlp3RFVBakVoWXRmNnRBOGNzRUpJ?oc=5",
-   "published": "2026-12-31T13:30:00+00:00"
-  },
-  {
-   "outlet": "globe",
-   "topic": "top",
-   "headline": "2-alarm blaze on roof of Harvard Medical School lab draws large firefighter response",
-   "dek": "2-alarm blaze on roof of Harvard Medical School lab draws large firefighter response The Boston Globe",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcV9oWW12Qk84NEZVR2hTYk1qaVJ0V19zaTBDZm4xZi1oSVF2VkowTWZEYmk1TTdYMnBmbXdLNnBtWDN6T2I3dlNCczl0Nm4xSmlnLUdLV0ktUXJpUHBpVC1DeE5vemR0S21PbUg1bllDbEhVaFdwalowNEhuZHVrTlMwanE?oc=5",
-   "published": "2026-12-31T13:21:00+00:00"
-  },
-  {
-   "outlet": "guardian",
-   "topic": "politics",
-   "headline": "Reform UK challenged over BBC paywall plans",
-   "dek": "Reform UK challenged over BBC paywall plans The Guardian",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTEdCSlBpc2NjeXNQbHZwaVZsbFktN21BWVcyTzhEWmp1MmJfR1FrVDdxSVF5dE0yY0liMWFnWTZhNk9rY29UUXd6Wi01aE85WklvT2pTQzlya2VSTXoxR2FuY2FJMDFiZzVqWFB0aEg4dWtDWFJmcHpHdlZ5QVVYa19kWkNpcXdUbmtKT1NTbENycFBpczVCVmJ4NDFaTE03d3NTcw?oc=5",
-   "published": "2026-12-31T13:20:00+00:00"
-  },
-  {
-   "outlet": "pm",
-   "topic": "travel",
-   "headline": "Ce pantalon pour femme taille haute sublime les hanches quelle que soit votre morphologie",
-   "dek": "Ce pantalon pour femme taille haute sublime les hanches quelle que soit votre morphologie Paris Match",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNQk1LY3V2RDZfY05CRV9QTWw2U3BzM0VqeVp1Y0NBTVhTbkFNRlRNWTc1MHFMTFJLMVFLMm1XSVBGXzRjYk9senk4V1pZUThlRUdlZ1pWbkpnTkhDWW1fRGZ4a3pNUC0tYWFGaWNVU2dVNWpXaUdXTG5MNUpsc0ZTNWhSamU1LVZLV0cxVVUzQ0tVZFMzNlZONVd5LXhQd2djNmlUZWN2di1obm8zTUowX2RraFdQSmlIQlJiUHlvUWtKWGUwYW5pR2VEMVlnTUh0bGd2U3Z2cXFiRWoxakZ3WQ?oc=5",
-   "published": "2026-12-31T13:00:19+00:00"
-  },
-  {
-   "outlet": "atlantic",
-   "topic": "opinion",
-   "headline": "What Trump Wants From Cuba",
-   "dek": "What Trump Wants From Cuba The Atlantic",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSFBiM3UxR0ZZY2pFOVRwT1lVQlJ5bWNqb1R5MmxaWTNaR3p0bW52X0t4SHhjaG91UGlwbENPdW8ydFFvM1YyaFFLZkhyTFZTQ0MybXNGa2UyREMtLTBuNFloNXdLbFY5c2E1X19iZF9lRGxqMG4yWDdDQjJCY29KV1FaV3pEdw?oc=5",
-   "published": "2026-12-31T13:00:00+00:00"
-  },
-  {
-   "outlet": "guardian",
-   "topic": "climate",
-   "headline": "Wildcats breed in English countryside for first time in more than a century",
-   "dek": "Wildcats breed in English countryside for first time in more than a century The Guardian",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOHBSLTFzWWtYVWppSWZJazc1ZUpYM25DVllRWUh1VUJDVGt5RG1fYzBNcWxZa0RIRHNsY1U2V01WR2dxSXlLMmRDOXRPeEtCZWZ6YmRaRnBmamUtYWVzN0xZTGhnMEF5QjlNdkNqM1BFZ2p3MjJFMExjbnZtWkJvZm53VlBxOHByRkRWbEdqOXpldG56T0JaQ0hqdG42VDJwbFF3emNMUmVmaHNGV3lkNDBIS3I5aFJlNUNzcGEyMFd2R04yN2c?oc=5",
-   "published": "2026-12-31T12:15:00+00:00"
-  },
-  {
-   "outlet": "bbc",
-   "topic": "business",
-   "headline": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
-   "dek": "From Gucci to Lululemon: How a boss's blunder can hurt a business BBC",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uVFFWYUhfOHNXNUpPN0hPc3BFYVBwN3ZwVHZ0VmwxMlhDbGVwWF82U1FqaTg1bXZLWTFucDhGd2tqY1l3QVJZMXp4c0ZTdV93a1RvaTZVbEpTcXc?oc=5",
-   "published": "2026-12-31T12:06:55+00:00"
-  },
-  {
-   "outlet": "guardian",
-   "topic": "politics",
-   "headline": "How much worse can it get for Trump in 2027? | Politics Weekly America",
-   "dek": "How much worse can it get for Trump in 2027? | Politics Weekly America The Guardian",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYUxHOWZsQWl0S3J1SzVjck84SWd2QUdWRGVBb0tTdlhPa1FwX3ZweWZBLXYySWdxSjFjWW5YSU1LeGhfemE1dHc3T3llYml3N25OTUU2V0RueGVDdHNqTW9yWHgtMlp5b2QtMnZYaXNCNmlCcWVWOUs1d2JaT28yWFFhZHhWV3dVaGV5Rkt3akZpeGUzbVZTUldQNDJ6ZFVfS1ZvcVFIWQ?oc=5",
-   "published": "2026-12-31T12:04:00+00:00"
-  },
-  {
-   "outlet": "guardian",
-   "topic": "top",
-   "headline": "Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation",
-   "dek": "Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation The Guardian",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUzVYc0NBbnZjTzQ2RHh2VktRSFVKUUx6S3hyV3hKc2xrdG1iNGl4Q0pxSjd1UVhFQWIza3VfZ19sNnRJbWY5U05leGlTWmEzYzFCRV9ESlJRaGtUY1lkRllVSUgtZTRxWFdXbnBlbjUtQ1dEaG1FaElnZVl4STMxS0V3?oc=5",
-   "published": "2026-12-31T12:00:00+00:00"
-  },
-  {
-   "outlet": "guardian",
-   "topic": "politics",
-   "headline": "‘Wiped off the face of the earth’: meet the UK man on a mission to bring back polytechnics",
-   "dek": "‘Wiped off the face of the earth’: meet the UK man on a mission to bring back polytechnics The Guardian",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRVE2WDV2eTBmY1I4a0d6dWp4VHdja2dyazNQNkhieE9MTGl5bjBhMWVxZnJaVkkyckpIeUozWEVGbmx0dzV2SnRGSGtmSGVCRTNWb2JTRGVEcTNSOWNjcXBFN0lEZ0J4bFRsZmpScEZ2ekpyeS1xdFJHNUE1dnJsbTM0al9XUngxVlJEU3lSaEozVnN3WWJfVmJqVF9lZ3NuZXYzRWtmN1pVWVpjX3JSUmFpUHZGdDU4QTBSWk92clplSm9kODE0VDY3dThfdjExc3NN?oc=5",
-   "published": "2026-12-31T12:00:00+00:00"
-  },
-  {
-   "outlet": "atlantic",
-   "topic": "politics",
-   "headline": "The Texas Democrats Rethinking the State’s Abortion Policy",
-   "dek": "The Texas Democrats Rethinking the State’s Abortion Policy The Atlantic",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMU9iOEZXXzB1cmRJNmQzMHNjY1U4UHVqTElOMFI4WW53MUEzdlV6aWFiaWJTLVNsWEl1NFNFRGFSZ05kVmtNajVJNXliNUNyM0dUdDlJNUM0UHhfaUxiV28zWHdkNDZqb01WczVaQnlDZmJ4bHhFOTN2Wjgxa1NFaVF5aw?oc=5",
-   "published": "2026-12-31T12:00:00+00:00"
   }
  ]
 }
